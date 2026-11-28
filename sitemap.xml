@@ -267,6 +267,28 @@
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
+  <!-- Zenblox -->
+  <url>
+    <loc>https://myideapp.com/zenblox/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://myideapp.com/en/zenblox/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://myideapp.com/es/zenblox/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://myideapp.com/zenblox/privacy.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://myideapp.com/zenblox/terms.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
   <!-- lang-pages:start -->
   <url>
     <loc>https://myideapp.com/en/rhythm/</loc>
