@@ -312,6 +312,37 @@ ul { list-style: none; }
   --secondary: #0EA5E9;
 }
 
+/* ─── Zenblox Theme (dark, night indigo / jade) ──────────── */
+[data-theme="zenblox"] {
+  --bg: #0E0E2C;
+  --bg2: #141433;
+  --surface: #242458;
+  --surface2: #30306E;
+  --border: rgba(94,230,184,0.16);
+  --text: #F6F4FF;
+  --text2: #B8B5DA;
+  --text3: #7C7AA8;
+  --primary: #5EE6B8;
+  --primary-dark: #2BB98A;
+  --secondary: #FF8FB1;
+  --accent: #FFC857;
+  --accent-light: rgba(94,230,184,0.14);
+  --hero-grad: linear-gradient(135deg, #1B1B4B 0%, #141433 50%, #0E0E2C 100%);
+}
+[data-theme="legal-zenblox"] {
+  --bg: #0E0E2C;
+  --bg2: #141433;
+  --surface: #242458;
+  --border: rgba(94,230,184,0.14);
+  --text: #F6F4FF;
+  --text2: #B8B5DA;
+  --text3: #7C7AA8;
+  --primary: #5EE6B8;
+  --secondary: #FF8FB1;
+}
+[data-theme="zenblox"] .logo-text,
+[data-theme="legal-zenblox"] .logo-text { color: #5EE6B8; }
+
 /* ─── MyFoodBook Theme (light, teal/cream) ───────────────── */
 [data-theme="myfoodbook"] {
   --bg: #FDF6F0;
