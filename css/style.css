@@ -374,6 +374,37 @@ ul { list-style: none; }
 [data-theme="solune"] .logo-text,
 [data-theme="legal-solune"] .logo-text { color: #FFD27A; }
 
+/* ─── Philtra Theme (dark, violet night / potions) ───────── */
+[data-theme="philtra"] {
+  --bg: #120A24;
+  --bg2: #1E1236;
+  --surface: #2B1B4E;
+  --surface2: #3A2466;
+  --border: rgba(201,166,255,0.18);
+  --text: #F6F4FF;
+  --text2: #C2B8DE;
+  --text3: #8A7FAE;
+  --primary: #C9A6FF;
+  --primary-dark: #7A55C2;
+  --secondary: #2EE6D6;
+  --accent: #C9A6FF;
+  --accent-light: rgba(201,166,255,0.14);
+  --hero-grad: linear-gradient(135deg, #3A2466 0%, #1E1236 50%, #120A24 100%);
+}
+[data-theme="legal-philtra"] {
+  --bg: #120A24;
+  --bg2: #1E1236;
+  --surface: #2B1B4E;
+  --border: rgba(201,166,255,0.16);
+  --text: #F6F4FF;
+  --text2: #C2B8DE;
+  --text3: #8A7FAE;
+  --primary: #C9A6FF;
+  --secondary: #2EE6D6;
+}
+[data-theme="philtra"] .logo-text,
+[data-theme="legal-philtra"] .logo-text { color: #C9A6FF; }
+
 /* ─── MyFoodBook Theme (light, teal/cream) ───────────────── */
 [data-theme="myfoodbook"] {
   --bg: #FDF6F0;
