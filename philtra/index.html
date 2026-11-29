@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang-static data-theme="philtra">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philtra — Le puzzle de tri de potions, tout en douceur | MyIdeApp</title>
+  <meta name="description" content="Philtra : trie les potions par couleur dans 500 niveaux tous solubles. Couches mystère, défi du jour, boosters et thèmes à collectionner.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Philtra — Le puzzle de tri de potions, tout en douceur | MyIdeApp">
+  <meta property="og:description" content="Philtra : trie les potions par couleur dans 500 niveaux tous solubles. Couches mystère, défi du jour, boosters et thèmes à collectionner.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://myideapp.com/philtra/">
+  <meta property="og:image" content="https://myideapp.com/assets/philtra/icon-192.png">
+  <link rel="canonical" href="https://myideapp.com/philtra/">
+  <link rel="alternate" hreflang="fr" href="https://myideapp.com/philtra/">
+  <link rel="alternate" hreflang="en" href="https://myideapp.com/en/philtra/">
+  <link rel="alternate" hreflang="es" href="https://myideapp.com/es/philtra/">
+  <link rel="alternate" hreflang="x-default" href="https://myideapp.com/en/philtra/">
+  <link rel="stylesheet" href="../css/fonts.css?v=882d5d82">
+  <link rel="stylesheet" href="../css/style.css?v=c9ecf597">
+  <link rel="icon" type="image/png" href="/assets/philtra/icon-192.png">
+  <style>
+    .navbar { background: rgba(18,10,36,0.88); }
+    .navbar__nav a { color: #B8B5DA; }
+    .navbar__nav a:hover, .navbar__nav a.active { color: #C9A6FF; }
+    .navbar__back { color: #B8B5DA; }
+    .navbar__back:hover { color: #FFD27A; }
+    .hamburger span { background: #F6F4FF; }
+    .mobile-nav { background: #1E1236; border-top-color: rgba(255,210,122,0.15); }
+    .mobile-nav a { color: #B8B5DA; border-bottom-color: rgba(255,210,122,0.15); }
+    .phases-strip { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 1rem; }
+    .phase-badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 100px;
+      font-size: 0.8125rem; font-weight: 600; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); color: #F6F4FF; }
+    .phase-dot { width: 8px; height: 8px; border-radius: 50%; }
+    .soon-badge { display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; border-radius: 12px;
+      font-size: 0.9375rem; font-weight: 700; color: #0E0E2C; background: linear-gradient(135deg, #C9A6FF, #2EE6D6); width: fit-content; }
+    .soon-badge svg { width: 20px; height: 20px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 2rem; }
+    .feature { padding: 1.5rem; border-radius: 20px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); }
+    .feature h3 { font-size: 1.0625rem; margin-bottom: .5rem; color: #F6F4FF; }
+    .feature p { font-size: .9375rem; color: #B8B5DA; line-height: 1.6; }
+    .feature__icon { font-size: 1.75rem; margin-bottom: .5rem; display: block; }
+  </style>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoGame", "name": "Philtra", "gamePlatform": "iOS",
+ "applicationCategory": "GameApplication", "operatingSystem": "iOS", "genre": "Puzzle",
+ "description": "Philtra : trie les potions par couleur dans 500 niveaux tous solubles. Couches mystère, défi du jour, boosters et thèmes à collectionner.", "url": "https://myideapp.com/philtra/",
+ "publisher": {"@type": "Organization", "name": "MyIdeApp", "url": "https://myideapp.com/"},
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
+  </script>
+</head>
+<body data-theme="philtra">
+  <nav class="navbar">
+    <div class="navbar__left">
+      <a href="/" class="navbar__back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg><span>Studio</span></a>
+      <div class="navbar__logo"><img src="/assets/philtra/icon-192.png" alt="Philtra" class="navbar__app-icon"><span class="logo-text" style="color:#F6F4FF">Philtra</span></div>
+    </div>
+    <div class="navbar__nav">
+      <a href="#overview" class="active">Présentation</a>
+      <a href="privacy.html">Confidentialité</a>
+      <a href="terms.html">Conditions</a>
+    </div>
+    <div class="navbar__right">
+      <div class="lang-switcher">
+        <a class="lang-btn active" data-lang-btn="fr" href="/philtra/" hreflang="fr" lang="fr">FR</a>
+        <a class="lang-btn" data-lang-btn="en" href="/en/philtra/" hreflang="en" lang="en">EN</a>
+        <a class="lang-btn" data-lang-btn="es" href="/es/philtra/" hreflang="es" lang="es">ES</a>
+      </div>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-nav">
+    <a href="/">← Studio</a>
+    <a href="#overview">Présentation</a>
+    <a href="privacy.html">Confidentialité</a>
+    <a href="terms.html">Conditions</a>
+  </div>
+
+  <section id="overview" class="app-hero">
+    <div class="app-hero__orb"></div>
+    <div class="container">
+      <div class="app-hero__inner">
+        <div class="app-hero__info">
+          <div class="app-hero__icon-wrap"><img src="/assets/philtra/icon-192.png" alt="Philtra" class="app-hero__icon"><span class="app-hero__app-name">Philtra</span></div>
+          <h1 class="app-hero__tagline">Verse, trie, respire.</h1>
+          <p class="app-hero__subtitle">500 niveaux · couches mystère · défi du jour</p>
+          <p class="app-hero__description">Touche une fiole, puis une autre : la potion se verse. Range chaque couleur dans sa fiole et regarde-la se boucher. Un puzzle calme, sans chrono, plus malin qu’il n’y paraît.</p>
+          <div class="phases-strip"><span class="phase-badge"><span class="phase-dot" style="background:#C9A6FF"></span>500 niveaux</span><span class="phase-badge"><span class="phase-dot" style="background:#FF8FB1"></span>Couches mystère</span><span class="phase-badge"><span class="phase-dot" style="background:#FFD27A"></span>Défi du jour</span><span class="phase-badge"><span class="phase-dot" style="background:#2EE6D6"></span>Thèmes à collectionner</span></div>
+          <div class="app-hero__actions" style="margin-top:1.5rem">
+            <span class="soon-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>Bientôt sur l’App Store</span></span>
+            <span class="playstore-badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.85a1.5 1.5 0 0 0-.5 1.13v18.04c0 .45.19.86.5 1.13l10-10.15-10-10.15Zm11.06 11.22 2.7 2.74-9.9 5.62 7.2-8.36Zm0-1.85-7.2-8.36 9.9 5.62-2.7 2.74Zm1.4 1.36 3.06-1.74c.83-.47.83-1.68 0-2.15l-3.06-1.74-3.34 3.4 3.34 3.4-.01-1.17Z"/></svg><span>Bientôt sur Google Play</span></span>
+          </div>
+        </div>
+        <div class="app-hero__screenshots">
+<div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/philtra/screenshots/en-US/1.png" alt="Philtra screenshot 1" loading="lazy"></div></div></div>
+<div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/philtra/screenshots/en-US/2.png" alt="Philtra screenshot 2" loading="lazy"></div></div></div>
+<div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/philtra/screenshots/en-US/3.png" alt="Philtra screenshot 3" loading="lazy"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Ce que tu vas aimer</h2>
+      <div class="features">
+<div class="feature"><span class="feature__icon">🧪</span><h3>Toujours soluble</h3><p>Chaque niveau est vérifié par un solveur avant d’arriver chez toi. Jusqu’à 3 étoiles si tu fais peu de coups.</p></div>
+<div class="feature"><span class="feature__icon">❓</span><h3>Couches mystère</h3><p>Dès le niveau 25, certaines couches sont cachées et ne se révèlent qu’au sommet.</p></div>
+<div class="feature"><span class="feature__icon">☀️</span><h3>Un défi par jour</h3><p>Les mêmes potions pour tout le monde. Entretiens ta série et gagne des gemmes.</p></div>
+<div class="feature"><span class="feature__icon">🪄</span><h3>Des boosters utiles</h3><p>Annuler un versement, ajouter une fiole vide, ou un indice qui montre un coup gagnant.</p></div>
+<div class="feature"><span class="feature__icon">🎨</span><h3>Cinq thèmes</h3><p>Apothicaire, Forêt enchantée, Cristal, Ambre, Aurore boréale : purement esthétiques.</p></div>
+<div class="feature"><span class="feature__icon">💎</span><h3>Gratuit, vraiment</h3><p>Tout le jeu est jouable gratuitement. Les achats sont optionnels.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section facts-section">
+    <div class="container">
+      <div class="facts">
+        <h2 class="facts__title">Philtra en bref</h2>
+        <dl class="facts__list"><dt>Prix</dt><dd>Gratuit, avec publicités. Achats optionnels : Philtra Premium (achat unique : zéro pub + tous les thèmes), packs de gemmes et pack de départ.</dd><dt>Données</dt><dd>Progression stockée uniquement sur ton appareil. Aucun compte.</dd><dt>Publicité</dt><dd>Pubs plein écran entre deux niveaux, vidéos récompensées à ta demande. Premium retire les pubs imposées.</dd><dt>Langues</dt><dd>9 : anglais, français, allemand, espagnol, italien, portugais (PT et BR), hindi, arabe</dd><dt>Plateformes</dt><dd>iPhone (iOS 16+). Android : bientôt.</dd></dl>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p>© 2026 MyIdeApp. Tous droits réservés.</p>
+        <div class="footer__bottom-links"><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/i18n.js?v=617f8241"></script>
+  <script src="../js/main.js?v=b0ea66a4"></script>
+</body>
+</html>
