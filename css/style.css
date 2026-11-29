@@ -405,6 +405,37 @@ ul { list-style: none; }
 [data-theme="philtra"] .logo-text,
 [data-theme="legal-philtra"] .logo-text { color: #C9A6FF; }
 
+/* ─── Verbalia Theme (dark, dawn sky / cream letter tiles) ── */
+[data-theme="verbalia"] {
+  --bg: #12132E;
+  --bg2: #1E1D45;
+  --surface: #2A2858;
+  --surface2: #3B2F6B;
+  --border: rgba(255,184,107,0.18);
+  --text: #F6F4FF;
+  --text2: #C9C4E6;
+  --text3: #8E89B5;
+  --primary: #FFB86B;
+  --primary-dark: #D98A3A;
+  --secondary: #FFE9C7;
+  --accent: #FFB86B;
+  --accent-light: rgba(255,184,107,0.14);
+  --hero-grad: linear-gradient(135deg, #3B2F6B 0%, #1E1D45 50%, #12132E 100%);
+}
+[data-theme="legal-verbalia"] {
+  --bg: #12132E;
+  --bg2: #1E1D45;
+  --surface: #2A2858;
+  --border: rgba(255,184,107,0.16);
+  --text: #F6F4FF;
+  --text2: #C9C4E6;
+  --text3: #8E89B5;
+  --primary: #FFB86B;
+  --secondary: #FFE9C7;
+}
+[data-theme="verbalia"] .logo-text,
+[data-theme="legal-verbalia"] .logo-text { color: #FFB86B; }
+
 /* ─── MyFoodBook Theme (light, teal/cream) ───────────────── */
 [data-theme="myfoodbook"] {
   --bg: #FDF6F0;
