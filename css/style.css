@@ -1716,7 +1716,7 @@ a.navbar__logo { text-decoration: none; }
 .hero2__btn--primary { background: var(--text); color: var(--bg); border-color: var(--text); }
 .hero2__proofs { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.25rem; list-style: none; padding: 0; margin: 0; font-size: 0.88rem; color: var(--text2); }
 .hero2__proofs li::before { content: "✓ "; color: var(--primary); font-weight: 800; }
-.hero-apps { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem 0.75rem; width: 100%; max-width: 760px; }
+.hero-apps { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 1rem 0.75rem; width: 100%; max-width: 920px; }
 .hero-apps__item { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; text-decoration: none; color: var(--text2); font-size: 0.78rem; font-weight: 600; }
 .hero-apps__item img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 4px 14px rgba(20, 22, 50, 0.12); transition: transform var(--transition); }
 .hero-apps__item:hover img { transform: translateY(-3px) scale(1.04); }

@@ -23,6 +23,7 @@ import site_shell  # noqa: E402
 SITE = Path(__file__).resolve().parent.parent
 APPS = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"]
 APPS_BY = {a["slug"]: a for a in APPS}
+GAMES = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["games"]
 GUIDES = json.loads((SITE / "data/guides.json").read_text(encoding="utf-8"))["guides"]
 LANGS = ("fr", "en", "es")
 e = html.escape
@@ -32,9 +33,9 @@ T = {
     "title": {"fr": "Des apps simples, qui gardent tes données sur ton téléphone.",
               "en": "Simple apps that keep your data on your phone.",
               "es": "Apps sencillas que guardan tus datos en tu teléfono."},
-    "sub": {"fr": "Cycle, course, hydratation, budget, Bourse, recettes, sommeil… Une app, une chose bien faite. Sans compte obligatoire.",
-            "en": "Cycle, running, hydration, budget, stocks, recipes, sleep… One app, one thing done well. No account required.",
-            "es": "Ciclo, correr, hidratación, presupuesto, bolsa, recetas, sueño… Una app, una cosa bien hecha. Sin cuenta obligatoria."},
+    "sub": {"fr": "Cycle, course, hydratation, budget, Bourse, recettes, sommeil, jeux de réflexion… Une app, une chose bien faite. Sans compte obligatoire.",
+            "en": "Cycle, running, hydration, budget, stocks, recipes, sleep, puzzle games… One app, one thing done well. No account required.",
+            "es": "Ciclo, correr, hidratación, presupuesto, bolsa, recetas, sueño, juegos de lógica… Una app, una cosa bien hecha. Sin cuenta obligatoria."},
     "cta_apps": {"fr": "Voir les 16 apps", "en": "See the 16 apps", "es": "Ver las 16 apps"},
     "cta_guides": {"fr": "Comparer avec Strava, Flo…", "en": "Compare with Strava, Flo…", "es": "Comparar con Strava, Flo…"},
     "stats": {"fr": [("16", "apps iPhone"), ("9", "langues"), ("0", "compte obligatoire"), ("0 €", "pour télécharger")],
@@ -72,7 +73,7 @@ def hero():
     icons = "\n".join(
         f'          <a class="hero-apps__item" href="{a["slug"]}/" data-app-link="{a["slug"]}" title="{e(a["name"])}">'
         f'<img src="assets/{a["slug"]}/icon-192.png" alt="{e(a["name"])}" width="56" height="56">'
-        f'<span>{e(a["name"])}</span></a>' for a in APPS)
+        f'<span>{e(a["name"])}</span></a>' for a in APPS + GAMES)
 
     def r(l):
         return f"""        <div class="hero2__text" data-lang-block="{l}" lang="{l}">
@@ -145,7 +146,7 @@ def doors():
     path = SITE / "data/instagram.json"
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"accounts": {}}
     last = IG.latest_per_account(data, 1)
-    icons = "".join(f'<img src="assets/{a["slug"]}/icon-192.png" alt="" width="44" height="44" loading="lazy">' for a in APPS[:8])
+    icons = "".join(f'<img src="assets/{a["slug"]}/icon-192.png" alt="" width="44" height="44" loading="lazy">' for a in APPS[:4] + GAMES)
 
     def r(l):
         guides = "".join(f'<span>{e(g["title"][l])}</span>' for g in GUIDES[:2])
