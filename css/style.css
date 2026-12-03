@@ -2097,3 +2097,29 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 .apps-faq .faq-item[open] summary::after { content: "–"; }
 .apps-faq .faq-item p { margin: 0.7rem 0 0; color: var(--text2); line-height: 1.65; }
 .apps-section--page .app-card__description { color: rgba(255, 255, 255, 0.72); line-height: 1.55; }
+
+/* ─── Cartes des 4 jeux (catalogue /apps/, 2026-12-03) ─── */
+.app-card--zenblox { background: linear-gradient(145deg, #0E0E2C 0%, #1B1B4B 50%, #141433 100%); }
+.app-card--zenblox::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(94,230,184,0.26) 0%, transparent 62%); pointer-events: none; }
+.app-card--zenblox .app-card__chip { background: rgba(94,230,184,0.2); color: #5EE6B8; }
+.app-card--zenblox .app-card__subtitle { color: #5EE6B8; }
+.app-card--zenblox .app-card__cta { background: rgba(94,230,184,0.15); border: 1px solid rgba(94,230,184,0.35); color: #5EE6B8; }
+.app-card--zenblox:hover .app-card__cta { background: #5EE6B8; color: #0E0E2C; border-color: #5EE6B8; }
+.app-card--solune { background: linear-gradient(145deg, #0D1330 0%, #18214A 50%, #101838 100%); }
+.app-card--solune::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(255,210,122,0.26) 0%, transparent 62%); pointer-events: none; }
+.app-card--solune .app-card__chip { background: rgba(255,210,122,0.2); color: #FFD27A; }
+.app-card--solune .app-card__subtitle { color: #FFD27A; }
+.app-card--solune .app-card__cta { background: rgba(255,210,122,0.15); border: 1px solid rgba(255,210,122,0.35); color: #FFD27A; }
+.app-card--solune:hover .app-card__cta { background: #FFD27A; color: #0D1330; border-color: #FFD27A; }
+.app-card--philtra { background: linear-gradient(145deg, #120A24 0%, #22123F 50%, #170D2E 100%); }
+.app-card--philtra::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(201,166,255,0.26) 0%, transparent 62%); pointer-events: none; }
+.app-card--philtra .app-card__chip { background: rgba(201,166,255,0.2); color: #C9A6FF; }
+.app-card--philtra .app-card__subtitle { color: #C9A6FF; }
+.app-card--philtra .app-card__cta { background: rgba(201,166,255,0.15); border: 1px solid rgba(201,166,255,0.35); color: #C9A6FF; }
+.app-card--philtra:hover .app-card__cta { background: #C9A6FF; color: #120A24; border-color: #C9A6FF; }
+.app-card--verbalia { background: linear-gradient(145deg, #12132E 0%, #22234A 50%, #171838 100%); }
+.app-card--verbalia::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(255,184,107,0.26) 0%, transparent 62%); pointer-events: none; }
+.app-card--verbalia .app-card__chip { background: rgba(255,184,107,0.2); color: #FFB86B; }
+.app-card--verbalia .app-card__subtitle { color: #FFB86B; }
+.app-card--verbalia .app-card__cta { background: rgba(255,184,107,0.15); border: 1px solid rgba(255,184,107,0.35); color: #FFB86B; }
+.app-card--verbalia:hover .app-card__cta { background: #FFB86B; color: #12132E; border-color: #FFB86B; }

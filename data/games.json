@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "updated": "2026-12-03",
+    "note": "Les 4 jeux du studio. Leurs pages FR/EN/ES sont écrites à la main (pas dérivées par build_lang_pages.py). Ce fichier alimente le catalogue (build_apps_page.py) et les images de partage (build_og.py). IDs App Store vérifiés par l'API iTunes lookup le 2026-12-03."
+  },
+  "games": [
+    {"slug": "zenblox", "name": "Zenblox", "appstore_id": "6840384708", "live": "2026-11-30",
+     "palette": ["#0E0E2C", "#5EE6B8", "#F6F4FF"]},
+    {"slug": "solune", "name": "Solune", "appstore_id": "6840579817", "live": "2026-11-30",
+     "palette": ["#0D1330", "#FFD27A", "#F6F4FF"]},
+    {"slug": "philtra", "name": "Philtra", "appstore_id": "6840643917", "live": "2026-12-01",
+     "palette": ["#120A24", "#C9A6FF", "#F6F4FF"]},
+    {"slug": "verbalia", "name": "Verbalia", "appstore_id": "6840719622", "live": "2026-11-30",
+     "palette": ["#12132E", "#FFB86B", "#F6F4FF"]}
+  ]
+}

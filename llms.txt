@@ -4,8 +4,8 @@
 
 ## Apps
 
-### Rhythm - Period & Cycle
-Ovulation, fertility & moods. Rhythm helps you understand your menstrual cycle on your own terms — without judgment, without shame.
+### Rhythm - Period Tracker
+Cycle, ovulation & fertility. Track your period, predict ovulation and understand your cycle — free to use, stored on your device, and without judgment.
 - Page: https://myideapp.com/en/rhythm/ (also in French: https://myideapp.com/rhythm/, Spanish: https://myideapp.com/es/rhythm/)
 - App Store: https://apps.apple.com/fr/app/id6767194298
 - Key features: Know your cycle; Log what matters; Medication reminders; Apple health; Home screen widget; Calendar sync; Insights; Privacy first
@@ -133,3 +133,33 @@ Track spending, save more. MyBudgetBrief — Know Where Your Money Goes
 - Premium adds: Unlimited history, PDF export, recurring expenses, 12-month stats, no ads
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/budgetbrief/privacy.html
+
+## Games
+
+### Zenblox
+A calm block puzzle. Puzzle game · 300 levels · daily challenge.
+- Page: https://myideapp.com/en/zenblox/ (also in French: https://myideapp.com/zenblox/, Spanish: https://myideapp.com/es/zenblox/)
+- App Store: https://apps.apple.com/app/id6840384708
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/zenblox/privacy.html
+
+### Solune
+Classic solitaire, beautifully calm. Klondike · draw 1 or 3 · daily challenge.
+- Page: https://myideapp.com/en/solune/ (also in French: https://myideapp.com/solune/, Spanish: https://myideapp.com/es/solune/)
+- App Store: https://apps.apple.com/app/id6840579817
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/solune/privacy.html
+
+### Philtra
+Pour, sort, breathe. 500 levels · mystery layers · daily challenge.
+- Page: https://myideapp.com/en/philtra/ (also in French: https://myideapp.com/philtra/, Spanish: https://myideapp.com/es/philtra/)
+- App Store: https://apps.apple.com/app/id6840643917
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/philtra/privacy.html
+
+### Verbalia
+Swipe, spell, breathe. 500 levels · 6 languages · daily challenge.
+- Page: https://myideapp.com/en/verbalia/ (also in French: https://myideapp.com/verbalia/, Spanish: https://myideapp.com/es/verbalia/)
+- App Store: https://apps.apple.com/app/id6840719622
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/verbalia/privacy.html

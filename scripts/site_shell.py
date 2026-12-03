@@ -40,7 +40,7 @@ T = {
     "insta": {"fr": "Nos apps sur Instagram", "en": "Our apps on Instagram", "es": "Nuestras apps en Instagram"},
     "ig_all": {"fr": "Voir leurs derniers posts", "en": "See their latest posts", "es": "Ver sus últimas publicaciones"},
     "res": {"fr": "Ressources", "en": "Resources", "es": "Recursos"},
-    "all_apps": {"fr": "Nos 12 apps", "en": "Our 12 apps", "es": "Nuestras 12 apps"},
+    "all_apps": {"fr": "Nos 16 apps", "en": "Our 16 apps", "es": "Nuestras 16 apps"},
     "guides": {"fr": "Guides comparatifs", "en": "Comparison guides", "es": "Guías comparativas"},
     "about": {"fr": "Qui sommes-nous", "en": "Who We Are", "es": "Quiénes somos"},
     "delete": {"fr": "Supprimer mon compte", "en": "Delete my account", "es": "Eliminar mi cuenta"},

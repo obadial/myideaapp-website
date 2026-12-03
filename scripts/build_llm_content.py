@@ -176,6 +176,18 @@ def main():
         llms += [f"- Privacy policy: https://myideapp.com/{site_dir}/privacy.html", ""]
         print(f"ok {site_dir}: {len(features)} features")
 
+    # Les 4 jeux (2026-12-03) : pages écrites à la main, slogan et sous-titre lus sur /en/<jeu>/.
+    games = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["games"]
+    llms += ["## Games", ""]
+    for g in games:
+        src = (SITE / "en" / g["slug"] / "index.html").read_text(encoding="utf-8")
+        tag = re.search(r'app-hero__tagline">([^<]*)<', src).group(1)
+        sub = re.search(r'app-hero__subtitle">([^<]*)<', src).group(1)
+        llms += [f"### {g['name']}", f"{html.unescape(tag)} {html.unescape(sub)}.",
+                 f"- Page: https://myideapp.com/en/{g['slug']}/ (also in French: https://myideapp.com/{g['slug']}/, Spanish: https://myideapp.com/es/{g['slug']}/)",
+                 f"- App Store: https://apps.apple.com/app/id{g['appstore_id']}",
+                 "- Price: free to download; optional in-app purchases.",
+                 f"- Privacy policy: https://myideapp.com/{g['slug']}/privacy.html", ""]
     (SITE / "llms.txt").write_text("\n".join(llms).rstrip() + "\n", encoding="utf-8")
 
     sm_path = SITE / "sitemap.xml"

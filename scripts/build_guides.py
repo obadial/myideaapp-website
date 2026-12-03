@@ -86,7 +86,10 @@ def head(lang, title, desc, canonical, alternates, theme, extra_ld):
   <meta property="og:description" content="{e(desc)}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{BASE}/assets/og-studio.png">
+  <meta property="og:image" content="{BASE}/assets/og/studio-{lang}.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="{canonical}">
 {alt}
   <link rel="stylesheet" href="/css/fonts.css">
