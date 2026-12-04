@@ -405,6 +405,37 @@ ul { list-style: none; }
 [data-theme="philtra"] .logo-text,
 [data-theme="legal-philtra"] .logo-text { color: #C9A6FF; }
 
+/* ─── Xenora Theme (dark, deep space / cyan + magenta neon) ─ */
+[data-theme="xenora"] {
+  --bg: #070A1C;
+  --bg2: #110F2E;
+  --surface: #1A1440;
+  --surface2: #261D58;
+  --border: rgba(79,227,255,0.18);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #4FE3FF;
+  --primary-dark: #1E9FC2;
+  --secondary: #FF4FD8;
+  --accent: #4FE3FF;
+  --accent-light: rgba(79,227,255,0.14);
+  --hero-grad: linear-gradient(135deg, #261D58 0%, #110F2E 50%, #070A1C 100%);
+}
+[data-theme="legal-xenora"] {
+  --bg: #070A1C;
+  --bg2: #110F2E;
+  --surface: #1A1440;
+  --border: rgba(79,227,255,0.16);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #4FE3FF;
+  --secondary: #FF4FD8;
+}
+[data-theme="xenora"] .logo-text,
+[data-theme="legal-xenora"] .logo-text { color: #4FE3FF; }
+
 /* ─── Verbalia Theme (dark, dawn sky / cream letter tiles) ── */
 [data-theme="verbalia"] {
   --bg: #12132E;
