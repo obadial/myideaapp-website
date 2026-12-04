@@ -436,6 +436,99 @@ ul { list-style: none; }
 [data-theme="xenora"] .logo-text,
 [data-theme="legal-xenora"] .logo-text { color: #4FE3FF; }
 
+/* ─── Stackwave Theme (dark, synthwave / magenta + cyan neon) ─ */
+[data-theme="stackwave"] {
+  --bg: #120726;
+  --bg2: #1E0B3A;
+  --surface: #2A1050;
+  --surface2: #3A1768;
+  --border: rgba(255,79,216,0.18);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #FF4FD8;
+  --primary-dark: #C2309F;
+  --secondary: #3DE8FF;
+  --accent: #FF4FD8;
+  --accent-light: rgba(255,79,216,0.14);
+  --hero-grad: linear-gradient(135deg, #3A1768 0%, #1E0B3A 50%, #120726 100%);
+}
+[data-theme="legal-stackwave"] {
+  --bg: #120726;
+  --bg2: #1E0B3A;
+  --surface: #2A1050;
+  --border: rgba(255,79,216,0.16);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #FF4FD8;
+  --secondary: #3DE8FF;
+}
+[data-theme="stackwave"] .logo-text,
+[data-theme="legal-stackwave"] .logo-text { color: #FF4FD8; }
+
+/* ─── Pixel Viper Theme (dark, pixel grid / neon green) ─ */
+[data-theme="pixelviper"] {
+  --bg: #04140C;
+  --bg2: #08201A;
+  --surface: #0E2E22;
+  --surface2: #15402F;
+  --border: rgba(92,255,138,0.18);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #5CFF8A;
+  --primary-dark: #2FBF5F;
+  --secondary: #3DE8FF;
+  --accent: #5CFF8A;
+  --accent-light: rgba(92,255,138,0.14);
+  --hero-grad: linear-gradient(135deg, #15402F 0%, #08201A 50%, #04140C 100%);
+}
+[data-theme="legal-pixelviper"] {
+  --bg: #04140C;
+  --bg2: #08201A;
+  --surface: #0E2E22;
+  --border: rgba(92,255,138,0.16);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #5CFF8A;
+  --secondary: #3DE8FF;
+}
+[data-theme="pixelviper"] .logo-text,
+[data-theme="legal-pixelviper"] .logo-text { color: #5CFF8A; }
+
+/* ─── Nebula Raid Theme (dark, deep nebula / cyan + orange) ─ */
+[data-theme="nebularaid"] {
+  --bg: #05021A;
+  --bg2: #120A33;
+  --surface: #1E0F4A;
+  --surface2: #2A1660;
+  --border: rgba(87,240,255,0.18);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #57F0FF;
+  --primary-dark: #1FA9C2;
+  --secondary: #FF8A3D;
+  --accent: #57F0FF;
+  --accent-light: rgba(87,240,255,0.14);
+  --hero-grad: linear-gradient(135deg, #2A1660 0%, #120A33 50%, #05021A 100%);
+}
+[data-theme="legal-nebularaid"] {
+  --bg: #05021A;
+  --bg2: #120A33;
+  --surface: #1E0F4A;
+  --border: rgba(87,240,255,0.16);
+  --text: #F6F4FF;
+  --text2: #B9C3DE;
+  --text3: #7D8BB3;
+  --primary: #57F0FF;
+  --secondary: #FF8A3D;
+}
+[data-theme="nebularaid"] .logo-text,
+[data-theme="legal-nebularaid"] .logo-text { color: #57F0FF; }
+
 /* ─── Verbalia Theme (dark, dawn sky / cream letter tiles) ── */
 [data-theme="verbalia"] {
   --bg: #12132E;
