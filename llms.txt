@@ -163,3 +163,10 @@ Swipe, spell, breathe. 500 levels · 6 languages · daily challenge.
 - App Store: https://apps.apple.com/app/id6840719622
 - Price: free to download; optional in-app purchases.
 - Privacy policy: https://myideapp.com/verbalia/privacy.html
+
+### Xenora
+Build. Defend. Conquer. Strategy · space colony · 30 sectors to conquer.
+- Page: https://myideapp.com/en/xenora/ (also in French: https://myideapp.com/xenora/, Spanish: https://myideapp.com/es/xenora/)
+- App Store: https://apps.apple.com/app/id6842968736
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/xenora/privacy.html

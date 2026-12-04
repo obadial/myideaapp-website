@@ -29,16 +29,16 @@ BASE = G.BASE
 LANGS = G.LANGS
 APPS = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"]
 GAMES = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["games"]
-ALL = APPS + GAMES  # 12 apps + 4 jeux (2026-12-03)
+ALL = APPS + GAMES  # 12 apps + 5 jeux (2026-12-03)
 e = html.escape
 
 TXT = {
-    "title": {"fr": "Nos apps : 12 apps et 4 jeux simples, sans compte obligatoire | MyIdeApp",
-              "en": "Our apps: 12 apps and 4 games, no account required | MyIdeApp",
-              "es": "Nuestras apps: 12 apps y 4 juegos sencillos, sin cuenta obligatoria | MyIdeApp"},
-    "desc": {"fr": "Les 16 apps du studio MyIdeApp : cycle, course, hydratation, budget, Bourse, recettes, sommeil, respiration… et 4 jeux de réflexion. Tes données restent sur ton téléphone.",
-             "en": "MyIdeApp's 16 apps: period tracking, running, hydration, budgeting, stocks, recipes, sleep, breathing… and 4 puzzle games. Your data stays on your phone.",
-             "es": "Las 16 apps de MyIdeApp: ciclo, running, hidratación, presupuesto, bolsa, recetas, sueño, respiración… y 4 juegos de lógica. Tus datos se quedan en tu teléfono."},
+    "title": {"fr": "Nos apps : 12 apps et 5 jeux simples, sans compte obligatoire | MyIdeApp",
+              "en": "Our apps: 12 apps and 5 games, no account required | MyIdeApp",
+              "es": "Nuestras apps: 12 apps y 5 juegos sencillos, sin cuenta obligatoria | MyIdeApp"},
+    "desc": {"fr": "Les 17 apps du studio MyIdeApp : cycle, course, hydratation, budget, Bourse, recettes, sommeil, respiration… et 5 jeux. Tes données restent sur ton téléphone.",
+             "en": "MyIdeApp's 17 apps: period tracking, running, hydration, budgeting, stocks, recipes, sleep, breathing… and 5 games. Your data stays on your phone.",
+             "es": "Las 17 apps de MyIdeApp: ciclo, running, hidratación, presupuesto, bolsa, recetas, sueño, respiración… y 5 juegos. Tus datos se quedan en tu teléfono."},
     "h1": {"fr": ["Nos", "apps"], "en": ["Our", "apps"], "es": ["Nuestras", "apps"]},
     "intro": {"fr": "MyIdeApp conçoit des apps qui font une seule chose, et la font bien : suivre son cycle, courir sans réseau social, boire assez d'eau, tenir son budget, ou se détendre avec un jeu de réflexion… Toutes suivent la même règle : pas de compte obligatoire, et tes données personnelles restent sur ton téléphone. Elles sont gratuites au téléchargement, aujourd'hui sur iPhone.",
               "en": "MyIdeApp builds apps that do one thing and do it well: tracking your cycle, running without a social feed, drinking enough water, sticking to a budget, or unwinding with a puzzle game… They all follow the same rule: no account required, and your personal data stays on your phone. They're free to download, available today on iPhone.",
@@ -75,11 +75,11 @@ GROUPS = [
      {"fr": "Garder ses recettes au même endroit, même hors ligne, ou tenir un carnet de rencontres privé, protégé par Face ID.",
       "en": "Keep your recipes in one place, even offline, or keep a private dating journal protected by Face ID.",
       "es": "Guardar tus recetas en un solo lugar, incluso sin conexión, o llevar un diario de citas privado protegido con Face ID."}),
-    ("play", ["zenblox", "solune", "philtra", "verbalia"],
+    ("play", ["zenblox", "solune", "philtra", "verbalia", "xenora"],
      {"fr": ["Jouer", "en douceur"], "en": ["Play,", "gently"], "es": ["Jugar", "con calma"]},
-     {"fr": "Quatre jeux de réflexion, sans chrono ni pression : un puzzle de blocs, un solitaire, un tri de potions et des mots croisés en 6 langues. Gratuits, avec un défi chaque jour.",
-      "en": "Four puzzle games, with no timer and no pressure: a block puzzle, solitaire, potion sorting and word crosswords in 6 languages. Free, with a new challenge every day.",
-      "es": "Cuatro juegos de lógica, sin cronómetro ni presión: un puzle de bloques, un solitario, ordenar pociones y crucigramas en 6 idiomas. Gratis, con un reto cada día."}),
+     {"fr": "Cinq jeux : un puzzle de blocs, un solitaire, un tri de potions, des mots croisés en 6 langues et un jeu de stratégie spatiale. Gratuits, sans compte, jouables hors ligne.",
+      "en": "Five games: a block puzzle, solitaire, potion sorting, word crosswords in 6 languages and a space strategy game. Free, no account, playable offline.",
+      "es": "Cinco juegos: un puzle de bloques, un solitario, ordenar pociones, crucigramas en 6 idiomas y un juego de estrategia espacial. Gratis, sin cuenta, se juegan sin conexión."}),
 ]
 
 # Faits vérifiés le 2026-10-12 dans data/apps.json : Premium dès 0,99 €/mois (bientôt pour
@@ -213,7 +213,7 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(lang), encoding="utf-8")
     sitemap()
-    print("Ce qu'on fait : 3 pages (catalogue des 12 apps et 4 jeux), sitemap à jour")
+    print("Ce qu'on fait : 3 pages (catalogue des 12 apps et 5 jeux), sitemap à jour")
 
 
 if __name__ == "__main__":
