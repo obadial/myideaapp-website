@@ -36,16 +36,16 @@ T = {
     "sub": {"fr": "Cycle, course, hydratation, budget, Bourse, recettes, sommeil, jeux… Une app, une chose bien faite. Sans compte obligatoire.",
             "en": "Cycle, running, hydration, budget, stocks, recipes, sleep, games… One app, one thing done well. No account required.",
             "es": "Ciclo, correr, hidratación, presupuesto, bolsa, recetas, sueño, juegos… Una app, una cosa bien hecha. Sin cuenta obligatoria."},
-    "cta_apps": {"fr": "Voir les 17 apps", "en": "See the 17 apps", "es": "Ver las 17 apps"},
+    "cta_apps": {"fr": "Voir les 20 apps", "en": "See the 20 apps", "es": "Ver las 20 apps"},
     "cta_guides": {"fr": "Comparer avec Strava, Flo…", "en": "Compare with Strava, Flo…", "es": "Comparar con Strava, Flo…"},
-    "stats": {"fr": [("17", "apps iPhone"), ("9", "langues"), ("0", "compte obligatoire"), ("0 €", "pour télécharger")],
-              "en": [("17", "iPhone apps"), ("9", "languages"), ("0", "account required"), ("$0", "to download")],
-              "es": [("17", "apps para iPhone"), ("9", "idiomas"), ("0", "cuentas obligatorias"), ("0 €", "para descargar")]},
+    "stats": {"fr": [("20", "apps iPhone"), ("9", "langues"), ("0", "compte obligatoire"), ("0 €", "pour télécharger")],
+              "en": [("20", "iPhone apps"), ("9", "languages"), ("0", "account required"), ("$0", "to download")],
+              "es": [("20", "apps para iPhone"), ("9", "idiomas"), ("0", "cuentas obligatorias"), ("0 €", "para descargar")]},
     # Titres de section bicolores (première partie au dégradé du studio), façon wearebluefoxes.com
     "about_more": {"fr": "En savoir plus sur le studio", "en": "More about the studio", "es": "Más sobre el estudio"},
     "door_apps": {"fr": ["Nos", "apps"], "en": ["Our", "apps"], "es": ["Nuestras", "apps"]},
-    "door_apps_text": {"fr": "17 apps, de la santé intime à la Bourse, jusqu'aux jeux. Une app, un usage.", "en": "17 apps, from sexual health to the stock market to games. One app, one job.",
-                       "es": "17 apps, de la salud íntima a la bolsa y los juegos. Una app, un uso."},
+    "door_apps_text": {"fr": "20 apps, de la santé intime à la Bourse, jusqu'aux jeux. Une app, un usage.", "en": "20 apps, from sexual health to the stock market to games. One app, one job.",
+                       "es": "20 apps, de la salud íntima a la bolsa y los juegos. Una app, un uso."},
     "door_apps_cta": {"fr": "Voir le catalogue", "en": "See the catalog", "es": "Ver el catálogo"},
     "door_guides": {"fr": ["Les", "guides"], "en": ["The", "guides"], "es": ["Las", "guías"]},
     "door_guides_text": {"fr": "Nos comparatifs honnêtes face à Strava, Flo, MyFitnessPal…", "en": "Our honest comparisons with Strava, Flo, MyFitnessPal…",
@@ -146,7 +146,7 @@ def doors():
     path = SITE / "data/instagram.json"
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"accounts": {}}
     last = IG.latest_per_account(data, 1)
-    icons = "".join(f'<img src="assets/{a["slug"]}/icon-192.png" alt="" width="44" height="44" loading="lazy">' for a in APPS[:4] + GAMES)
+    icons = "".join(f'<img src="assets/{a["slug"]}/icon-192.png" alt="" width="44" height="44" loading="lazy">' for a in APPS[:4] + GAMES[:5])
 
     def r(l):
         guides = "".join(f'<span>{e(g["title"][l])}</span>' for g in GUIDES[:2])

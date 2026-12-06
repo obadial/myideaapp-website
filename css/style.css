@@ -2253,3 +2253,21 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 .app-card--xenora .app-card__subtitle { color: #4FE3FF; }
 .app-card--xenora .app-card__cta { background: rgba(79,227,255,0.14); border: 1px solid rgba(79,227,255,0.35); color: #4FE3FF; }
 .app-card--xenora:hover .app-card__cta { background: #4FE3FF; color: #070A1C; border-color: #4FE3FF; }
+.app-card--stackwave { background: linear-gradient(145deg, #120726 0%, #3A1768 50%, #1E0B3A 100%); }
+.app-card--stackwave::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(255,79,216,0.24) 0%, transparent 62%); pointer-events: none; }
+.app-card--stackwave .app-card__chip { background: rgba(255,79,216,0.18); color: #FF4FD8; }
+.app-card--stackwave .app-card__subtitle { color: #FF4FD8; }
+.app-card--stackwave .app-card__cta { background: rgba(255,79,216,0.14); border: 1px solid rgba(255,79,216,0.35); color: #FF4FD8; }
+.app-card--stackwave:hover .app-card__cta { background: #FF4FD8; color: #120726; border-color: #FF4FD8; }
+.app-card--pixelviper { background: linear-gradient(145deg, #04140C 0%, #15402F 50%, #08201A 100%); }
+.app-card--pixelviper::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(92,255,138,0.24) 0%, transparent 62%); pointer-events: none; }
+.app-card--pixelviper .app-card__chip { background: rgba(92,255,138,0.18); color: #5CFF8A; }
+.app-card--pixelviper .app-card__subtitle { color: #5CFF8A; }
+.app-card--pixelviper .app-card__cta { background: rgba(92,255,138,0.14); border: 1px solid rgba(92,255,138,0.35); color: #5CFF8A; }
+.app-card--pixelviper:hover .app-card__cta { background: #5CFF8A; color: #04140C; border-color: #5CFF8A; }
+.app-card--nebularaid { background: linear-gradient(145deg, #05021A 0%, #2A1660 50%, #120A33 100%); }
+.app-card--nebularaid::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(87,240,255,0.24) 0%, transparent 62%); pointer-events: none; }
+.app-card--nebularaid .app-card__chip { background: rgba(87,240,255,0.18); color: #57F0FF; }
+.app-card--nebularaid .app-card__subtitle { color: #57F0FF; }
+.app-card--nebularaid .app-card__cta { background: rgba(87,240,255,0.14); border: 1px solid rgba(87,240,255,0.35); color: #57F0FF; }
+.app-card--nebularaid:hover .app-card__cta { background: #57F0FF; color: #05021A; border-color: #57F0FF; }

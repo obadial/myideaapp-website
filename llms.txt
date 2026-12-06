@@ -170,3 +170,24 @@ Build. Defend. Conquer. Strategy · space colony · 30 sectors to conquer.
 - App Store: https://apps.apple.com/app/id6842968736
 - Price: free to download; optional in-app purchases.
 - Privacy policy: https://myideapp.com/xenora/privacy.html
+
+### Stackwave
+Falling blocks, in neon. Retro arcade · 150 missions · daily challenge.
+- Page: https://myideapp.com/en/stackwave/ (also in French: https://myideapp.com/stackwave/, Spanish: https://myideapp.com/es/stackwave/)
+- App Store: https://apps.apple.com/app/id6843155811
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/stackwave/privacy.html
+
+### Pixel Viper
+The snake game, in neon. Retro arcade · 120 missions · daily challenge.
+- Page: https://myideapp.com/en/pixelviper/ (also in French: https://myideapp.com/pixelviper/, Spanish: https://myideapp.com/es/pixelviper/)
+- App Store: https://apps.apple.com/app/id6843155990
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/pixelviper/privacy.html
+
+### Nebula Raid
+The arcade space shooter. Retro arcade · 100 missions · giant bosses.
+- Page: https://myideapp.com/en/nebularaid/ (also in French: https://myideapp.com/nebularaid/, Spanish: https://myideapp.com/es/nebularaid/)
+- App Store: https://apps.apple.com/app/id6843156207
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/nebularaid/privacy.html

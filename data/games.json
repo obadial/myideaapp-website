@@ -1,7 +1,7 @@
 {
   "_meta": {
     "updated": "2026-12-03",
-    "note": "Les 5 jeux du studio. Leurs pages FR/EN/ES sont écrites à la main (pas dérivées par build_lang_pages.py). Ce fichier alimente le catalogue (build_apps_page.py) et les images de partage (build_og.py). IDs App Store vérifiés par l'API iTunes lookup le 2026-12-03."
+    "note": "Les 8 jeux du studio. Leurs pages FR/EN/ES sont écrites à la main (pas dérivées par build_lang_pages.py). Ce fichier alimente le catalogue (build_apps_page.py) et les images de partage (build_og.py). IDs App Store vérifiés par l'API iTunes lookup le 2026-12-03."
   },
   "games": [
     {"slug": "zenblox", "name": "Zenblox", "appstore_id": "6840384708", "live": "2026-11-30",
@@ -13,6 +13,12 @@
     {"slug": "verbalia", "name": "Verbalia", "appstore_id": "6840719622", "live": "2026-11-30",
      "palette": ["#12132E", "#FFB86B", "#F6F4FF"]},
     {"slug": "xenora", "name": "Xenora", "appstore_id": "6842968736", "live": "2026-12-04",
-     "palette": ["#070A1C", "#4FE3FF", "#F6F4FF"]}
+     "palette": ["#070A1C", "#4FE3FF", "#F6F4FF"]},
+    {"slug": "stackwave", "name": "Stackwave", "appstore_id": "6843155811", "live": "2026-12-06",
+     "palette": ["#120726", "#FF4FD8", "#F6F4FF"]},
+    {"slug": "pixelviper", "name": "Pixel Viper", "appstore_id": "6843155990", "live": "2026-12-06",
+     "palette": ["#04140C", "#5CFF8A", "#F6F4FF"]},
+    {"slug": "nebularaid", "name": "Nebula Raid", "appstore_id": "6843156207", "live": "2026-12-06",
+     "palette": ["#05021A", "#57F0FF", "#F6F4FF"]}
   ]
 }
