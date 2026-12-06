@@ -5,13 +5,13 @@
 ## Apps
 
 ### Rhythm - Period Tracker
-Cycle, ovulation & fertility. Track your period, predict ovulation and understand your cycle — free to use, stored on your device, and without judgment.
+Cycle, fertility & pregnancy. Track your period, predict ovulation and understand your cycle — free to use, stored on your device, and without judgment.
 - Page: https://myideapp.com/en/rhythm/ (also in French: https://myideapp.com/rhythm/, Spanish: https://myideapp.com/es/rhythm/)
 - App Store: https://apps.apple.com/fr/app/id6767194298
-- Key features: Know your cycle; Log what matters; Medication reminders; Apple health; Home screen widget; Calendar sync; Insights; Privacy first
+- Key features: Know your cycle; Log what matters; A calendar that speaks plainly; Pregnancy mode; Intimacy & sexual health; Fertility signs; Lock rhythm; Medication reminders
 - Price: free to download; optional Premium $3.99/month or $24.99/year (France €3.99/€29.99)
-- Free: Period and ovulation predictions, 4 cycle phases, daily log (flow, pain, symptoms, mood), medication reminders, widget, calendar export
-- Premium adds: Advanced insights by cycle phase, PDF export for your doctor, no ads
+- Free: Period and ovulation predictions with a margin of error, 4 cycle phases, daily log (flow, pain, symptoms, mood, fertility signs), pregnancy mode, intimacy journal, STI screening, Face ID lock, medication reminders, widget, calendar export
+- Premium adds: Advanced insights by cycle phase, basal temperature chart, pregnancy tools (contractions, kicks, weight), PDF health report for your doctor, no ads
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/rhythm/privacy.html
 

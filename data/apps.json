@@ -50,14 +50,14 @@
         "annual_usd": "24.99"
       },
       "free": {
-        "fr": "Prédiction des règles et de l'ovulation, 4 phases du cycle, journal quotidien (flux, douleur, symptômes, humeur), rappels de médicaments, widget, export calendrier",
-        "en": "Period and ovulation predictions, 4 cycle phases, daily log (flow, pain, symptoms, mood), medication reminders, widget, calendar export",
-        "es": "Predicción de regla y ovulación, 4 fases del ciclo, diario (flujo, dolor, síntomas, ánimo), recordatorios de medicación, widget, exportación al calendario"
+        "fr": "Prédiction des règles et de l'ovulation avec marge d'erreur, 4 phases du cycle, journal quotidien (flux, douleur, symptômes, humeur, signes de fertilité), mode grossesse, journal intime, dépistages IST, verrouillage Face ID, rappels de médicaments, widget, export calendrier",
+        "en": "Period and ovulation predictions with a margin of error, 4 cycle phases, daily log (flow, pain, symptoms, mood, fertility signs), pregnancy mode, intimacy journal, STI screening, Face ID lock, medication reminders, widget, calendar export",
+        "es": "Predicción de regla y ovulación con margen de error, 4 fases del ciclo, diario (flujo, dolor, síntomas, ánimo, signos de fertilidad), modo embarazo, diario íntimo, pruebas de ITS, bloqueo con Face ID, recordatorios de medicación, widget, exportación al calendario"
       },
       "premium": {
-        "fr": "Analyses avancées par phase, export PDF pour le médecin, sans publicité",
-        "en": "Advanced insights by cycle phase, PDF export for your doctor, no ads",
-        "es": "Análisis avanzados por fase, exportación PDF para tu médico, sin anuncios"
+        "fr": "Analyses avancées par phase, courbe de température basale, outils de grossesse (contractions, mouvements, poids), rapport PDF pour le médecin, sans publicité",
+        "en": "Advanced insights by cycle phase, basal temperature chart, pregnancy tools (contractions, kicks, weight), PDF health report for your doctor, no ads",
+        "es": "Análisis avanzados por fase, gráfica de temperatura basal, herramientas de embarazo (contracciones, movimientos, peso), informe PDF para tu médico, sin anuncios"
       }
     },
     {
