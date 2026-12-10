@@ -26,22 +26,22 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="/css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="/css/style.css?v=3419f272">
+  <link rel="stylesheet" href="/css/style.css?v=5c61b80f">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <style>
     .navbar { --bg-raw: 253,246,240; background: rgba(253,246,240,0.85); }
-    .navbar__nav a { color: #5E6F6C; }
-    .navbar__nav a:hover, .navbar__nav a.active { color: #4A7C7E; }
-    .navbar__back { color: #5E6F6C; }
-    .navbar__back:hover { color: #4A7C7E; }
-    .hamburger span { background: #22312F; }
+    .navbar__nav a { color: #6B5E57; }
+    .navbar__nav a:hover, .navbar__nav a.active { color: #BF4E36; }
+    .navbar__back { color: #6B5E57; }
+    .navbar__back:hover { color: #BF4E36; }
+    .hamburger span { background: #2B2320; }
     .mobile-nav { background: #FDF6F0; border-top-color: rgba(74,124,126,0.15); }
-    .mobile-nav a { color: #5E6F6C; border-bottom-color: rgba(74,124,126,0.15); }
+    .mobile-nav a { color: #6B5E57; border-bottom-color: rgba(74,124,126,0.15); }
 
     .brand-mark {
       display: inline-flex; align-items: center; justify-content: center;
       width: 40px; height: 40px; border-radius: 11px;
-      background: linear-gradient(135deg, #4A7C7E, #E9C46A); font-size: 1.25rem;
+      background: linear-gradient(135deg, #BF4E36, #E9C46A); font-size: 1.25rem;
     }
     .brand-mark--lg { width: 84px; height: 84px; border-radius: 22px; font-size: 2.5rem; }
 
@@ -51,7 +51,7 @@
       padding: 5px 12px; border-radius: 100px;
       font-size: 0.8125rem; font-weight: 600;
       background: rgba(74,124,126,0.08); border: 1px solid rgba(74,124,126,0.18);
-      color: #22312F;
+      color: #2B2320;
     }
     .phase-dot { width: 8px; height: 8px; border-radius: 50%; }
 
@@ -60,7 +60,7 @@
     .store-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 12px 24px;
-      background: linear-gradient(135deg, #4A7C7E, #345758);
+      background: linear-gradient(135deg, #BF4E36, #9E3D29);
       color: #fff;
       border-radius: 12px;
       font-size: 0.9375rem; font-weight: 700;
@@ -87,6 +87,54 @@
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "EUR"
+    },
+    {
+      "@type": "Offer",
+      "name": "Premium monthly",
+      "price": "0.99",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0.99",
+        "priceCurrency": "EUR",
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Premium annual",
+      "price": "5.99",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "5.99",
+        "priceCurrency": "EUR",
+        "unitCode": "ANN"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Premium monthly",
+      "price": "0.99",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "0.99",
+        "priceCurrency": "USD",
+        "unitCode": "MON"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Premium annual",
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "4.99",
+        "priceCurrency": "USD",
+        "unitCode": "ANN"
+      }
     }
   ],
   "downloadUrl": "https://apps.apple.com/app/id6785071500",
@@ -109,14 +157,16 @@
   "featureList": [
     "Why you'll love it",
     "Free to use",
+    "Recipes from around the world",
+    "Adjust servings",
+    "Cooking mode",
     "Works offline",
     "Organize with tags",
     "Mark your favorites and search instantly",
     "Light and dark mode",
     "Available in 9 languages",
     "Private by design",
-    "Go premium (optional)",
-    "Subscription"
+    "Go premium (optional)"
   ],
   "sameAs": [
     "https://apps.apple.com/app/id6785071500"
@@ -204,10 +254,10 @@
           <p class="app-hero__description" data-i18n="myfoodbook_description">Guarda tus recetas, organízalas por etiquetas y encuentra tus favoritas al instante. Un cuaderno de recetas privado y sin conexión.</p>
 
           <div class="phases-strip">
-            <span class="phase-badge"><span class="phase-dot" style="background:#4A7C7E"></span><span data-i18n="myfoodbook_tag1">Recetas</span></span>
-            <span class="phase-badge"><span class="phase-dot" style="background:#E9C46A"></span><span data-i18n="myfoodbook_tag2">Etiquetas</span></span>
-            <span class="phase-badge"><span class="phase-dot" style="background:#E76F51"></span><span data-i18n="myfoodbook_tag3">Favoritas</span></span>
-            <span class="phase-badge"><span class="phase-dot" style="background:#345758"></span><span data-i18n="myfoodbook_tag4">Sin conexión</span></span>
+            <span class="phase-badge"><span class="phase-dot" style="background:#BF4E36"></span><span data-i18n="myfoodbook_tag1">Recetas</span></span>
+            <span class="phase-badge"><span class="phase-dot" style="background:#E9C46A"></span><span data-i18n="myfoodbook_tag2">Cocinas del mundo</span></span>
+            <span class="phase-badge"><span class="phase-dot" style="background:#E76F51"></span><span data-i18n="myfoodbook_tag3">Modo cocina</span></span>
+            <span class="phase-badge"><span class="phase-dot" style="background:#9E3D29"></span><span data-i18n="myfoodbook_tag4">Sin conexión</span></span>
           </div>
 
           <div class="app-hero__actions" style="margin-top:1.5rem">
@@ -241,15 +291,16 @@
       <div class="facts" data-lang-block="es" lang="es">
         <h2 class="facts__title">MyFoodBook en resumen</h2>
         <dl class="facts__list">
-          <dt>Precio</dt><dd>Descarga gratuita. La opción Premium llegará pronto.</dd>
-          <dt>Incluido gratis</dt><dd>Todas las funciones: recetas ilimitadas con fotos, ingredientes y pasos, etiquetas, favoritos, búsqueda, modo oscuro, sin conexión</dd>
-          <dt>Premium (próximamente)</dt><dd>Solo elimina los anuncios</dd>
+          <dt>Precio</dt><dd>Descarga gratuita. Premium opcional: 0,99 €/mes o 5,99 €/año (Estados Unidos: 0.99 $/mes o 4.99 $/año).</dd>
+          <dt>Incluido gratis</dt><dd>Recetas ilimitadas con fotos, ingredientes y pasos, etiquetas, favoritos, búsqueda, lista de la compra, raciones ajustables, modo cocina paso a paso con temporizador, 3 recetas gratis en cada cocina del mundo, modo oscuro, sin conexión</dd>
+          <dt>Premium añade</dt><dd>Sin anuncios, y todas las recetas de las cocinas del mundo (francesa, italiana, china) incluidas</dd>
           <dt>Datos</dt><dd>Guardados solo en tu dispositivo. Sin cuenta obligatoria y sin venta de datos.</dd>
           <dt>Publicidad</dt><dd>Anuncios a pantalla completa ocasionales en la versión gratuita, ninguno con Premium.</dd>
           <dt>Idiomas</dt><dd>9: inglés, francés, alemán, español, italiano, portugués (PT y BR), hindi, árabe</dd>
           <dt>Plataformas</dt><dd>iPhone (iOS 15.0+). Android: próximamente.</dd>
         </dl>
-        <p class="facts__date">Información verificada el 11 de octubre de 2026.</p>
+        <p class="facts__note">Sin suscripción, cada cocina del mundo también se desbloquea por separado: 1,99 € por cocina (12 recetas) o 6,99 € las tres, en compra única.</p>
+        <p class="facts__date">Información verificada el 10 de diciembre de 2026.</p>
       </div>
     </div>
   </section>
@@ -270,9 +321,9 @@
           <p class="feature-card__desc" data-i18n="myfoodbook_feat2_desc">Clasifica tus recetas por etiquetas (entrante, postre, vegetariano…) y encuéntralas fácilmente.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
-          <div class="feature-card__icon">⭐</div>
-          <h3 class="feature-card__title" data-i18n="myfoodbook_feat3_title">Favoritas</h3>
-          <p class="feature-card__desc" data-i18n="myfoodbook_feat3_desc">Marca tus recetas preferidas para acceder con un solo toque.</p>
+          <div class="feature-card__icon">🛒</div>
+          <h3 class="feature-card__title" data-i18n="myfoodbook_feat3_title">Lista de la compra</h3>
+          <p class="feature-card__desc" data-i18n="myfoodbook_feat3_desc">Envía los ingredientes de una receta a tu lista de la compra, ajustados al número de raciones.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-1">
           <div class="feature-card__icon">🔒</div>
@@ -280,14 +331,14 @@
           <p class="feature-card__desc" data-i18n="myfoodbook_feat4_desc">Tus recetas se almacenan en tu dispositivo. Sin conexión necesaria, privacidad respetada.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🚫</div>
-          <h3 class="feature-card__title" data-i18n="myfoodbook_feat5_title">Premium sin anuncios</h3>
-          <p class="feature-card__desc" data-i18n="myfoodbook_feat5_desc">Todas las funciones son gratuitas. Premium solo elimina la publicidad.</p>
+          <div class="feature-card__icon">🌍</div>
+          <h3 class="feature-card__title" data-i18n="myfoodbook_feat5_title">Cocinas del mundo</h3>
+          <p class="feature-card__desc" data-i18n="myfoodbook_feat5_desc">Cocina francesa, italiana y china: 12 recetas con fotos cada una, 3 de ellas gratis. Desbloquea el resto por cocina o con Premium.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
-          <div class="feature-card__icon">🌍</div>
-          <h3 class="feature-card__title" data-i18n="myfoodbook_feat6_title">9 idiomas</h3>
-          <p class="feature-card__desc" data-i18n="myfoodbook_feat6_desc">Disponible en 9 idiomas, con una interfaz cálida y limpia.</p>
+          <div class="feature-card__icon">⏱️</div>
+          <h3 class="feature-card__title" data-i18n="myfoodbook_feat6_title">Modo cocina</h3>
+          <p class="feature-card__desc" data-i18n="myfoodbook_feat6_desc">Un paso a la vez, en grande, con ingredientes para marcar y un temporizador cuando la receta indica un tiempo. La pantalla no se apaga.</p>
         </div>
       </div>
     </div>
@@ -436,7 +487,7 @@
     </div>
   </footer>
 
-  <script src="/js/i18n.js?v=f718a817"></script>
+  <script src="/js/i18n.js?v=9ff22ad7"></script>
   <script src="/js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

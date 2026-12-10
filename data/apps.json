@@ -39,7 +39,8 @@
   "apps": [
     {
       "slug": "rhythm",
-      "name": "Rhythm", "instagram": "rhythm.cycle.app",
+      "name": "Rhythm",
+      "instagram": "rhythm.cycle.app",
       "category": "health",
       "ios_min": "15.0",
       "apple_health": true,
@@ -50,19 +51,21 @@
         "annual_usd": "24.99"
       },
       "free": {
-        "fr": "Prédiction des règles et de l'ovulation avec marge d'erreur, 4 phases du cycle, journal quotidien (flux, douleur, symptômes, humeur, signes de fertilité), mode grossesse, journal intime, dépistages IST, verrouillage Face ID, rappels de médicaments, widget, export calendrier",
-        "en": "Period and ovulation predictions with a margin of error, 4 cycle phases, daily log (flow, pain, symptoms, mood, fertility signs), pregnancy mode, intimacy journal, STI screening, Face ID lock, medication reminders, widget, calendar export",
-        "es": "Predicción de regla y ovulación con margen de error, 4 fases del ciclo, diario (flujo, dolor, síntomas, ánimo, signos de fertilidad), modo embarazo, diario íntimo, pruebas de ITS, bloqueo con Face ID, recordatorios de medicación, widget, exportación al calendario"
+        "fr": "Prédiction des règles et de l'ovulation avec marge d'erreur, 4 phases du cycle, conseils du jour selon ta phase (bouger, manger, se reposer), journal quotidien (flux, douleur, symptômes, humeur, signes de fertilité), questions sur les cycles inhabituels, rappel du soir, mode grossesse, journal intime, dépistages IST, verrouillage Face ID, rappels de médicaments, widget, export calendrier",
+        "en": "Period and ovulation predictions with a margin of error, 4 cycle phases, daily tips for your phase (move, eat, rest), daily log (flow, pain, symptoms, mood, fertility signs), questions about unusual cycles, evening reminder, pregnancy mode, intimacy journal, STI screening, Face ID lock, medication reminders, widget, calendar export",
+        "es": "Predicción de regla y ovulación con margen de error, 4 fases del ciclo, consejos del día según tu fase (moverte, comer, descansar), diario (flujo, dolor, síntomas, ánimo, signos de fertilidad), preguntas sobre ciclos inusuales, recordatorio de la noche, modo embarazo, diario íntimo, pruebas de ITS, bloqueo con Face ID, recordatorios de medicación, widget, exportación al calendario"
       },
       "premium": {
         "fr": "Analyses avancées par phase, courbe de température basale, outils de grossesse (contractions, mouvements, poids), rapport PDF pour le médecin, sans publicité",
         "en": "Advanced insights by cycle phase, basal temperature chart, pregnancy tools (contractions, kicks, weight), PDF health report for your doctor, no ads",
         "es": "Análisis avanzados por fase, gráfica de temperatura basal, herramientas de embarazo (contracciones, movimientos, peso), informe PDF para tu médico, sin anuncios"
-      }
+      },
+      "updated": "2026-12-10"
     },
     {
       "slug": "runfree",
-      "name": "RunFree", "instagram": "runfree.app",
+      "name": "RunFree",
+      "instagram": "runfree.app",
       "category": "sport",
       "ios_min": "15.0",
       "apple_health": true,
@@ -89,7 +92,6 @@
       "category": "food",
       "ios_min": "15.0",
       "apple_health": false,
-      "premium_available": false,
       "price": {
         "monthly_eur": "0,99",
         "annual_eur": "5,99",
@@ -97,19 +99,26 @@
         "annual_usd": "4.99"
       },
       "free": {
-        "fr": "Toutes les fonctions : recettes illimitées avec photos, ingrédients et étapes, tags, favoris, recherche, mode sombre, hors ligne",
-        "en": "Every feature: unlimited recipes with photos, ingredients and steps, tags, favorites, search, dark mode, offline",
-        "es": "Todas las funciones: recetas ilimitadas con fotos, ingredientes y pasos, etiquetas, favoritos, búsqueda, modo oscuro, sin conexión"
+        "fr": "Recettes illimitées avec photos, ingrédients et étapes, tags, favoris, recherche, liste de courses, portions ajustables, mode cuisine pas à pas avec minuteur, 3 recettes offertes dans chaque cuisine du monde, mode sombre, hors ligne",
+        "en": "Unlimited recipes with photos, ingredients and steps, tags, favorites, search, shopping list, adjustable servings, step-by-step cooking mode with timer, 3 free recipes in every world cuisine, dark mode, offline",
+        "es": "Recetas ilimitadas con fotos, ingredientes y pasos, etiquetas, favoritos, búsqueda, lista de la compra, raciones ajustables, modo cocina paso a paso con temporizador, 3 recetas gratis en cada cocina del mundo, modo oscuro, sin conexión"
       },
       "premium": {
-        "fr": "Uniquement la suppression des publicités",
-        "en": "Only removes ads",
-        "es": "Solo elimina los anuncios"
-      }
+        "fr": "Sans publicité, et toutes les recettes des cuisines du monde (française, italienne, chinoise) incluses",
+        "en": "No ads, plus every recipe from the world cuisines (French, Italian, Chinese)",
+        "es": "Sin anuncios, y todas las recetas de las cocinas del mundo (francesa, italiana, china) incluidas"
+      },
+      "extra": {
+        "fr": "Sans abonnement, chaque cuisine du monde se débloque aussi à l'unité : 1,99 € la cuisine (12 recettes) ou 6,99 € les trois, en achat unique.",
+        "en": "Without a subscription, each world cuisine can also be unlocked on its own: €1.99 per cuisine (12 recipes) or €6.99 for all three, as a one-time purchase.",
+        "es": "Sin suscripción, cada cocina del mundo también se desbloquea por separado: 1,99 € por cocina (12 recetas) o 6,99 € las tres, en compra única."
+      },
+      "updated": "2026-12-10"
     },
     {
       "slug": "hydrome",
-      "name": "HydroMe", "instagram": "hydrome.app",
+      "name": "HydroMe",
+      "instagram": "hydrome.app",
       "category": "health",
       "ios_min": "16.0",
       "apple_health": false,
@@ -161,7 +170,8 @@
     },
     {
       "slug": "enjoymeal",
-      "name": "EnjoyMeal", "instagram": "enjoymeal.app",
+      "name": "EnjoyMeal",
+      "instagram": "enjoymeal.app",
       "category": "food",
       "ios_min": "16.0",
       "apple_health": false,
@@ -172,19 +182,21 @@
         "annual_usd": "24.99"
       },
       "free": {
-        "fr": "Journal des repas, recherche Open Food Facts et scan de codes-barres, anneau de calories et macros, objectifs personnalisés (Mifflin-St Jeor), rappels de repas, coach sportif",
-        "en": "Meal diary, Open Food Facts search and barcode scan, calorie ring and macros, personalised goals (Mifflin-St Jeor), meal reminders, sport coach",
-        "es": "Diario de comidas, búsqueda en Open Food Facts y escáner de códigos de barras, anillo de calorías y macros, objetivos personalizados (Mifflin-St Jeor), recordatorios, coach deportivo"
+        "fr": "Journal des repas, recherche Open Food Facts et scan de codes-barres, anneau de calories et macros, objectifs personnalisés (Mifflin-St Jeor), planning de la semaine avec liste de courses, suivi du poids, rappels de repas, coach sportif",
+        "en": "Meal diary, Open Food Facts search and barcode scan, calorie ring and macros, personalised goals (Mifflin-St Jeor), weekly meal plan with shopping list, weight logging, meal reminders, sport coach",
+        "es": "Diario de comidas, búsqueda en Open Food Facts y escáner de códigos de barras, anillo de calorías y macros, objetivos personalizados (Mifflin-St Jeor), plan semanal de comidas con lista de la compra, registro del peso, recordatorios, coach deportivo"
       },
       "premium": {
-        "fr": "Reconnaissance des repas par photo (IA, avec ta propre clé), suivi du poids, analyses sur 30 et 90 jours, export PDF, sans publicité",
-        "en": "AI meal photo recognition (with your own API key), weight tracking, 30 and 90-day insights, PDF export, no ads",
-        "es": "Reconocimiento de comidas por foto (IA, con tu propia clave), seguimiento del peso, análisis de 30 y 90 días, exportación PDF, sin anuncios"
-      }
+        "fr": "Reconnaissance des repas par photo (IA, avec ta propre clé), courbe d'évolution du poids, fibres, analyses sur 30 et 90 jours, historique complet du journal (7 derniers jours en gratuit), export PDF, sans publicité",
+        "en": "AI meal photo recognition (with your own API key), weight trend chart, fibre, 30 and 90-day insights, full diary history (last 7 days on the free plan), PDF export, no ads",
+        "es": "Reconocimiento de comidas por foto (IA, con tu propia clave), gráfica de evolución del peso, fibra, análisis de 30 y 90 días, historial completo del diario (últimos 7 días en la versión gratuita), exportación PDF, sin anuncios"
+      },
+      "updated": "2026-12-10"
     },
     {
       "slug": "chapter",
-      "name": "Chapter", "instagram": "chapter.dating.app",
+      "name": "Chapter",
+      "instagram": "chapter.dating.app",
       "category": "relationships",
       "ios_min": "16.0",
       "apple_health": false,
@@ -207,7 +219,8 @@
     },
     {
       "slug": "nova",
-      "name": "Nova", "instagram": "nova.myideapp",
+      "name": "Nova",
+      "instagram": "nova.myideapp",
       "category": "health",
       "ios_min": "15.0",
       "apple_health": false,
@@ -281,7 +294,8 @@
     },
     {
       "slug": "inhale",
-      "name": "Inhale", "instagram": "inhale.breath.app",
+      "name": "Inhale",
+      "instagram": "inhale.breath.app",
       "category": "wellbeing",
       "ios_min": "15.0",
       "apple_health": false,
@@ -304,7 +318,8 @@
     },
     {
       "slug": "budgetbrief",
-      "name": "MyBudgetBrief", "instagram": "mybudgetbrief.app",
+      "name": "MyBudgetBrief",
+      "instagram": "mybudgetbrief.app",
       "category": "finance",
       "ios_min": "16.0",
       "apple_health": false,

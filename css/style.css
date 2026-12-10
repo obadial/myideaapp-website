@@ -566,32 +566,32 @@ ul { list-style: none; }
   --bg2: #F2EFEA;
   --surface: #FFFFFF;
   --surface2: #F2EFEA;
-  --border: rgba(74,124,126,0.16);
-  --text: #22312F;
-  --text2: #5E6F6C;
-  --text3: #8A9794;
-  --primary: #4A7C7E;
-  --primary-dark: #345758;
+  --border: rgba(191,78,54,0.16);
+  --text: #2B2320;
+  --text2: #6B5E57;
+  --text3: #8C7D75;
+  --primary: #BF4E36;
+  --primary-dark: #9E3D29;
   --secondary: #E9C46A;
   --accent: #E9C46A;
-  --accent-light: rgba(74,124,126,0.12);
-  --hero-grad: linear-gradient(135deg, #FDF6F0 0%, #E0EAEA 50%, #FDF6F0 100%);
+  --accent-light: rgba(191,78,54,0.12);
+  --hero-grad: linear-gradient(135deg, #FDF6F0 0%, #FBE6DF 50%, #FDF6F0 100%);
 }
 [data-theme="legal-myfoodbook"] {
   --bg: #FDF6F0;
   --bg2: #F2EFEA;
   --surface: #FFFFFF;
-  --border: rgba(74,124,126,0.14);
-  --text: #22312F;
-  --text2: #5E6F6C;
-  --text3: #8A9794;
-  --primary: #4A7C7E;
+  --border: rgba(191,78,54,0.14);
+  --text: #2B2320;
+  --text2: #6B5E57;
+  --text3: #8C7D75;
+  --primary: #BF4E36;
   --secondary: #E9C46A;
 }
 [data-theme="stockwatch"] .logo-text,
 [data-theme="legal-stockwatch"] .logo-text { color: #16A34A; }
 [data-theme="myfoodbook"] .logo-text,
-[data-theme="legal-myfoodbook"] .logo-text { color: #4A7C7E; }
+[data-theme="legal-myfoodbook"] .logo-text { color: #BF4E36; }
 
 /* ─── Base Body ──────────────────────────────────────────── */
 body {

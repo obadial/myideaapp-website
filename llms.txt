@@ -10,7 +10,7 @@ Cycle, fertility & pregnancy. Track your period, predict ovulation and understan
 - App Store: https://apps.apple.com/fr/app/id6767194298
 - Key features: Know your cycle; Log what matters; A calendar that speaks plainly; Pregnancy mode; Intimacy & sexual health; Fertility signs; Lock rhythm; Medication reminders
 - Price: free to download; optional Premium $3.99/month or $24.99/year (France €3.99/€29.99)
-- Free: Period and ovulation predictions with a margin of error, 4 cycle phases, daily log (flow, pain, symptoms, mood, fertility signs), pregnancy mode, intimacy journal, STI screening, Face ID lock, medication reminders, widget, calendar export
+- Free: Period and ovulation predictions with a margin of error, 4 cycle phases, daily tips for your phase (move, eat, rest), daily log (flow, pain, symptoms, mood, fertility signs), questions about unusual cycles, evening reminder, pregnancy mode, intimacy journal, STI screening, Face ID lock, medication reminders, widget, calendar export
 - Premium adds: Advanced insights by cycle phase, basal temperature chart, pregnancy tools (contractions, kicks, weight), PDF health report for your doctor, no ads
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/rhythm/privacy.html
@@ -30,9 +30,10 @@ Private jogging & pace log. Run more. Stress less. Own your data.
 Recipes & shopping list. MyFoodBook is your personal recipe keeper — simple, warm and free to use.
 - Page: https://myideapp.com/en/myfoodbook/ (also in French: https://myideapp.com/myfoodbook/, Spanish: https://myideapp.com/es/myfoodbook/)
 - App Store: https://apps.apple.com/fr/app/id6785071500
-- Key features: Why you'll love it; Free to use; Works offline; Organize with tags; Mark your favorites and search instantly; Light and dark mode; Available in 9 languages; Private by design
-- Price: free to download; Premium option coming soon
-- Free: Every feature: unlimited recipes with photos, ingredients and steps, tags, favorites, search, dark mode, offline
+- Key features: Why you'll love it; Free to use; Recipes from around the world; Adjust servings; Cooking mode; Works offline; Organize with tags; Mark your favorites and search instantly
+- Price: free to download; optional Premium $0.99/month or $4.99/year (France €0.99/€5.99)
+- Free: Unlimited recipes with photos, ingredients and steps, tags, favorites, search, shopping list, adjustable servings, step-by-step cooking mode with timer, 3 free recipes in every world cuisine, dark mode, offline
+- Premium adds: No ads, plus every recipe from the world cuisines (French, Italian, Chinese)
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/myfoodbook/privacy.html
 
@@ -63,8 +64,8 @@ Intuitive Eating, No Diet. EnjoyMeal is your inclusive, science-backed nutrition
 - App Store: https://apps.apple.com/fr/app/id6768597883
 - Key features: Food diary; Calorie ring & macros; Personalized goals; Weight tracking; Insights & trends; Nutritional goals; Meal reminders; Sport coach
 - Price: free to download; optional Premium $3.99/month or $24.99/year (France €4.99/€29.99)
-- Free: Meal diary, Open Food Facts search and barcode scan, calorie ring and macros, personalised goals (Mifflin-St Jeor), meal reminders, sport coach
-- Premium adds: AI meal photo recognition (with your own API key), weight tracking, 30 and 90-day insights, PDF export, no ads
+- Free: Meal diary, Open Food Facts search and barcode scan, calorie ring and macros, personalised goals (Mifflin-St Jeor), weekly meal plan with shopping list, weight logging, meal reminders, sport coach
+- Premium adds: AI meal photo recognition (with your own API key), weight trend chart, fibre, 30 and 90-day insights, full diary history (last 7 days on the free plan), PDF export, no ads
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/enjoymeal/privacy.html
 

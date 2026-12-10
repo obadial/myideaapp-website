@@ -106,7 +106,7 @@ def box(app, lang):
         <dl class="facts__list">
 {dl}
         </dl>{extra}
-        <p class="facts__date">{html.escape(t('updated', lang, d=human_date(DATA['_meta']['updated'], lang)))}</p>
+        <p class="facts__date">{html.escape(t('updated', lang, d=human_date(app.get('updated', DATA['_meta']['updated']), lang)))}</p>
       </div>"""
 
 

@@ -27,7 +27,7 @@ OUT = SITE / "assets/og"
 # fond, couleur principale, texte : reprises des thèmes de style.css
 PALETTE = {
     "rhythm": ("#FDFAF8", "#C96B8A", "#2D1B24"), "runfree": ("#0D1117", "#FF6B35", "#F0F4F8"),
-    "myfoodbook": ("#FDF6F0", "#4A7C7E", "#22312F"), "hydrome": ("#F7FEFF", "#29B6F6", "#1A3A4A"),
+    "myfoodbook": ("#FDF6F0", "#BF4E36", "#2B2320"), "hydrome": ("#F7FEFF", "#29B6F6", "#1A3A4A"),
     "stockwatch": ("#0D1117", "#16A34A", "#F0F6FC"), "enjoymeal": ("#FAFAF8", "#FF6B35", "#2D2D2D"),
     "chapter": ("#120E14", "#B48CC8", "#F3ECF6"), "nova": ("#0F0E0C", "#C9A45A", "#F2EBD7"),
     "mantrame": ("#FDFAF5", "#7C9B7C", "#2D3A2D"), "lunarest": ("#0A0E1A", "#6B8DE3", "#EEF2FF"),
