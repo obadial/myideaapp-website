@@ -300,22 +300,28 @@
       "instagram": "inhale.breath.app",
       "category": "wellbeing",
       "ios_min": "15.0",
-      "apple_health": false,
+      "apple_health": true,
       "price": {
-        "monthly_eur": "4,99",
-        "annual_eur": "24,99",
+        "monthly_eur": "3,99",
+        "annual_eur": "19,99",
         "monthly_usd": "3.99",
-        "annual_usd": "22.99"
+        "annual_usd": "19.99"
       },
       "free": {
-        "fr": "Cohérence cardiaque (5-5), respiration carrée, 4-7-8, soupir physiologique",
-        "en": "Cardiac coherence (5-5), box breathing, 4-7-8, physiological sigh",
-        "es": "Coherencia cardíaca (5-5), respiración cuadrada, 4-7-8, suspiro fisiológico"
+        "fr": "Le SOS sans limite, 4 techniques jusqu’à 5 minutes, les vibrations, 2 sons, 3 rappels par jour, les 3 premiers jours de chaque parcours",
+        "en": "Unlimited SOS, 4 techniques up to 5 minutes, vibrations, 2 sounds, 3 reminders a day, the first 3 days of every path",
+        "es": "SOS sin límite, 4 técnicas de hasta 5 minutos, vibraciones, 2 sonidos, 3 recordatorios al día, los 3 primeros días de cada plan"
       },
       "premium": {
-        "fr": "Plus de 20 techniques (Wim Hof, Nadi Shodhana…), 5 programmes de 30 jours, mode SOS, statistiques, rappels, sans publicité",
-        "en": "20+ techniques (Wim Hof, Nadi Shodhana…), 5 30-day programs, SOS mode, stats, reminders, no ads",
-        "es": "Más de 20 técnicas (Wim Hof, Nadi Shodhana…), 5 programas de 30 días, modo SOS, estadísticas, recordatorios, sin anuncios"
+        "fr": "Les 12 techniques sans limite de durée, les parcours complets, la voix, tous les sons, le mode nuit, le journal complet, le pouls sur Apple Watch, sans publicité",
+        "en": "All 12 techniques with no time limit, full paths, voice, all sounds, night mode, full journal, heart rate on Apple Watch, no ads",
+        "es": "Las 12 técnicas sin límite de tiempo, planes completos, voz, todos los sonidos, modo noche, diario completo, pulso en Apple Watch, sin anuncios"
+      },
+      "updated": "2026-12-20",
+      "extra": {
+        "fr": "Aussi en paiement unique : accès à vie 29,99 €, Pack Sommeil 5,99 €, enlever la publicité 2,99 €. Inhale est une app de bien-être, pas un dispositif médical.",
+        "en": "Also as one-time purchases: lifetime access $29.99, Sleep pack $5.99, remove ads $2.99. Inhale is a wellness app, not a medical device.",
+        "es": "También en pago único: acceso de por vida 29,99 €, pack Sueño 5,99 €, quitar anuncios 2,99 €. Inhale es una app de bienestar, no un dispositivo médico."
       }
     },
     {

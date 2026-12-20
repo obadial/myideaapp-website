@@ -114,14 +114,14 @@ White noise, tracker & alarm. LunaRest is the sleep app that adapts to YOUR inte
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/lunarest/privacy.html
 
-### Inhale - Calm Breathing
-Anxiety & Stress Relief. Breathe better. Feel better.
+### Inhale: Breathing Exercises
+Panic relief, sleep & calm. Breathe with the sun. It rises, you breathe in. It sets, you breathe out. There is nothing else to learn.
 - Page: https://myideapp.com/en/inhale/ (also in French: https://myideapp.com/inhale/, Spanish: https://myideapp.com/es/inhale/)
 - App Store: https://apps.apple.com/fr/app/id6770456441
-- Key features: Cardiac Coherence (5-5); Box Breathing (4-4-4-4); 4-7-8 Breathing; Physiological Sigh; 5 themed 30-day programs; SOS mode; Advanced statistics; Smart reminders
-- Price: free to download; optional Premium $3.99/month or $22.99/year (France €4.99/€24.99)
-- Free: Cardiac coherence (5-5), box breathing, 4-7-8, physiological sigh
-- Premium adds: 20+ techniques (Wim Hof, Nadi Shodhana…), 5 30-day programs, SOS mode, stats, reminders, no ads
+- Key features: When it's too much; Pick what you need; 12 techniques; Eyes closed; Build the habit; Up to three reminders a day; Home Screen and Lock Screen widgets; Mindful minutes in the Health app
+- Price: free to download; optional Premium $3.99/month or $19.99/year (France €3.99/€19.99)
+- Free: Unlimited SOS, 4 techniques up to 5 minutes, vibrations, 2 sounds, 3 reminders a day, the first 3 days of every path
+- Premium adds: All 12 techniques with no time limit, full paths, voice, all sounds, night mode, full journal, heart rate on Apple Watch, no ads
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/inhale/privacy.html
 

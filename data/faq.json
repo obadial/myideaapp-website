@@ -442,9 +442,9 @@
      "es": "¿Qué técnicas de respiración ofrece Inhale?"
     },
     "a": {
-     "fr": "Cohérence cardiaque, Wim Hof, 4-7-8, box breathing et soupir physiologique — des techniques validées par des médecins et des chercheurs.",
-     "en": "Coherent breathing, Wim Hof, 4-7-8, box breathing and the physiological sigh — techniques backed by doctors and researchers.",
-     "es": "Coherencia cardíaca, Wim Hof, 4-7-8, respiración cuadrada y suspiro fisiológico — técnicas validadas por médicos e investigadores."
+     "fr": "Douze : cohérence cardiaque, respiration carrée, 4-7-8, soupir physiologique, résonance, respiration alternée et d'autres. Les quatre premières sont gratuites. Les études sur lesquelles elles s'appuient sont listées dans les réglages de l'app.",
+     "en": "Twelve: cardiac coherence, box breathing, 4-7-8, physiological sigh, resonance, alternate nostril and more. The first four are free. The studies behind them are listed in the app's settings.",
+     "es": "Doce: coherencia cardíaca, respiración cuadrada, 4-7-8, suspiro fisiológico, resonancia, respiración alterna y más. Las cuatro primeras son gratis. Los estudios en los que se basan están en los ajustes de la app."
     }
    },
    {
@@ -454,9 +454,21 @@
      "es": "¿Inhale puede ayudar en un ataque de pánico?"
     },
     "a": {
-     "fr": "Oui, un mode de 60 secondes de soupir physiologique aide à revenir au calme rapidement, où que tu sois.",
-     "en": "Yes, a 60-second physiological sigh mode helps you calm down quickly, wherever you are.",
-     "es": "Sí, un modo de 60 segundos de suspiro fisiológico te ayuda a recuperar la calma rápidamente, estés donde estés."
+     "fr": "Le bouton SOS lance tout de suite un exercice de respiration, puis propose de revenir à ce qui t'entoure ou d'appeler un proche. Il est gratuit et sans publicité. Inhale ne remplace pas un soin : si tu te sens en danger, appelle le 15 ou le 112.",
+     "en": "The SOS button starts a breathing exercise right away, then offers a grounding exercise or a call to someone you trust. It is free and without ads. Inhale does not replace care: if you feel in danger, call your local emergency number.",
+     "es": "El botón SOS inicia enseguida un ejercicio de respiración y luego propone volver a lo que te rodea o llamar a alguien de confianza. Es gratis y sin anuncios. Inhale no sustituye la atención médica: si estás en peligro, llama al número de emergencias."
+    }
+   },
+   {
+    "q": {
+     "fr": "Inhale fonctionne-t-elle sur Apple Watch ?",
+     "en": "Does Inhale work on Apple Watch?",
+     "es": "¿Inhale funciona en el Apple Watch?"
+    },
+    "a": {
+     "fr": "Oui. Tu peux lancer une séance ou le SOS depuis la montre. Avec Premium, tu vois aussi ton pouls pendant la séance.",
+     "en": "Yes. You can start a session or SOS from the watch. With Premium, you also see your heart rate during the session.",
+     "es": "Sí. Puedes iniciar una sesión o el SOS desde el reloj. Con Premium, también ves tu pulso durante la sesión."
     }
    },
    {
@@ -466,9 +478,9 @@
      "es": "¿Mis datos de respiración siguen siendo privados?"
     },
     "a": {
-     "fr": "Oui, toutes tes sessions restent sur ton appareil. Aucun tracking, aucune revente de données.",
-     "en": "Yes, all your sessions stay on your device. No tracking, no data resale.",
-     "es": "Sí, todas tus sesiones se quedan en tu dispositivo. Sin rastreo, sin reventa de datos."
+     "fr": "Oui. Tes séances, tes notes et ton pouls restent sur tes appareils et ne servent jamais à la publicité. Aucun compte n'est nécessaire. La version gratuite affiche des publicités, dont tu choisis le réglage.",
+     "en": "Yes. Your sessions, notes and heart rate stay on your devices and are never used for advertising. No account is needed. The free version shows ads, and you choose how they are set.",
+     "es": "Sí. Tus sesiones, tus notas y tu pulso se quedan en tus dispositivos y nunca se usan para publicidad. No hace falta cuenta. La versión gratuita muestra anuncios y tú eliges cómo."
     }
    }
   ],

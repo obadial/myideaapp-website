@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6770456441">
-  <title>Inhale — Guided breathing for stress, focus &amp; sleep</title>
-  <meta name="description" data-i18n-content="meta_inhale_desc" content="Inhale is a guided breathing and mindfulness app. Science-backed techniques, no data collection.">
+  <title>Inhale — Breathing exercises, sleep and a one-tap panic button</title>
+  <meta name="description" data-i18n-content="meta_inhale_desc" content="Inhale: guided breathing, cardiac coherence and a free SOS for panic. 12 techniques, paths, widgets and Apple Watch. No account needed.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Inhale — Guided breathing for stress, focus &amp; sleep">
-  <meta property="og:description" data-i18n-content="meta_inhale_desc" content="Inhale is a guided breathing and mindfulness app. Science-backed techniques, no data collection.">
+  <meta property="og:title" content="Inhale — Breathing exercises, sleep and a one-tap panic button">
+  <meta property="og:description" data-i18n-content="meta_inhale_desc" content="Inhale: guided breathing, cardiac coherence and a free SOS for panic. 12 techniques, paths, widgets and Apple Watch. No account needed.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://myideapp.com/en/inhale/">
   <meta property="og:image" content="https://myideapp.com/assets/og/inhale-en.jpg">
@@ -26,21 +26,21 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="/css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="/css/style.css?v=5c61b80f">
+  <link rel="stylesheet" href="/css/style.css?v=20c39ae0">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <style>
     .store-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 12px 24px;
-      background: #6B8FB8;
+      background: #D9431F;
       color: #fff;
       border-radius: 12px;
       font-size: 0.9375rem; font-weight: 700;
       text-decoration: none;
       transition: all 0.22s;
-      box-shadow: 0 4px 20px rgba(107,143,184,0.4);
+      box-shadow: 0 4px 20px rgba(242,82,46,0.4);
     }
-    .store-badge:hover { background: #3F5E85; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(107,143,184,0.5); }
+    .store-badge:hover { background: #B23312; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(242,82,46,0.5); }
     .store-badge svg { width: 20px; height: 20px; }
 
     /* Techniques chips */
@@ -53,22 +53,22 @@
       padding: 5px 14px;
       border-radius: 100px;
       font-size: 0.8125rem; font-weight: 600;
-      background: rgba(107,143,184,0.1);
-      border: 1px solid rgba(107,143,184,0.2);
-      color: #5A6B82;
+      background: rgba(242,82,46,0.1);
+      border: 1px solid rgba(242,82,46,0.2);
+      color: #4C6068;
     }
 
     /* Stats */
     .stats-row {
       display: flex; gap: 2rem;
       padding: 1.5rem 0;
-      border-top: 1px solid rgba(107,143,184,0.12);
-      border-bottom: 1px solid rgba(107,143,184,0.12);
+      border-top: 1px solid rgba(242,82,46,0.12);
+      border-bottom: 1px solid rgba(242,82,46,0.12);
       margin: 1.5rem 0;
     }
     .stat { text-align: center; }
-    .stat__value { font-size: 1.75rem; font-weight: 900; color: #6B8FB8; letter-spacing: -0.03em; }
-    .stat__label { font-size: 0.8125rem; color: #5A6B82; margin-top: 2px; }
+    .stat__value { font-size: 1.75rem; font-weight: 900; color: #D9431F; letter-spacing: -0.03em; }
+    .stat__label { font-size: 0.8125rem; color: #4C6068; margin-top: 2px; }
 
     /* Breath orb visual */
     .inhale-visual {
@@ -80,7 +80,7 @@
     .inhale-ring {
       position: absolute;
       border-radius: 50%;
-      border: 1px solid rgba(107,143,184,0.15);
+      border: 1px solid rgba(242,82,46,0.15);
       animation: pulse-ring 4s ease-in-out infinite;
     }
     .inhale-ring--1 { width: 200px; height: 200px; animation-delay: 0s; }
@@ -93,14 +93,14 @@
     .inhale-circle {
       width: 160px; height: 160px;
       border-radius: 50%;
-      background: radial-gradient(circle, #E8F1FB 0%, #6B8FB8 100%);
+      background: radial-gradient(circle, #E8F1FB 0%, #D9431F 100%);
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 0 60px rgba(107,143,184,0.4);
+      box-shadow: 0 0 60px rgba(242,82,46,0.4);
       animation: breathe 4s ease-in-out infinite;
     }
     @keyframes breathe {
-      0%, 100% { transform: scale(0.92); box-shadow: 0 0 40px rgba(107,143,184,0.3); }
-      50% { transform: scale(1.05); box-shadow: 0 0 80px rgba(107,143,184,0.6); }
+      0%, 100% { transform: scale(0.92); box-shadow: 0 0 40px rgba(242,82,46,0.3); }
+      50% { transform: scale(1.05); box-shadow: 0 0 80px rgba(242,82,46,0.6); }
     }
     .inhale-circle__inner {
       width: 100px; height: 100px;
@@ -127,9 +127,9 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Inhale",
-  "operatingSystem": "iOS",
+  "operatingSystem": "iOS, watchOS",
   "applicationCategory": "HealthApplication",
-  "description": "Inhale is a guided breathing and mindfulness app. Science-backed techniques, no data collection.",
+  "description": "Inhale: guided breathing, cardiac coherence and a free SOS for panic. 12 techniques, paths, widgets and Apple Watch. No account needed.",
   "url": "https://myideapp.com/en/inhale/",
   "offers": [
     {
@@ -152,11 +152,11 @@
     {
       "@type": "Offer",
       "name": "Premium annual",
-      "price": "22.99",
+      "price": "19.99",
       "priceCurrency": "USD",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "22.99",
+        "price": "19.99",
         "priceCurrency": "USD",
         "unitCode": "ANN"
       }
@@ -168,7 +168,7 @@
     "name": "MyIdeApp",
     "url": "https://myideapp.com/"
   },
-  "alternateName": "Inhale - Calm Breathing",
+  "alternateName": "Inhale: Breathing Exercises",
   "inLanguage": [
     "en",
     "fr",
@@ -180,16 +180,16 @@
     "ar"
   ],
   "featureList": [
-    "Cardiac Coherence (5-5)",
-    "Box Breathing (4-4-4-4)",
-    "4-7-8 Breathing",
-    "Physiological Sigh",
-    "5 themed 30-day programs",
-    "SOS mode",
-    "Advanced statistics",
-    "Smart reminders",
-    "Privacy Policy",
-    "Terms of Use"
+    "When it's too much",
+    "Pick what you need",
+    "12 techniques",
+    "Eyes closed",
+    "Build the habit",
+    "Up to three reminders a day",
+    "Home Screen and Lock Screen widgets",
+    "Mindful minutes in the Health app",
+    "Free",
+    "Premium"
   ],
   "sameAs": [
     "https://apps.apple.com/app/id6770456441",
@@ -279,27 +279,27 @@
             <img src="/assets/inhale/icon-192.png" alt="Inhale" class="app-hero__icon">
             <span class="app-hero__app-name">Inhale</span>
           </div>
-          <h1 class="app-hero__tagline" data-i18n="inhale_tagline">Breathe better, live better.</h1>
-          <p class="app-hero__subtitle" data-i18n="inhale_subtitle">Guided breathing for stress, focus &amp; sleep</p>
-          <p class="app-hero__description" data-i18n="inhale_description">Science-backed breathing techniques made accessible to everyone. Feel better from your very first session — no jargon, no friction.</p>
+          <h1 class="app-hero__tagline" data-i18n="inhale_tagline">Breathe with the sun.</h1>
+          <p class="app-hero__subtitle" data-i18n="inhale_subtitle">Breathing exercises, sleep and a one-tap panic button</p>
+          <p class="app-hero__description" data-i18n="inhale_description">The sun rises, you breathe in. It sets, you breathe out. There is nothing else to learn.</p>
 
           <div class="technique-chips">
             <span class="technique-chip">🫁 <span data-i18n="inhale_hchip1">Coherent breathing</span></span>
-            <span class="technique-chip">🟦 <span data-i18n="inhale_hchip2">Box breathing</span></span>
-            <span class="technique-chip">🌙 <span data-i18n="inhale_hchip3">4-7-8 Sleep</span></span>
-            <span class="technique-chip">⚡ <span data-i18n="inhale_hchip4">Wim Hof</span></span>
-            <span class="technique-chip">🧘 <span data-i18n="inhale_hchip5">Pranayama</span></span>
-            <span class="technique-chip">🚨 <span data-i18n="inhale_hchip6">SOS mode</span></span>
+            <span class="technique-chip">⬜ <span data-i18n="inhale_hchip2">Box breathing</span></span>
+            <span class="technique-chip">🌙 <span data-i18n="inhale_hchip3">4-7-8 for sleep</span></span>
+            <span class="technique-chip">⌚ <span data-i18n="inhale_hchip4">Apple Watch</span></span>
+            <span class="technique-chip">📱 <span data-i18n="inhale_hchip5">Widgets</span></span>
+            <span class="technique-chip">🛟 <span data-i18n="inhale_hchip6">Free SOS</span></span>
           </div>
 
           <div class="stats-row">
             <div class="stat">
-              <div class="stat__value">20+</div>
+              <div class="stat__value">12</div>
               <div class="stat__label" data-i18n="inhale_stat_techniques">Techniques</div>
             </div>
             <div class="stat">
-              <div class="stat__value">5</div>
-              <div class="stat__label" data-i18n="inhale_stat_programs">30-day Programs</div>
+              <div class="stat__value">3</div>
+              <div class="stat__label" data-i18n="inhale_stat_programs">Guided paths</div>
             </div>
             <div class="stat">
               <div class="stat__value">9</div>
@@ -343,15 +343,16 @@
       <div class="facts" data-lang-block="en" lang="en">
         <h2 class="facts__title">Inhale at a glance</h2>
         <dl class="facts__list">
-          <dt>Price</dt><dd>Free to download. Optional Premium: $3.99/month or $22.99/year (France: €4.99/month or €24.99/year).</dd>
-          <dt>Free features</dt><dd>Cardiac coherence (5-5), box breathing, 4-7-8, physiological sigh</dd>
-          <dt>Premium adds</dt><dd>20+ techniques (Wim Hof, Nadi Shodhana…), 5 30-day programs, SOS mode, stats, reminders, no ads</dd>
+          <dt>Price</dt><dd>Free to download. Optional Premium: $3.99/month or $19.99/year (France: €3.99/month or €19.99/year).</dd>
+          <dt>Free features</dt><dd>Unlimited SOS, 4 techniques up to 5 minutes, vibrations, 2 sounds, 3 reminders a day, the first 3 days of every path</dd>
+          <dt>Premium adds</dt><dd>All 12 techniques with no time limit, full paths, voice, all sounds, night mode, full journal, heart rate on Apple Watch, no ads</dd>
           <dt>Data</dt><dd>Stored only on your device. No account required, data never sold.</dd>
           <dt>Ads</dt><dd>Occasional full-screen ads in the free version, none with Premium.</dd>
           <dt>Languages</dt><dd>9: English, French, German, Spanish, Italian, Portuguese (PT and BR), Hindi, Arabic</dd>
-          <dt>Platforms</dt><dd>iPhone (iOS 15.0+). Android: coming soon.</dd>
+          <dt>Platforms</dt><dd>iPhone (iOS 15.0+), works with Apple Health. Android: coming soon.</dd>
         </dl>
-        <p class="facts__date">Information checked on October 11, 2026.</p>
+        <p class="facts__note">Also as one-time purchases: lifetime access $29.99, Sleep pack $5.99, remove ads $2.99. Inhale is a wellness app, not a medical device.</p>
+        <p class="facts__date">Information checked on December 20, 2026.</p>
       </div>
     </div>
   </section>
@@ -366,34 +367,34 @@
       <h2 class="section-title fade-up" data-i18n="inhale_feat_title">Features</h2>
       <div class="features-grid">
         <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">🫁</div>
-          <h3 class="feature-card__title" data-i18n="inhale_feat1_title">20+ guided techniques</h3>
-          <p class="feature-card__desc" data-i18n="inhale_feat1_desc">Cardiac coherence, Wim Hof, 4-7-8, box breathing — techniques validated by doctors and researchers.</p>
+          <div class="feature-card__icon">🛟</div>
+          <h3 class="feature-card__title" data-i18n="inhale_feat1_title">A free SOS</h3>
+          <p class="feature-card__desc" data-i18n="inhale_feat1_desc">When it's too much, one tap starts the exercise. No questions, no ads, no account.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">📅</div>
-          <h3 class="feature-card__title" data-i18n="inhale_feat2_title">30-day programs</h3>
-          <p class="feature-card__desc" data-i18n="inhale_feat2_desc">Anxiety, sleep, focus, sport, pain — guided journeys to lastingly transform your well-being.</p>
+          <div class="feature-card__icon">🫁</div>
+          <h3 class="feature-card__title" data-i18n="inhale_feat2_title">12 techniques</h3>
+          <p class="feature-card__desc" data-i18n="inhale_feat2_desc">Cardiac coherence, box breathing, 4-7-8, physiological sigh… Say what you need, Inhale picks for you.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
-          <div class="feature-card__icon">🚨</div>
-          <h3 class="feature-card__title" data-i18n="inhale_feat3_title">SOS mode</h3>
-          <p class="feature-card__desc" data-i18n="inhale_feat3_desc">Panic attack or acute stress? 60 seconds of physiological sigh to find calm, from anywhere.</p>
+          <div class="feature-card__icon">🎧</div>
+          <h3 class="feature-card__title" data-i18n="inhale_feat3_title">Eyes closed</h3>
+          <p class="feature-card__desc" data-i18n="inhale_feat3_desc">Sounds, vibrations and a voice guide you. You can put the phone down.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">📊</div>
-          <h3 class="feature-card__title" data-i18n="inhale_feat4_title">Stats &amp; streaks</h3>
-          <p class="feature-card__desc" data-i18n="inhale_feat4_desc">Track your progress, visualise your consistency and celebrate your achievements.</p>
+          <div class="feature-card__icon">📅</div>
+          <h3 class="feature-card__title" data-i18n="inhale_feat4_title">Paths of 7, 14 and 21 days</h3>
+          <p class="feature-card__desc" data-i18n="inhale_feat4_desc">For softer evenings, less stress, or to make cardiac coherence a habit. A few minutes a day.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🔔</div>
-          <h3 class="feature-card__title" data-i18n="inhale_feat5_title">Personal reminders</h3>
-          <p class="feature-card__desc" data-i18n="inhale_feat5_desc">Build a habit with daily reminders at the time that suits you.</p>
+          <div class="feature-card__icon">📊</div>
+          <h3 class="feature-card__title" data-i18n="inhale_feat5_title">See what helps you</h3>
+          <p class="feature-card__desc" data-i18n="inhale_feat5_desc">Note your tension before and after. After a few sessions, you know which exercise does you the most good.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
-          <div class="feature-card__icon">🔒</div>
-          <h3 class="feature-card__title" data-i18n="inhale_feat6_title">Privacy</h3>
-          <p class="feature-card__desc" data-i18n="inhale_feat6_desc">All your breathing data stays on your device. Never sold, never tracked.</p>
+          <div class="feature-card__icon">⌚</div>
+          <h3 class="feature-card__title" data-i18n="inhale_feat6_title">Apple Watch, widgets and Health</h3>
+          <p class="feature-card__desc" data-i18n="inhale_feat6_desc">Breathe from your wrist and see your heart rate during the session. Your sessions and heart rate stay on your devices.</p>
         </div>
       </div>
     </div>
@@ -431,15 +432,19 @@
       <div class="faq" style="max-width:760px;margin:2rem auto 0;">
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Which breathing techniques does Inhale offer?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Coherent breathing, Wim Hof, 4-7-8, box breathing and the physiological sigh — techniques backed by doctors and researchers.</p>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Twelve: cardiac coherence, box breathing, 4-7-8, physiological sigh, resonance, alternate nostril and more. The first four are free. The studies behind them are listed in the app's settings.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Can Inhale help during a panic attack?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, a 60-second physiological sigh mode helps you calm down quickly, wherever you are.</p>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">The SOS button starts a breathing exercise right away, then offers a grounding exercise or a call to someone you trust. It is free and without ads. Inhale does not replace care: if you feel in danger, call your local emergency number.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Does Inhale work on Apple Watch?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes. You can start a session or SOS from the watch. With Premium, you also see your heart rate during the session.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Does my breathing data stay private?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, all your sessions stay on your device. No tracking, no data resale.</p>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes. Your sessions, notes and heart rate stay on your devices and are never used for advertising. No account is needed. The free version shows ads, and you choose how they are set.</p>
         </details>
       </div>
       </div>
@@ -457,7 +462,7 @@
       "name": "Which breathing techniques does Inhale offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Coherent breathing, Wim Hof, 4-7-8, box breathing and the physiological sigh — techniques backed by doctors and researchers."
+        "text": "Twelve: cardiac coherence, box breathing, 4-7-8, physiological sigh, resonance, alternate nostril and more. The first four are free. The studies behind them are listed in the app's settings."
       }
     },
     {
@@ -465,7 +470,15 @@
       "name": "Can Inhale help during a panic attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, a 60-second physiological sigh mode helps you calm down quickly, wherever you are."
+        "text": "The SOS button starts a breathing exercise right away, then offers a grounding exercise or a call to someone you trust. It is free and without ads. Inhale does not replace care: if you feel in danger, call your local emergency number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Inhale work on Apple Watch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can start a session or SOS from the watch. With Premium, you also see your heart rate during the session."
       }
     },
     {
@@ -473,7 +486,7 @@
       "name": "Does my breathing data stay private?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, all your sessions stay on your device. No tracking, no data resale."
+        "text": "Yes. Your sessions, notes and heart rate stay on your devices and are never used for advertising. No account is needed. The free version shows ads, and you choose how they are set."
       }
     }
   ]
@@ -544,7 +557,7 @@
     </div>
   </footer>
 
-  <script src="/js/i18n.js?v=d5bbddae"></script>
+  <script src="/js/i18n.js?v=2688d6bf"></script>
   <script src="/js/main.js?v=b0ea66a4"></script>
 </body>
 </html>
