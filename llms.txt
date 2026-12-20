@@ -19,10 +19,10 @@ Cycle, fertility & pregnancy. Track your period, predict ovulation and understan
 Private jogging & pace log. Run more. Stress less. Own your data.
 - Page: https://myideapp.com/en/runfree/ (also in French: https://myideapp.com/runfree/, Spanish: https://myideapp.com/es/runfree/)
 - App Store: https://apps.apple.com/fr/app/id6772151593
-- Key features: GPS run tracking; Full run history; 5 run types; 1 built-in training plan; Personal records; Training calendar; 4 training plans; Custom plan builder
+- Key features: GPS run tracking; Voice announcements; Reminders; Full run history; 5 run types; Beginner 5k plan; Training calendar; 10k, Half marathon and Marathon plans
 - Price: free to download; optional Premium $3.99/month or $17.99/year (France €3.99/€19.99)
-- Free: GPS tracking (pace, distance, map), full history, 5 run types, 8-week beginner 5k plan, 1k and 5k records, training calendar
-- Premium adds: 4 plans (5k to marathon, up to 16 weeks), custom plan builder, advanced stats, pace zones, records up to the marathon, no ads
+- Free: GPS tracking (pace, distance, map), voice announcements, reminders, full history, 5 run types, 8-week beginner 5k plan, 1k and 5k records, weekly stats, training calendar
+- Premium adds: 10k, half marathon and marathon plans (up to 16 weeks), custom plan builder, per-kilometre splits, progress charts, records up to the marathon, no ads
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/runfree/privacy.html
 
@@ -30,20 +30,21 @@ Private jogging & pace log. Run more. Stress less. Own your data.
 Recipes & shopping list. MyFoodBook is your personal recipe keeper — simple, warm and free to use.
 - Page: https://myideapp.com/en/myfoodbook/ (also in French: https://myideapp.com/myfoodbook/, Spanish: https://myideapp.com/es/myfoodbook/)
 - App Store: https://apps.apple.com/fr/app/id6785071500
-- Key features: Why you'll love it; Free to use; Recipes from around the world; Adjust servings; Cooking mode; Works offline; Organize with tags; Mark your favorites and search instantly
+- Key features: Why you'll love it; Import a recipe from the web; Free to use; Recipes from around the world; Adjust servings; Cooking mode; Works offline; Organize with tags
 - Price: free to download; optional Premium $0.99/month or $4.99/year (France €0.99/€5.99)
-- Free: Unlimited recipes with photos, ingredients and steps, tags, favorites, search, shopping list, adjustable servings, step-by-step cooking mode with timer, 3 free recipes in every world cuisine, dark mode, offline
+- Free: Recipe import from a link, unlimited recipes with photos, ingredients and steps, tags, favorites, search, shopping list, adjustable servings, step-by-step cooking mode with timer, 3 free recipes in every world cuisine, dark mode, offline
 - Premium adds: No ads, plus every recipe from the world cuisines (French, Italian, Chinese)
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/myfoodbook/privacy.html
 
 ### HydroMe - Water Tracker
-Daily Drink Reminder. HydroMe is a minimalist hydration tracker built around one simple idea: staying hydrated should be effortless.
+Daily Drink Reminder. HydroMe helps you drink enough water, without thinking about it.
 - Page: https://myideapp.com/en/hydrome/ (also in French: https://myideapp.com/hydrome/, Spanish: https://myideapp.com/es/hydrome/)
 - App Store: https://apps.apple.com/fr/app/id6774221997
-- Key features: Beautiful animated progress ring; Daily goal with streak counter; Weekly history view; Up to 3 daily reminders; Metric (ml) and imperial (oz) units; 9 languages supported; Privacy Policy; Support
-- Price: free to download; Premium option coming soon
-- Free: One-tap drink logging, daily goal and streak, 6 drink types with hydration coefficients, weekly history, 3 reminders, ml or oz
+- Key features: Free; Streak, badges and a 7-day challenge; Lock Screen widgets; ml or oz, 9 languages; Hydrome pro; No ads; Home Screen widget; 30-day stats
+- Price: free to download; optional Premium $0.99/month or $8.99/year (France €0.99/€9.99)
+- Free: One-tap drink logging, plant and garden, a goal you pick or have calculated, 6 drink types with hydration coefficients, 3 reminders a day, streak, badges and a 7-day challenge, last 7 days of stats, Lock Screen widgets, ml or oz
+- Premium adds: No ads, Home Screen widget, 30-day stats, 14- and 30-day challenges, your own drinks, caffeine tracking, up to 8 reminders a day, Apple Health sync
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/hydrome/privacy.html
 
@@ -51,10 +52,10 @@ Daily Drink Reminder. HydroMe is a minimalist hydration tracker built around one
 Stocks, portfolio & alerts. StockWatch is the simple, educational way to follow the stock market — without risking a cent.
 - Page: https://myideapp.com/en/stockwatch/ (also in French: https://myideapp.com/stockwatch/, Spanish: https://myideapp.com/es/stockwatch/)
 - App Store: https://apps.apple.com/fr/app/id6785483739
-- Key features: What you can do; Virtual portfolio; Price alerts (you set the threshold); Market overview; DCA simulator to learn dollar-cost averaging; Learn; Market news; Privacy first
+- Key features: What you can do; Calendar; Lesson of the day; Challenge of the month; Weekly recap of your list; Virtual portfolio; Price alerts (you set the threshold); Market overview
 - Price: free to download; optional Premium $3.99/month or $24.99/year (France €3.99/€24.99)
-- Free: Watchlist (10 stocks) with live prices, 1 virtual portfolio, 3 price alerts, S&P 500 comparison, sector heatmap, DCA simulator, glossary, news
-- Premium adds: Unlimited watchlist and alerts, multiple portfolios, no ads
+- Free: Watchlist (10 stocks) with live prices, 1 virtual portfolio, 3 price alerts, earnings and dividend calendar (5 stocks), lesson of the day, monthly challenge, weekly recap, S&P 500 comparison, sector heatmap, DCA simulator, glossary, news
+- Premium adds: Unlimited watchlist and alerts, calendar for all your stocks, Home Screen widget, multiple portfolios, no ads
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/stockwatch/privacy.html
 

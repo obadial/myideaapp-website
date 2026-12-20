@@ -76,15 +76,16 @@
         "annual_usd": "17.99"
       },
       "free": {
-        "fr": "Suivi GPS (allure, distance, carte), historique complet, 5 types de séance, plan 5 km débutant (8 semaines), records 1 et 5 km, calendrier",
-        "en": "GPS tracking (pace, distance, map), full history, 5 run types, 8-week beginner 5k plan, 1k and 5k records, training calendar",
-        "es": "Seguimiento GPS (ritmo, distancia, mapa), historial completo, 5 tipos de sesión, plan 5 km principiante (8 semanas), récords de 1 y 5 km, calendario"
+        "fr": "Suivi GPS (allure, distance, carte), annonces vocales, rappels, historique complet, 5 types de séance, plan 5 km débutant (8 semaines), records 1 et 5 km, statistiques de la semaine, calendrier",
+        "en": "GPS tracking (pace, distance, map), voice announcements, reminders, full history, 5 run types, 8-week beginner 5k plan, 1k and 5k records, weekly stats, training calendar",
+        "es": "Seguimiento GPS (ritmo, distancia, mapa), avisos de voz, recordatorios, historial completo, 5 tipos de sesión, plan 5 km principiante (8 semanas), récords de 1 y 5 km, estadísticas de la semana, calendario"
       },
       "premium": {
-        "fr": "4 plans (5 km à marathon, jusqu'à 16 semaines), plan sur mesure, statistiques avancées, zones d'allure, records jusqu'au marathon, sans publicité",
-        "en": "4 plans (5k to marathon, up to 16 weeks), custom plan builder, advanced stats, pace zones, records up to the marathon, no ads",
-        "es": "4 planes (5 km a maratón, hasta 16 semanas), plan a medida, estadísticas avanzadas, zonas de ritmo, récords hasta el maratón, sin anuncios"
-      }
+        "fr": "Plans 10 km, semi-marathon et marathon (jusqu'à 16 semaines), plan sur mesure, temps au kilomètre, graphiques de progression, records jusqu'au marathon, sans publicité",
+        "en": "10k, half marathon and marathon plans (up to 16 weeks), custom plan builder, per-kilometre splits, progress charts, records up to the marathon, no ads",
+        "es": "Planes de 10 km, media maratón y maratón (hasta 16 semanas), plan a medida, tiempos por kilómetro, gráficos de progreso, récords hasta el maratón, sin anuncios"
+      },
+      "updated": "2026-12-20"
     },
     {
       "slug": "myfoodbook",
@@ -99,9 +100,9 @@
         "annual_usd": "4.99"
       },
       "free": {
-        "fr": "Recettes illimitées avec photos, ingrédients et étapes, tags, favoris, recherche, liste de courses, portions ajustables, mode cuisine pas à pas avec minuteur, 3 recettes offertes dans chaque cuisine du monde, mode sombre, hors ligne",
-        "en": "Unlimited recipes with photos, ingredients and steps, tags, favorites, search, shopping list, adjustable servings, step-by-step cooking mode with timer, 3 free recipes in every world cuisine, dark mode, offline",
-        "es": "Recetas ilimitadas con fotos, ingredientes y pasos, etiquetas, favoritos, búsqueda, lista de la compra, raciones ajustables, modo cocina paso a paso con temporizador, 3 recetas gratis en cada cocina del mundo, modo oscuro, sin conexión"
+        "fr": "Import de recettes par lien, recettes illimitées avec photos, ingrédients et étapes, tags, favoris, recherche, liste de courses, portions ajustables, mode cuisine pas à pas avec minuteur, 3 recettes offertes dans chaque cuisine du monde, mode sombre, hors ligne",
+        "en": "Recipe import from a link, unlimited recipes with photos, ingredients and steps, tags, favorites, search, shopping list, adjustable servings, step-by-step cooking mode with timer, 3 free recipes in every world cuisine, dark mode, offline",
+        "es": "Importación de recetas con su enlace, recetas ilimitadas con fotos, ingredientes y pasos, etiquetas, favoritos, búsqueda, lista de la compra, raciones ajustables, modo cocina paso a paso con temporizador, 3 recetas gratis en cada cocina del mundo, modo oscuro, sin conexión"
       },
       "premium": {
         "fr": "Sans publicité, et toutes les recettes des cuisines du monde (française, italienne, chinoise) incluses",
@@ -113,7 +114,7 @@
         "en": "Without a subscription, each world cuisine can also be unlocked on its own: €1.99 per cuisine (12 recipes) or €6.99 for all three, as a one-time purchase.",
         "es": "Sin suscripción, cada cocina del mundo también se desbloquea por separado: 1,99 € por cocina (12 recetas) o 6,99 € las tres, en compra única."
       },
-      "updated": "2026-12-10"
+      "updated": "2026-12-20"
     },
     {
       "slug": "hydrome",
@@ -122,7 +123,6 @@
       "category": "health",
       "ios_min": "16.0",
       "apple_health": false,
-      "premium_available": false,
       "price": {
         "monthly_eur": "0,99",
         "annual_eur": "9,99",
@@ -130,15 +130,16 @@
         "annual_usd": "8.99"
       },
       "free": {
-        "fr": "Ajout d'une boisson en un geste, objectif quotidien et série, 6 boissons avec coefficient d'hydratation, historique de la semaine, 3 rappels, ml ou oz",
-        "en": "One-tap drink logging, daily goal and streak, 6 drink types with hydration coefficients, weekly history, 3 reminders, ml or oz",
-        "es": "Registro de bebidas con un toque, objetivo diario y racha, 6 bebidas con coeficiente de hidratación, historial semanal, 3 recordatorios, ml u oz"
+        "fr": "Ajout d'une boisson en un geste, plante et jardin, objectif choisi ou calculé, 6 boissons avec coefficient d'hydratation, 3 rappels par jour, série, badges et défi de 7 jours, 7 derniers jours de statistiques, widgets de l'écran verrouillé, ml ou oz",
+        "en": "One-tap drink logging, plant and garden, a goal you pick or have calculated, 6 drink types with hydration coefficients, 3 reminders a day, streak, badges and a 7-day challenge, last 7 days of stats, Lock Screen widgets, ml or oz",
+        "es": "Registro de bebidas con un toque, planta y jardín, objetivo elegido o calculado, 6 bebidas con coeficiente de hidratación, 3 recordatorios al día, racha, insignias y reto de 7 días, estadísticas de los últimos 7 días, widgets de la pantalla bloqueada, ml u oz"
       },
       "premium": {
-        "fr": "Statistiques sur 30 jours, widget, synchronisation Apple Santé, jusqu'à 5 rappels intelligents, sans publicité",
-        "en": "30-day statistics, widget, Apple Health sync, up to 5 smart reminders, no ads",
-        "es": "Estadísticas de 30 días, widget, sincronización con Apple Salud, hasta 5 recordatorios inteligentes, sin anuncios"
-      }
+        "fr": "Sans publicité, widget de l'écran d'accueil, statistiques sur 30 jours, défis de 14 et 30 jours, tes propres boissons, suivi de la caféine, jusqu'à 8 rappels par jour, synchronisation Apple Santé",
+        "en": "No ads, Home Screen widget, 30-day stats, 14- and 30-day challenges, your own drinks, caffeine tracking, up to 8 reminders a day, Apple Health sync",
+        "es": "Sin anuncios, widget de la pantalla de inicio, estadísticas de 30 días, retos de 14 y 30 días, tus propias bebidas, control de cafeína, hasta 8 recordatorios al día, sincronización con Apple Salud"
+      },
+      "updated": "2026-12-20"
     },
     {
       "slug": "stockwatch",
@@ -153,20 +154,21 @@
         "annual_usd": "24.99"
       },
       "free": {
-        "fr": "Liste de suivi (10 actions) avec cours en direct, 1 portefeuille virtuel, 3 alertes de prix, comparaison au S&P 500, heatmap des secteurs, simulateur DCA, lexique, actualités",
-        "en": "Watchlist (10 stocks) with live prices, 1 virtual portfolio, 3 price alerts, S&P 500 comparison, sector heatmap, DCA simulator, glossary, news",
-        "es": "Lista de seguimiento (10 acciones) con cotizaciones en directo, 1 cartera virtual, 3 alertas de precio, comparación con el S&P 500, mapa de sectores, simulador DCA, glosario, noticias"
+        "fr": "Liste de suivi (10 actions) avec cours en direct, 1 portefeuille virtuel, 3 alertes de prix, calendrier des résultats et dividendes (5 actions), leçon du jour, défi du mois, bilan de la semaine, comparaison au S&P 500, heatmap des secteurs, simulateur DCA, lexique, actualités",
+        "en": "Watchlist (10 stocks) with live prices, 1 virtual portfolio, 3 price alerts, earnings and dividend calendar (5 stocks), lesson of the day, monthly challenge, weekly recap, S&P 500 comparison, sector heatmap, DCA simulator, glossary, news",
+        "es": "Lista de seguimiento (10 acciones) con cotizaciones en directo, 1 cartera virtual, 3 alertas de precio, calendario de resultados y dividendos (5 acciones), lección del día, reto del mes, resumen semanal, comparación con el S&P 500, mapa de sectores, simulador DCA, glosario, noticias"
       },
       "premium": {
-        "fr": "Liste de suivi et alertes illimitées, portefeuilles multiples, sans publicité",
-        "en": "Unlimited watchlist and alerts, multiple portfolios, no ads",
-        "es": "Lista y alertas ilimitadas, varias carteras, sin anuncios"
+        "fr": "Liste de suivi et alertes illimitées, calendrier de toutes tes actions, widget de l'écran d'accueil, portefeuilles multiples, sans publicité",
+        "en": "Unlimited watchlist and alerts, calendar for all your stocks, Home Screen widget, multiple portfolios, no ads",
+        "es": "Lista y alertas ilimitadas, calendario de todas tus acciones, widget de la pantalla de inicio, varias carteras, sin anuncios"
       },
       "extra": {
         "fr": "Outil pédagogique : aucun ordre réel, jamais connecté à une banque ou un courtier, pas de conseil financier.",
         "en": "Educational tool: no real trades, never connected to a bank or broker, not financial advice.",
         "es": "Herramienta educativa: sin operaciones reales, nunca conectada a un banco o bróker, no es asesoramiento financiero."
-      }
+      },
+      "updated": "2026-12-20"
     },
     {
       "slug": "enjoymeal",

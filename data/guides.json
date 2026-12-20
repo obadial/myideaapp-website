@@ -63,9 +63,9 @@
            {"fr": "Communauté et défis Nike", "en": "Nike community and challenges", "es": "Comunidad y retos de Nike"}]}
       ],
       "why": {
-        "fr": ["Aucun compte à créer : tu ouvres l'app et tu cours.", "Tes parcours ne quittent jamais ton téléphone, il n'y a donc rien à rendre privé.", "Gratuit pour le suivi GPS, l'historique et un plan 5 km de 8 semaines.", "Premium (3,99 €/mois ou 19,99 €/an) pour 4 plans jusqu'au marathon, le plan sur mesure et les zones d'allure."],
-        "en": ["No account to create: open the app and run.", "Your routes never leave your phone, so there is nothing to make private.", "Free for GPS tracking, history and an 8-week 5k plan.", "Premium ($3.99/month or $17.99/year) adds 4 plans up to the marathon, a custom plan builder and pace zones."],
-        "es": ["Sin cuenta: abres la app y corres.", "Tus recorridos nunca salen de tu teléfono, así que no hay nada que ocultar.", "Gratis para el GPS, el historial y un plan de 5 km de 8 semanas.", "Premium (3,99 €/mes o 19,99 €/año) añade 4 planes hasta el maratón, plan a medida y zonas de ritmo."]
+        "fr": ["Aucun compte à créer : tu ouvres l'app et tu cours.", "Tes parcours ne quittent jamais ton téléphone, il n'y a donc rien à rendre privé.", "Gratuit pour le suivi GPS, les annonces vocales, l'historique et un plan 5 km de 8 semaines.", "Premium (3,99 €/mois ou 19,99 €/an) pour les plans jusqu'au marathon, le plan sur mesure et les temps au kilomètre."],
+        "en": ["No account to create: open the app and run.", "Your routes never leave your phone, so there is nothing to make private.", "Free for GPS tracking, voice announcements, history and an 8-week 5k plan.", "Premium ($3.99/month or $17.99/year) adds plans up to the marathon, a custom plan builder and per-kilometre splits."],
+        "es": ["Sin cuenta: abres la app y corres.", "Tus recorridos nunca salen de tu teléfono, así que no hay nada que ocultar.", "Gratis para el GPS, los avisos de voz, el historial y un plan de 5 km de 8 semanas.", "Premium (3,99 €/mes o 19,99 €/año) añade planes hasta el maratón, plan a medida y tiempos por kilómetro."]
       },
       "when_other": {
         "fr": "Choisis Strava si la communauté te pousse à sortir courir : suivre tes amis, comparer tes temps sur des segments et rejoindre des clubs, c'est précisément ce que RunFree ne fait pas. Choisis Nike Run Club si tu veux des séances guidées gratuites et que créer un compte Nike ne te dérange pas.",
@@ -149,15 +149,15 @@
       "seo_title": {"fr": "MyFoodBook vs Paprika vs Notes : recettes hors ligne", "en": "MyFoodBook vs Paprika vs Notes: offline recipes", "es": "MyFoodBook vs Paprika vs Notas: recetas sin conexión"},
       "description": {"fr": "Carnet de recettes sur iPhone sans connexion : comparatif de MyFoodBook, Paprika et Notes (prix, compte, fonctions).", "en": "An offline recipe book on iPhone: MyFoodBook vs Paprika vs Apple Notes (price, account, features).", "es": "Recetario sin conexión en iPhone: MyFoodBook, Paprika y Notas (precio, cuenta, funciones)."},
       "answer": {
-        "fr": "MyFoodBook est un carnet de recettes gratuit, entièrement hors ligne et sans compte, pensé pour tes propres recettes avec photos, étapes et tags. Paprika, en achat unique, est plus complet si tu veux importer des recettes depuis des sites web et planifier tes repas. Notes d'Apple suffit si tu veux juste noter quelques recettes en texte libre.",
-        "en": "MyFoodBook is a free recipe keeper that works fully offline with no account, built for your own recipes with photos, steps and tags. Paprika, a one-time purchase, goes further if you want to import recipes from websites and plan meals. Apple Notes is enough if you just jot down a few recipes as free text.",
-        "es": "MyFoodBook es un recetario gratuito, totalmente sin conexión y sin cuenta, pensado para tus propias recetas con fotos, pasos y etiquetas. Paprika, de pago único, es más completo si quieres importar recetas de webs y planificar comidas. Notas de Apple basta si solo apuntas algunas recetas en texto libre."
+        "fr": "MyFoodBook est un carnet de recettes gratuit et sans compte : tu écris tes recettes ou tu les importes avec leur lien, et elles restent disponibles hors ligne. Paprika, en achat unique, va plus loin si tu veux planifier tes repas ou synchroniser plusieurs appareils. Notes d'Apple suffit si tu veux juste noter quelques recettes en texte libre.",
+        "en": "MyFoodBook is a free recipe keeper with no account: write your recipes or import them from their link, and they stay available offline. Paprika, a one-time purchase, goes further if you want to plan meals or sync several devices. Apple Notes is enough if you just jot down a few recipes as free text.",
+        "es": "MyFoodBook es un recetario gratuito y sin cuenta: escribes tus recetas o las importas con su enlace, y quedan disponibles sin conexión. Paprika, de pago único, va más allá si quieres planificar comidas o sincronizar varios dispositivos. Notas de Apple basta si solo apuntas algunas recetas en texto libre."
       },
       "competitors": ["Paprika", "Apple Notes"],
       "competitor_names": {"Apple Notes": {"fr": "Notes (Apple)", "en": "Apple Notes", "es": "Notas (Apple)"}},
       "rows": [
         {"label": {"fr": "Prix", "en": "Price", "es": "Precio"},
-         "ours": {"fr": "Gratuit, toutes les fonctions incluses", "en": "Free, every feature included", "es": "Gratis, todas las funciones incluidas"},
+         "ours": {"fr": "Gratuit ; Premium ou packs de recettes en option", "en": "Free; optional Premium or recipe packs", "es": "Gratis; Premium o packs de recetas opcionales"},
          "them": [
            {"fr": "Achat unique, à payer sur chaque plateforme", "en": "One-time purchase, paid separately per platform", "es": "Pago único, por cada plataforma"},
            {"fr": "Gratuit, inclus dans iOS", "en": "Free, built into iOS", "es": "Gratis, incluido en iOS"}]},
@@ -167,24 +167,24 @@
            {"fr": "Facultatif (synchronisation Paprika Cloud gratuite)", "en": "Optional (free Paprika Cloud Sync)", "es": "Opcional (sincronización Paprika Cloud gratuita)"},
            {"fr": "Compte Apple pour synchroniser via iCloud", "en": "Apple Account to sync via iCloud", "es": "Cuenta de Apple para sincronizar por iCloud"}]},
         {"label": {"fr": "Fonctions recettes", "en": "Recipe features", "es": "Funciones de recetas"},
-         "ours": {"fr": "Ingrédients, étapes, temps, photos, tags, favoris, recherche", "en": "Ingredients, steps, times, photos, tags, favorites, search", "es": "Ingredientes, pasos, tiempos, fotos, etiquetas, favoritos, búsqueda"},
+         "ours": {"fr": "Import par lien, liste de courses, mode cuisine, portions ajustables, tags, favoris, recherche", "en": "Import from a link, shopping list, cooking mode, adjustable servings, tags, favorites, search", "es": "Importación con enlace, lista de la compra, modo cocina, raciones ajustables, etiquetas, favoritos, búsqueda"},
          "them": [
            {"fr": "Import depuis le web, listes de courses, planning des repas", "en": "Web import, grocery lists, meal planning", "es": "Importación web, listas de la compra, planificación de comidas"},
            {"fr": "Texte libre, sans structure de recette", "en": "Free text, no recipe structure", "es": "Texto libre, sin estructura de receta"}]}
       ],
       "why": {
-        "fr": ["Gratuit pour de vrai : aucune fonction de recette n'est payante.", "Tout reste sur ton iPhone, même sans connexion en cuisine.", "Photos de tes plats prises depuis l'app, tags libres (végétarien, dessert, rapide…).", "Le Premium optionnel sert uniquement à retirer la publicité."],
-        "en": ["Truly free: no recipe feature is paywalled.", "Everything stays on your iPhone, even with no signal in the kitchen.", "Photos of your dishes taken in the app, free-form tags (vegan, dessert, quick…).", "The optional Premium only removes ads."],
-        "es": ["Gratis de verdad: ninguna función de recetas es de pago.", "Todo se queda en tu iPhone, incluso sin cobertura en la cocina.", "Fotos de tus platos desde la app, etiquetas libres (vegano, postre, rápido…).", "El Premium opcional solo quita los anuncios."]
+        "fr": ["Gratuit : ton carnet, l'import par lien, la liste de courses et le mode cuisine.", "Tes recettes restent sur ton iPhone, même sans connexion en cuisine.", "Photos de tes plats prises depuis l'app, tags libres (végétarien, dessert, rapide…).", "Le Premium optionnel retire la publicité et débloque toutes les recettes des cuisines du monde."],
+        "en": ["Free: your cookbook, link import, shopping list and cooking mode.", "Your recipes stay on your iPhone, even with no signal in the kitchen.", "Photos of your dishes taken in the app, free-form tags (vegan, dessert, quick…).", "The optional Premium removes ads and unlocks every world cuisine recipe."],
+        "es": ["Gratis: tu recetario, la importación con enlace, la lista de la compra y el modo cocina.", "Tus recetas se quedan en tu iPhone, incluso sin cobertura en la cocina.", "Fotos de tus platos desde la app, etiquetas libres (vegano, postre, rápido…).", "El Premium opcional quita los anuncios y desbloquea todas las recetas del mundo."]
       },
       "when_other": {
-        "fr": "MyFoodBook n'importe pas les recettes depuis un site web et ne fait pas de planning des repas. Si c'est ce que tu cherches, Paprika est le meilleur choix, en achat unique, sans abonnement. Si tu n'as que quelques recettes, Notes fait l'affaire sans rien installer.",
-        "en": "MyFoodBook doesn't import recipes from websites and has no meal planner. If that is what you need, Paprika is the better choice, as a one-time purchase with no subscription. If you only have a handful of recipes, Apple Notes does the job with nothing to install.",
-        "es": "MyFoodBook no importa recetas desde webs ni planifica comidas. Si es lo que buscas, Paprika es la mejor opción, con pago único y sin suscripción. Si solo tienes unas pocas recetas, Notas basta sin instalar nada."
+        "fr": "MyFoodBook ne fait pas de planning des repas et ne synchronise pas tes recettes entre plusieurs appareils. Si c'est ce que tu cherches, Paprika est le meilleur choix, en achat unique, sans abonnement. Si tu n'as que quelques recettes, Notes fait l'affaire sans rien installer.",
+        "en": "MyFoodBook has no meal planner and doesn't sync your recipes across devices. If that is what you need, Paprika is the better choice, as a one-time purchase with no subscription. If you only have a handful of recipes, Apple Notes does the job with nothing to install.",
+        "es": "MyFoodBook no planifica comidas ni sincroniza tus recetas entre dispositivos. Si es lo que buscas, Paprika es la mejor opción, con pago único y sin suscripción. Si solo tienes unas pocas recetas, Notas basta sin instalar nada."
       },
       "faq": [
         {"q": {"fr": "MyFoodBook est-elle vraiment gratuite ?", "en": "Is MyFoodBook really free?", "es": "¿Es MyFoodBook gratis de verdad?"},
-         "a": {"fr": "Oui. Toutes les fonctions sont gratuites ; l'app est financée par la publicité.", "en": "Yes. Every feature is free; the app is supported by ads.", "es": "Sí. Todas las funciones son gratis; la app se financia con anuncios."}},
+         "a": {"fr": "Oui. Tout ce qui sert à gérer tes recettes est gratuit ; l'app est financée par la publicité. Seules les recettes supplémentaires des cuisines du monde sont payantes.", "en": "Yes. Everything you need to manage your recipes is free; the app is supported by ads. Only the extra world cuisine recipes are paid.", "es": "Sí. Todo lo necesario para gestionar tus recetas es gratis; la app se financia con anuncios. Solo las recetas extra del mundo son de pago."}},
         {"q": {"fr": "Mes recettes sont-elles sauvegardées en ligne ?", "en": "Are my recipes backed up online?", "es": "¿Se guardan mis recetas en línea?"},
          "a": {"fr": "Non, elles restent sur ton appareil et suivent la sauvegarde de ton iPhone.", "en": "No, they stay on your device and follow your iPhone backup.", "es": "No, se quedan en tu dispositivo y siguen la copia de seguridad del iPhone."}}
       ],
@@ -200,9 +200,9 @@
       "seo_title": {"fr": "HydroMe vs WaterMinder vs Plant Nanny : boire de l'eau", "en": "HydroMe vs WaterMinder vs Plant Nanny: water reminder", "es": "HydroMe vs WaterMinder vs Plant Nanny: beber agua"},
       "description": {"fr": "Trois façons de suivre son hydratation sur iPhone : minimaliste, détaillée ou ludique. Prix et approche comparés.", "en": "Three ways to track hydration on iPhone: minimalist, detailed or playful. Price and approach compared.", "es": "Tres formas de controlar tu hidratación en iPhone: minimalista, detallada o lúdica. Precio y enfoque comparados."},
       "answer": {
-        "fr": "HydroMe est la plus simple : un geste pour noter une boisson, un anneau qui se remplit, une série à entretenir, gratuitement et sans compte. WaterMinder convient si tu veux un suivi très détaillé avec Apple Watch. Plant Nanny transforme l'hydratation en jeu : tu fais pousser une plante virtuelle en buvant.",
-        "en": "HydroMe is the simplest: one tap to log a drink, a ring that fills up, a streak to keep, for free and with no account. WaterMinder suits you if you want very detailed tracking with Apple Watch. Plant Nanny turns hydration into a game: you grow a virtual plant as you drink.",
-        "es": "HydroMe es la más sencilla: un toque para anotar una bebida, un anillo que se llena y una racha que mantener, gratis y sin cuenta. WaterMinder te conviene si quieres un seguimiento muy detallado con Apple Watch. Plant Nanny convierte la hidratación en un juego: haces crecer una planta virtual al beber."
+        "fr": "HydroMe reste la plus simple : un geste pour noter une boisson, une plante qui pousse et fleurit à l'objectif, des rappels qui s'arrêtent tout seuls, gratuitement et sans compte. WaterMinder convient si tu veux un suivi très détaillé avec Apple Watch. Plant Nanny pousse le jeu plus loin, avec des missions et des récompenses.",
+        "en": "HydroMe is the simplest: one tap to log a drink, a plant that grows and blooms at your goal, reminders that stop by themselves, for free and with no account. WaterMinder suits you if you want very detailed tracking with Apple Watch. Plant Nanny takes the game further, with missions and rewards.",
+        "es": "HydroMe es la más sencilla: un toque para anotar una bebida, una planta que crece y florece al llegar al objetivo, recordatorios que paran solos, gratis y sin cuenta. WaterMinder te conviene si quieres un seguimiento muy detallado con Apple Watch. Plant Nanny lleva el juego más lejos, con misiones y recompensas."
       },
       "competitors": ["WaterMinder", "Plant Nanny"],
       "rows": [
@@ -212,7 +212,7 @@
            {"fr": "Gratuit, abonnement ou achat à vie", "en": "Free, subscription or lifetime purchase", "es": "Gratis, suscripción o compra de por vida"},
            {"fr": "Gratuit, abonnement et achats intégrés", "en": "Free, subscription and in-app purchases", "es": "Gratis, suscripción y compras dentro de la app"}]},
         {"label": {"fr": "Approche", "en": "Approach", "es": "Enfoque"},
-         "ours": {"fr": "Minimaliste : un anneau, un objectif, une série", "en": "Minimalist: one ring, one goal, one streak", "es": "Minimalista: un anillo, un objetivo, una racha"},
+         "ours": {"fr": "Simple : une plante, un objectif, une série", "en": "Simple: one plant, one goal, one streak", "es": "Sencilla: una planta, un objetivo, una racha"},
          "them": [
            {"fr": "Détaillée : objectif selon ton poids, Apple Watch, Apple Santé", "en": "Detailed: goal based on your weight, Apple Watch, Apple Health", "es": "Detallada: objetivo según tu peso, Apple Watch, Apple Salud"},
            {"fr": "Ludique : une plante virtuelle grandit quand tu bois", "en": "Playful: a virtual plant grows as you drink", "es": "Lúdica: una planta virtual crece cuando bebes"}]},
@@ -223,20 +223,20 @@
            {"fr": "Missions et récompenses", "en": "Missions and rewards", "es": "Misiones y recompensas"}]}
       ],
       "why": {
-        "fr": ["Aucun compte, aucune donnée envoyée : tout reste sur ton iPhone.", "Gratuit : objectif quotidien, série, 6 types de boissons, historique de la semaine, 3 rappels.", "Le café et le thé ne comptent pas comme de l'eau : chaque boisson a son coefficient.", "Unités en ml ou en oz, 9 langues."],
-        "en": ["No account, no data sent: everything stays on your iPhone.", "Free: daily goal, streak, 6 drink types, weekly history, 3 reminders.", "Coffee and tea don't count as water: each drink has its own coefficient.", "ml or oz units, 9 languages."],
-        "es": ["Sin cuenta ni datos enviados: todo se queda en tu iPhone.", "Gratis: objetivo diario, racha, 6 tipos de bebida, historial semanal, 3 recordatorios.", "El café y el té no cuentan como agua: cada bebida tiene su coeficiente.", "Unidades en ml u oz, 9 idiomas."]
+        "fr": ["Aucun compte, aucune donnée envoyée : tout reste sur ton iPhone.", "Gratuit : plante et jardin, objectif choisi ou calculé, 6 types de boissons, 7 derniers jours, 3 rappels, défi de 7 jours.", "Le café et le thé ne comptent pas comme de l'eau : chaque boisson a son coefficient.", "Unités en ml ou en oz, 9 langues."],
+        "en": ["No account, no data sent: everything stays on your iPhone.", "Free: plant and garden, a goal you pick or have calculated, 6 drink types, last 7 days, 3 reminders, 7-day challenge.", "Coffee and tea don't count as water: each drink has its own coefficient.", "ml or oz units, 9 languages."],
+        "es": ["Sin cuenta ni datos enviados: todo se queda en tu iPhone.", "Gratis: planta y jardín, objetivo elegido o calculado, 6 tipos de bebida, últimos 7 días, 3 recordatorios, reto de 7 días.", "El café y el té no cuentan como agua: cada bebida tiene su coeficiente.", "Unidades en ml u oz, 9 idiomas."]
       },
       "when_other": {
-        "fr": "Si tu veux suivre ton hydratation depuis ta montre, WaterMinder a une application Apple Watch, ce que HydroMe n'a pas. Si tu as besoin d'un jeu pour tenir l'habitude, Plant Nanny est plus motivant.",
-        "en": "If you want to track hydration from your watch, WaterMinder has an Apple Watch app, which HydroMe doesn't. If you need a game to stick to the habit, Plant Nanny is more motivating.",
-        "es": "Si quieres controlar tu hidratación desde el reloj, WaterMinder tiene app para Apple Watch y HydroMe no. Si necesitas un juego para mantener el hábito, Plant Nanny motiva más."
+        "fr": "Si tu veux suivre ton hydratation depuis ta montre, WaterMinder a une application Apple Watch, ce que HydroMe n'a pas. Si tu cherches surtout un jeu, avec des missions et des récompenses à collectionner, Plant Nanny va plus loin.",
+        "en": "If you want to track hydration from your watch, WaterMinder has an Apple Watch app, which HydroMe doesn't. If you mostly want a game, with missions and rewards to collect, Plant Nanny goes further.",
+        "es": "Si quieres controlar tu hidratación desde el reloj, WaterMinder tiene app para Apple Watch y HydroMe no. Si buscas sobre todo un juego, con misiones y recompensas, Plant Nanny va más lejos."
       },
       "faq": [
         {"q": {"fr": "HydroMe nécessite-t-elle un compte ?", "en": "Does HydroMe require an account?", "es": "¿Necesita HydroMe una cuenta?"},
          "a": {"fr": "Non, et aucune donnée ne quitte ton téléphone.", "en": "No, and no data leaves your phone.", "es": "No, y ningún dato sale de tu teléfono."}},
         {"q": {"fr": "Combien de verres d'eau faut-il boire par jour ?", "en": "How much water should I drink a day?", "es": "¿Cuánta agua hay que beber al día?"},
-         "a": {"fr": "Cela dépend de ton poids, de ton activité et du climat. HydroMe te laisse fixer ton propre objectif quotidien ; demande conseil à un professionnel de santé en cas de doute.", "en": "It depends on your weight, activity and climate. HydroMe lets you set your own daily goal; ask a health professional if in doubt.", "es": "Depende de tu peso, tu actividad y el clima. HydroMe te deja fijar tu propio objetivo; consulta a un profesional de la salud si tienes dudas."}}
+         "a": {"fr": "Cela dépend de ton poids, de ton activité et du climat. HydroMe peut estimer un objectif à partir de ces éléments, ou te laisser le fixer ; demande conseil à un professionnel de santé en cas de doute.", "en": "It depends on your weight, activity and climate. HydroMe can estimate a goal from these, or let you set your own; ask a health professional if in doubt.", "es": "Depende de tu peso, tu actividad y el clima. HydroMe puede estimar un objetivo con estos datos o dejar que lo fijes tú; consulta a un profesional de la salud si tienes dudas."}}
       ],
       "sources": [
         {"label": "WaterMinder — App Store listing", "url": "https://apps.apple.com/us/app/id653031147"},
@@ -273,15 +273,15 @@
            {"fr": "Site web", "en": "Website", "es": "Sitio web"},
            {"fr": "App ou site du courtier", "en": "Broker's app or website", "es": "App o web del bróker"}]},
         {"label": {"fr": "Pour apprendre", "en": "Learning tools", "es": "Para aprender"},
-         "ours": {"fr": "Comparaison au S&P 500, alertes, simulateur DCA, lexique", "en": "S&P 500 comparison, alerts, DCA simulator, glossary", "es": "Comparación con el S&P 500, alertas, simulador DCA, glosario"},
+         "ours": {"fr": "Leçon du jour, défi du mois, calendrier des résultats, comparaison au S&P 500, simulateur DCA, lexique", "en": "Daily lesson, monthly challenge, earnings calendar, S&P 500 comparison, DCA simulator, glossary", "es": "Lección del día, reto del mes, calendario de resultados, comparación con el S&P 500, simulador DCA, glosario"},
          "them": [
            {"fr": "100 000 $ fictifs, jeux entre amis ou en classe, articles", "en": "$100,000 virtual cash, games with friends or classes, articles", "es": "100 000 $ ficticios, juegos con amigos o en clase, artículos"},
            {"fr": "Interface identique au compte réel", "en": "Same interface as the real account", "es": "Misma interfaz que la cuenta real"}]}
       ],
       "why": {
-        "fr": ["Aucun lien avec une banque ou un courtier : impossible de passer un vrai ordre par erreur.", "Ton portefeuille, ta liste de suivi et tes alertes restent sur ton iPhone.", "Gratuit : 10 actions suivies, 1 portefeuille, 3 alertes, heatmap des secteurs, simulateur DCA.", "Premium (3,99 €/mois ou 24,99 €/an) pour l'illimité et plusieurs portefeuilles."],
-        "en": ["No link to a bank or broker: you can't place a real order by mistake.", "Your portfolio, watchlist and alerts stay on your iPhone.", "Free: 10 tracked stocks, 1 portfolio, 3 alerts, sector heatmap, DCA simulator.", "Premium ($3.99/month or $24.99/year) unlocks unlimited use and multiple portfolios."],
-        "es": ["Sin vínculo con un banco o bróker: imposible lanzar una orden real por error.", "Tu cartera, tu lista y tus alertas se quedan en tu iPhone.", "Gratis: 10 acciones, 1 cartera, 3 alertas, mapa de sectores, simulador DCA.", "Premium (3,99 €/mes o 24,99 €/año) para uso ilimitado y varias carteras."]
+        "fr": ["Aucun lien avec une banque ou un courtier : impossible de passer un vrai ordre par erreur.", "Ton portefeuille, ta liste de suivi et tes alertes restent sur ton iPhone.", "Gratuit : 10 actions suivies, 1 portefeuille, 3 alertes, calendrier (5 actions), leçon du jour, défi du mois, simulateur DCA.", "Premium (3,99 €/mois ou 24,99 €/an) pour l'illimité et plusieurs portefeuilles."],
+        "en": ["No link to a bank or broker: you can't place a real order by mistake.", "Your portfolio, watchlist and alerts stay on your iPhone.", "Free: 10 tracked stocks, 1 portfolio, 3 alerts, calendar (5 stocks), daily lesson, monthly challenge, DCA simulator.", "Premium ($3.99/month or $24.99/year) unlocks unlimited use and multiple portfolios."],
+        "es": ["Sin vínculo con un banco o bróker: imposible lanzar una orden real por error.", "Tu cartera, tu lista y tus alertas se quedan en tu iPhone.", "Gratis: 10 acciones, 1 cartera, 3 alertas, calendario (5 acciones), lección del día, reto del mes, simulador DCA.", "Premium (3,99 €/mes o 24,99 €/año) para uso ilimitado y varias carteras."]
       },
       "when_other": {
         "fr": "Pour un concours en classe ou entre amis avec un capital de départ identique, le simulateur d'Investopedia est fait pour ça. Si tu as déjà choisi ton courtier et veux apprendre son interface avant d'investir pour de vrai, son compte démo est le plus réaliste. StockWatch ne donne aucun conseil financier et ne remplace pas un professionnel.",
