@@ -326,7 +326,7 @@
     },
     {
       "slug": "budgetbrief",
-      "name": "MyBudgetBrief",
+      "name": "Budgetino",
       "instagram": "mybudgetbrief.app",
       "category": "finance",
       "ios_min": "16.0",
@@ -338,20 +338,21 @@
         "annual_usd": "17.99"
       },
       "free": {
-        "fr": "Dépenses en moins de 5 secondes, budgets par catégorie (8 catégories), statistiques mensuelles, 3 derniers mois d'historique",
-        "en": "Expenses in under 5 seconds, budgets by category (8 categories), monthly stats, last 3 months of history",
-        "es": "Gastos en menos de 5 segundos, presupuestos por categoría (8 categorías), estadísticas mensuales, últimos 3 meses de historial"
+        "fr": "Le ticket du jour, les dépenses sans limite, « Je peux l'acheter ? », 5 factures régulières, 1 objectif, 3 photos de ticket par mois, 3 mois d'historique, widget du jour",
+        "en": "Today's receipt, unlimited expenses, “Can I afford it?”, 5 recurring bills, 1 goal, 3 receipt photos a month, 3 months of history, today widget",
+        "es": "El tique del día, gastos ilimitados, «¿Me lo puedo permitir?», 5 facturas fijas, 1 objetivo, 3 fotos de tique al mes, 3 meses de historial, widget del día"
       },
       "premium": {
-        "fr": "Historique illimité, export PDF, dépenses récurrentes, statistiques sur 12 mois, sans publicité",
-        "en": "Unlimited history, PDF export, recurring expenses, 12-month stats, no ads",
-        "es": "Historial ilimitado, exportación PDF, gastos recurrentes, estadísticas de 12 meses, sin anuncios"
+        "fr": "Factures, objectifs et photos sans limite, tes propres catégories avec plafond, tout l'historique, export PDF et CSV, ajout depuis l'Apple Watch, widget du mois, paiements Apple Pay notés via Raccourcis, sans publicité",
+        "en": "Unlimited bills, goals and receipt photos, your own categories with limits, full history, PDF and CSV export, add from Apple Watch, month widget, Apple Pay payments logged via Shortcuts, no ads",
+        "es": "Facturas, objetivos y fotos sin límite, tus propias categorías con límite, todo el historial, exportación PDF y CSV, añadir desde el Apple Watch, widget del mes, pagos con Apple Pay anotados con Atajos, sin anuncios"
       },
       "extra": {
-        "fr": "Aucune connexion bancaire.",
-        "en": "No bank connection.",
-        "es": "Sin conexión bancaria."
-      }
+        "fr": "Sans connexion bancaire. Aussi en paiement unique : accès à vie 29,99 €, enlever la publicité 2,99 €. Essai gratuit de 7 jours sur l'abonnement annuel. Anciennement MyBudgetBrief.",
+        "en": "No bank connection. Also as one-time purchases: lifetime access $24.99, remove ads $2.99. 7-day free trial on the yearly plan. Formerly MyBudgetBrief.",
+        "es": "Sin conexión bancaria. También en pago único: acceso de por vida 29,99 €, quitar anuncios 2,99 €. Prueba gratis de 7 días en el plan anual. Antes MyBudgetBrief."
+      },
+      "updated": "2026-12-20"
     }
   ]
 }

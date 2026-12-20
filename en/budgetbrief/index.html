@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6775309029">
-  <title>MyBudgetBrief — Privacy-first expense tracker | MyIdeApp</title>
-  <meta name="description" data-i18n-content="meta_budgetbrief_desc" content="MyBudgetBrief: log expenses in seconds, set a budget per category and watch your progress. No bank account required.">
+  <title>Budgetino — What you can spend today, no bank needed</title>
+  <meta name="description" data-i18n-content="meta_budgetbrief_desc" content="Budgetino: every morning, what you can spend today. Bills and savings already counted, widgets, Siri and Apple Watch. No bank needed.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="MyBudgetBrief — Privacy-first expense tracker | MyIdeApp">
-  <meta property="og:description" data-i18n-content="meta_budgetbrief_desc" content="MyBudgetBrief: log expenses in seconds, set a budget per category and watch your progress. No bank account required.">
+  <meta property="og:title" content="Budgetino — What you can spend today, no bank needed">
+  <meta property="og:description" data-i18n-content="meta_budgetbrief_desc" content="Budgetino: every morning, what you can spend today. Bills and savings already counted, widgets, Siri and Apple Watch. No bank needed.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://myideapp.com/en/budgetbrief/">
   <meta property="og:image" content="https://myideapp.com/assets/og/budgetbrief-en.jpg">
@@ -26,41 +26,41 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="/css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="/css/style.css?v=20c39ae0">
+  <link rel="stylesheet" href="/css/style.css?v=3b788957">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <style>
-    /* ─── MyBudgetBrief theme ────────────────────────────────── */
+    /* ─── Budgetino theme ────────────────────────────────── */
     [data-theme="budgetbrief"] {
-      --bg: #071422;
-      --bg2: #0D1E35;
-      --surface: #0D1E35;
-      --surface2: #132840;
-      --border: rgba(33,150,243,0.15);
-      --text: #E8F4FD;
-      --text2: #90B8D8;
-      --text3: #506880;
-      --primary: #2196F3;
-      --primary-dark: #1565C0;
-      --secondary: #42A5F5;
-      --accent: #2196F3;
-      --accent-light: rgba(33,150,243,0.15);
-      --hero-grad: linear-gradient(135deg, #071422 0%, #0D1E35 50%, #071422 100%);
+      --bg: #FFF7DC;
+      --bg2: #FFEDB0;
+      --surface: #FFFFFF;
+      --surface2: #FFF3C9;
+      --border: rgba(42,26,62,0.12);
+      --text: #2A1A3E;
+      --text2: #5B4B70;
+      --text3: #7A6C8C;
+      --primary: #2A1A3E;
+      --primary-dark: #1F142D;
+      --secondary: #FF8F7D;
+      --accent: #FFD23F;
+      --accent-light: #FFEDB0;
+      --hero-grad: linear-gradient(180deg, #FFD23F 0%, #FFE680 55%, #FFF7DC 100%);
     }
 
     .store-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 12px 24px;
-      background: #2196F3;
+      background: #2A1A3E;
       color: #fff;
       border-radius: 12px;
       font-size: 0.9375rem; font-weight: 700;
       text-decoration: none;
       transition: all 0.22s;
-      box-shadow: 0 4px 20px rgba(33,150,243,0.4);
+      box-shadow: 0 4px 20px rgba(42,26,62,0.4);
       width: fit-content;
       align-self: flex-start;
     }
-    .store-badge:hover { background: #1565C0; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(33,150,243,0.5); }
+    .store-badge:hover { background: #1F142D; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(42,26,62,0.5); }
     .store-badge svg { width: 20px; height: 20px; }
 
     .feature-chips {
@@ -72,21 +72,21 @@
       padding: 5px 14px;
       border-radius: 100px;
       font-size: 0.8125rem; font-weight: 600;
-      background: rgba(33,150,243,0.1);
-      border: 1px solid rgba(33,150,243,0.2);
-      color: #90B8D8;
+      background: rgba(42,26,62,0.1);
+      border: 1px solid rgba(42,26,62,0.2);
+      color: #5B4B70;
     }
 
     .stats-row {
       display: flex; gap: 2rem;
       padding: 1.5rem 0;
-      border-top: 1px solid rgba(33,150,243,0.12);
-      border-bottom: 1px solid rgba(33,150,243,0.12);
+      border-top: 1px solid rgba(42,26,62,0.12);
+      border-bottom: 1px solid rgba(42,26,62,0.12);
       margin: 1.5rem 0;
     }
     .stat { text-align: center; }
-    .stat__value { font-size: 1.75rem; font-weight: 900; color: #2196F3; letter-spacing: -0.03em; }
-    .stat__label { font-size: 0.8125rem; color: #90B8D8; margin-top: 2px; }
+    .stat__value { font-size: 1.75rem; font-weight: 900; color: #2A1A3E; letter-spacing: -0.03em; }
+    .stat__label { font-size: 0.8125rem; color: #5B4B70; margin-top: 2px; }
 
     /* Budget visual */
     .budget-visual {
@@ -98,7 +98,7 @@
     .budget-ring {
       position: absolute;
       border-radius: 50%;
-      border: 1px solid rgba(33,150,243,0.12);
+      border: 1px solid rgba(42,26,62,0.12);
       animation: pulse-ring-bb 5s ease-in-out infinite;
     }
     .budget-ring--1 { width: 200px; height: 200px; animation-delay: 0s; }
@@ -111,14 +111,14 @@
     .budget-circle {
       width: 160px; height: 160px;
       border-radius: 50%;
-      background: radial-gradient(circle, #0D1E35 0%, #2196F3 100%);
+      background: radial-gradient(circle, #FFF7DC 0%, #FFD23F 100%);
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 0 60px rgba(33,150,243,0.35);
+      box-shadow: 0 0 60px rgba(42,26,62,0.35);
       animation: glow-bb 5s ease-in-out infinite;
     }
     @keyframes glow-bb {
-      0%, 100% { box-shadow: 0 0 40px rgba(33,150,243,0.25); }
-      50% { box-shadow: 0 0 80px rgba(33,150,243,0.55); }
+      0%, 100% { box-shadow: 0 0 40px rgba(42,26,62,0.25); }
+      50% { box-shadow: 0 0 80px rgba(42,26,62,0.55); }
     }
     .budget-circle__inner {
       width: 100px; height: 100px;
@@ -148,10 +148,10 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "MyBudgetBrief",
-  "operatingSystem": "iOS",
+  "name": "Budgetino",
+  "operatingSystem": "iOS, watchOS",
   "applicationCategory": "FinanceApplication",
-  "description": "MyBudgetBrief: log expenses in seconds, set a budget per category and watch your progress. No bank account required.",
+  "description": "Budgetino: every morning, what you can spend today. Bills and savings already counted, widgets, Siri and Apple Watch. No bank needed.",
   "url": "https://myideapp.com/en/budgetbrief/",
   "offers": [
     {
@@ -190,7 +190,7 @@
     "name": "MyIdeApp",
     "url": "https://myideapp.com/"
   },
-  "alternateName": "MyBudgetBrief - Budget",
+  "alternateName": "Budgetino - Daily Budget",
   "inLanguage": [
     "en",
     "fr",
@@ -202,15 +202,18 @@
     "ar"
   ],
   "featureList": [
-    "Smart budget dashboard",
-    "Fast expense logging",
-    "Monthly statistics",
-    "100% private",
-    "Unlimited history (free",
-    "PDF export for any month",
-    "Recurring expenses tracking",
-    "12-month statistics & trends",
-    "Ad-free experience"
+    "Today's receipt",
+    "Log an expense in two seconds",
+    "Can i afford it?",
+    "Recurring bills",
+    "Savings goals",
+    "Your month",
+    "Always with you",
+    "Home Screen widgets",
+    "Apple Watch",
+    "Face ID lock",
+    "Free",
+    "Budgetino premium"
   ],
   "sameAs": [
     "https://apps.apple.com/app/id6775309029",
@@ -238,7 +241,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "MyBudgetBrief",
+      "name": "Budgetino",
       "item": "https://myideapp.com/en/budgetbrief/"
     }
   ]
@@ -257,7 +260,7 @@
         <span data-i18n="back_to_studio">Studio</span>
       </a>
       <div class="navbar__logo">
-        <span class="logo-text">MyBudgetBrief</span>
+        <span class="logo-text">Budgetino</span>
       </div>
     </div>
     <div class="navbar__nav">
@@ -296,20 +299,20 @@
       <div class="app-hero__inner">
         <div class="app-hero__info">
           <div class="app-hero__icon-wrap">
-            <img src="/assets/budgetbrief/icon-192.png" alt="MyBudgetBrief icon" style="width:40px;height:40px;border-radius:10px;object-fit:cover;">
-            <span class="app-hero__app-name">MyBudgetBrief</span>
+            <img src="/assets/budgetbrief/icon-192.png" alt="Budgetino icon" style="width:40px;height:40px;border-radius:10px;object-fit:cover;">
+            <span class="app-hero__app-name">Budgetino</span>
           </div>
-          <h1 class="app-hero__tagline" data-i18n="budgetbrief_tagline">Your finances. Your device. Always.</h1>
-          <p class="app-hero__subtitle" data-i18n="budgetbrief_subtitle">Privacy-first expense tracker</p>
-          <p class="app-hero__description" data-i18n="budgetbrief_description">Log expenses in seconds, set budgets by category and track your progress. All your financial data stays on your device — always.</p>
+          <h1 class="app-hero__tagline" data-i18n="budgetbrief_tagline">How much can I spend today?</h1>
+          <p class="app-hero__subtitle" data-i18n="budgetbrief_subtitle">What you can spend today, no bank needed</p>
+          <p class="app-hero__description" data-i18n="budgetbrief_description">Every morning, one number: your monthly budget, minus rent, bills and savings, shared over the days left. Whatever you don't spend carries over to the next days.</p>
 
           <div class="feature-chips">
-            <span class="feature-chip">💸 <span data-i18n="budgetbrief_hchip1">Quick log</span></span>
-            <span class="feature-chip">🔒 <span data-i18n="budgetbrief_hchip2">100% offline</span></span>
-            <span class="feature-chip">📊 <span data-i18n="budgetbrief_hchip3">Statistics</span></span>
-            <span class="feature-chip">🗂️ <span data-i18n="budgetbrief_hchip4">Budgets by category</span></span>
-            <span class="feature-chip">🔁 <span data-i18n="budgetbrief_hchip5">Recurring expenses</span></span>
-            <span class="feature-chip">📄 <span data-i18n="budgetbrief_hchip6">PDF export</span></span>
+            <span class="feature-chip">🧾 <span data-i18n="budgetbrief_hchip1">Today's receipt</span></span>
+            <span class="feature-chip">🛍️ <span data-i18n="budgetbrief_hchip2">Can I afford it?</span></span>
+            <span class="feature-chip">📅 <span data-i18n="budgetbrief_hchip3">Recurring bills</span></span>
+            <span class="feature-chip">📷 <span data-i18n="budgetbrief_hchip4">Receipt photo</span></span>
+            <span class="feature-chip">⌚ <span data-i18n="budgetbrief_hchip5">Apple Watch</span></span>
+            <span class="feature-chip">📱 <span data-i18n="budgetbrief_hchip6">Widgets and Siri</span></span>
           </div>
 
           <div class="stats-row">
@@ -323,18 +326,18 @@
             </div>
             <div class="stat">
               <div class="stat__value">iOS</div>
-              <div class="stat__label" data-i18n="budgetbrief_stat_platform">iPhone &amp; iPad</div>
+              <div class="stat__label" data-i18n="budgetbrief_stat_platform">iPhone and Apple Watch</div>
             </div>
           </div>
 
           <div class="app-hero__actions">
-            <a href="https://apps.apple.com/app/id6775309029" class="store-badge" target="_blank" rel="noopener" aria-label="Download MyBudgetBrief on App Store">
+            <a href="https://apps.apple.com/app/id6775309029" class="store-badge" target="_blank" rel="noopener" aria-label="Download Budgetino on App Store">
               <svg viewBox="0 0 24 24" fill="currentColor">
                 <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
               </svg>
               <span data-i18n="download_ios">Download on the App Store</span>
             </a>
-            <a href="https://www.instagram.com/mybudgetbrief.app/" class="instagram-badge" target="_blank" rel="noopener" aria-label="Follow MyBudgetBrief on Instagram">
+            <a href="https://www.instagram.com/mybudgetbrief.app/" class="instagram-badge" target="_blank" rel="noopener" aria-label="Follow Budgetino on Instagram">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
               <span data-i18n="follow_instagram">Follow on Instagram</span>
             </a>
@@ -349,9 +352,9 @@
 
         <!-- Budget visual -->
         <div class="app-hero__screenshots">
-          <div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/budgetbrief/screenshots/en-US/1.png" data-i18n-shot alt="BudgetBrief screenshot" loading="lazy"></div></div></div>
-          <div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/budgetbrief/screenshots/en-US/2.png" data-i18n-shot alt="BudgetBrief screenshot" loading="lazy"></div></div></div>
-          <div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/budgetbrief/screenshots/en-US/3.png" data-i18n-shot alt="BudgetBrief screenshot" loading="lazy"></div></div></div>
+          <div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/budgetbrief/screenshots/en-US/1.png" data-i18n-shot alt="Budgetino screenshot" loading="lazy"></div></div></div>
+          <div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/budgetbrief/screenshots/en-US/2.png" data-i18n-shot alt="Budgetino screenshot" loading="lazy"></div></div></div>
+          <div class="phone-frame"><div class="phone-frame__outer"><div class="phone-frame__screen"><img src="/assets/budgetbrief/screenshots/en-US/3.png" data-i18n-shot alt="Budgetino screenshot" loading="lazy"></div></div></div>
         </div>
       </div>
     </div>
@@ -361,18 +364,18 @@
   <section class="section facts-section" id="en-bref">
     <div class="container">
       <div class="facts" data-lang-block="en" lang="en">
-        <h2 class="facts__title">MyBudgetBrief at a glance</h2>
+        <h2 class="facts__title">Budgetino at a glance</h2>
         <dl class="facts__list">
           <dt>Price</dt><dd>Free to download. Optional Premium: $3.99/month or $17.99/year (France: €3.99/month or €19.99/year).</dd>
-          <dt>Free features</dt><dd>Expenses in under 5 seconds, budgets by category (8 categories), monthly stats, last 3 months of history</dd>
-          <dt>Premium adds</dt><dd>Unlimited history, PDF export, recurring expenses, 12-month stats, no ads</dd>
+          <dt>Free features</dt><dd>Today&#x27;s receipt, unlimited expenses, “Can I afford it?”, 5 recurring bills, 1 goal, 3 receipt photos a month, 3 months of history, today widget</dd>
+          <dt>Premium adds</dt><dd>Unlimited bills, goals and receipt photos, your own categories with limits, full history, PDF and CSV export, add from Apple Watch, month widget, Apple Pay payments logged via Shortcuts, no ads</dd>
           <dt>Data</dt><dd>Stored only on your device. No account required, data never sold.</dd>
           <dt>Ads</dt><dd>Occasional full-screen ads in the free version, none with Premium.</dd>
           <dt>Languages</dt><dd>9: English, French, German, Spanish, Italian, Portuguese (PT and BR), Hindi, Arabic</dd>
           <dt>Platforms</dt><dd>iPhone (iOS 16.0+). Android: coming soon.</dd>
         </dl>
-        <p class="facts__note">No bank connection.</p>
-        <p class="facts__date">Information checked on October 11, 2026.</p>
+        <p class="facts__note">No bank connection. Also as one-time purchases: lifetime access $24.99, remove ads $2.99. 7-day free trial on the yearly plan. Formerly MyBudgetBrief.</p>
+        <p class="facts__date">Information checked on December 20, 2026.</p>
       </div>
     </div>
   </section>
@@ -387,34 +390,34 @@
       <h2 class="section-title fade-up" data-i18n="budgetbrief_feat_title">Features</h2>
       <div class="features-grid">
         <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">💸</div>
-          <h3 class="feature-card__title" data-i18n="budgetbrief_feat1_title">Log in 3 seconds</h3>
-          <p class="feature-card__desc" data-i18n="budgetbrief_feat1_desc">Add an expense instantly: amount, category, note. Zero friction, no account required.</p>
+          <div class="feature-card__icon">🧾</div>
+          <h3 class="feature-card__title" data-i18n="budgetbrief_feat1_title">Today's receipt</h3>
+          <p class="feature-card__desc" data-i18n="budgetbrief_feat1_desc">One big number: what's left for today. Right below, the maths in plain words.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🗂️</div>
-          <h3 class="feature-card__title" data-i18n="budgetbrief_feat2_title">Budgets per category</h3>
-          <p class="feature-card__desc" data-i18n="budgetbrief_feat2_desc">Set monthly limits per category (food, transport, entertainment...) and track progress in real time.</p>
+          <div class="feature-card__icon">⚡</div>
+          <h3 class="feature-card__title" data-i18n="budgetbrief_feat2_title">Log an expense in two seconds</h3>
+          <p class="feature-card__desc" data-i18n="budgetbrief_feat2_desc">Type the amount, pick a category. Or snap your receipt: it's read on your iPhone.</p>
+        </div>
+        <div class="feature-card fade-up fade-up-delay-3">
+          <div class="feature-card__icon">🛍️</div>
+          <h3 class="feature-card__title" data-i18n="budgetbrief_feat3_title">Can I afford it?</h3>
+          <p class="feature-card__desc" data-i18n="budgetbrief_feat3_desc">Type a price before you buy: see what you'll have left per day until the end of the month.</p>
+        </div>
+        <div class="feature-card fade-up fade-up-delay-1">
+          <div class="feature-card__icon">📅</div>
+          <h3 class="feature-card__title" data-i18n="budgetbrief_feat4_title">Bills and goals</h3>
+          <p class="feature-card__desc" data-i18n="budgetbrief_feat4_desc">Rent, subscriptions, savings: taken out before today's number. And you see when you'll reach your goal.</p>
+        </div>
+        <div class="feature-card fade-up fade-up-delay-2">
+          <div class="feature-card__icon">⌚</div>
+          <h3 class="feature-card__title" data-i18n="budgetbrief_feat5_title">Widgets, Siri and Watch</h3>
+          <p class="feature-card__desc" data-i18n="budgetbrief_feat5_desc">Your number on the Home Screen and on your wrist. Ask Siri to log an expense.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
           <div class="feature-card__icon">🔒</div>
-          <h3 class="feature-card__title" data-i18n="budgetbrief_feat3_title">100% offline</h3>
-          <p class="feature-card__desc" data-i18n="budgetbrief_feat3_desc">Your financial data never leaves your iPhone. No cloud, no server, no third-party sharing.</p>
-        </div>
-        <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">📊</div>
-          <h3 class="feature-card__title" data-i18n="budgetbrief_feat4_title">Visual statistics</h3>
-          <p class="feature-card__desc" data-i18n="budgetbrief_feat4_desc">Monthly pie charts and 12-month trends. Understand your spending habits at a glance.</p>
-        </div>
-        <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🔁</div>
-          <h3 class="feature-card__title" data-i18n="budgetbrief_feat5_title">Recurring expenses</h3>
-          <p class="feature-card__desc" data-i18n="budgetbrief_feat5_desc">Rent, subscriptions, recurring bills — set them once and forget them.</p>
-        </div>
-        <div class="feature-card fade-up fade-up-delay-3">
-          <div class="feature-card__icon">✨</div>
-          <h3 class="feature-card__title" data-i18n="budgetbrief_feat6_title">Minimalist design</h3>
-          <p class="feature-card__desc" data-i18n="budgetbrief_feat6_desc">A clean, distraction-free interface. Everything you need to stay on budget, nothing you don't.</p>
+          <h3 class="feature-card__title" data-i18n="budgetbrief_feat6_title">No bank, no account</h3>
+          <p class="feature-card__desc" data-i18n="budgetbrief_feat6_desc">Nothing to connect. Your expenses stay on your iPhone, locked with Face ID if you like.</p>
         </div>
       </div>
     </div>
@@ -451,16 +454,20 @@
       <h2 class="section-title">Frequently asked questions</h2>
       <div class="faq" style="max-width:760px;margin:2rem auto 0;">
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Is MyBudgetBrief connected to my bank?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">No, never. Your financial data never leaves your iPhone: no cloud, no server, no third-party sharing.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Is Budgetino connected to my bank?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">No, never. You log your expenses yourself, in two seconds or by snapping the receipt. Everything stays on your iPhone: no cloud, no server, no sharing.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Can I set a budget per category?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, you set a monthly limit per category (food, transport, leisure…) and follow your progress in real time.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">How does Budgetino work out what I can spend today?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Your monthly budget (or your income minus bills and savings), minus what you've already spent, divided by the days left until payday. Whatever you don't spend one day carries over. The maths is written on the receipt.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Does MyBudgetBrief handle recurring expenses?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, schedule your rent, subscriptions and bills once, then forget about them.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">MyBudgetBrief is now Budgetino: do I keep my data?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes. The update keeps your expenses, budget, settings and subscription. Your old recurring expenses are shown to you so you can choose which ones to count.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">How much does Budgetino cost?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">The app is free, with ads. Premium is $3.99 a month or $17.99 a year (7-day free trial), or $24.99 once for life. Removing ads only costs $2.99.</p>
         </details>
       </div>
       </div>
@@ -475,26 +482,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is MyBudgetBrief connected to my bank?",
+      "name": "Is Budgetino connected to my bank?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, never. Your financial data never leaves your iPhone: no cloud, no server, no third-party sharing."
+        "text": "No, never. You log your expenses yourself, in two seconds or by snapping the receipt. Everything stays on your iPhone: no cloud, no server, no sharing."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I set a budget per category?",
+      "name": "How does Budgetino work out what I can spend today?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, you set a monthly limit per category (food, transport, leisure…) and follow your progress in real time."
+        "text": "Your monthly budget (or your income minus bills and savings), minus what you've already spent, divided by the days left until payday. Whatever you don't spend one day carries over. The maths is written on the receipt."
       }
     },
     {
       "@type": "Question",
-      "name": "Does MyBudgetBrief handle recurring expenses?",
+      "name": "MyBudgetBrief is now Budgetino: do I keep my data?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, schedule your rent, subscriptions and bills once, then forget about them."
+        "text": "Yes. The update keeps your expenses, budget, settings and subscription. Your old recurring expenses are shown to you so you can choose which ones to count."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Budgetino cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The app is free, with ads. Premium is $3.99 a month or $17.99 a year (7-day free trial), or $24.99 once for life. Removing ads only costs $2.99."
       }
     }
   ]
@@ -539,7 +554,7 @@
           <a href="/en/runfree/">RunFree</a>
           <a href="/en/nova/">Nova</a>
           <a href="/en/mantrame/">MantraMe</a>
-          <a href="/en/budgetbrief/">MyBudgetBrief</a>
+          <a href="/en/budgetbrief/">Budgetino</a>
           <a href="/en/hydrome/">HydroMe</a>
           <a href="/en/chapter/">Chapter</a>
           <a href="/en/stockwatch/">StockWatch</a>
@@ -565,7 +580,7 @@
     </div>
   </footer>
 
-  <script src="/js/i18n.js?v=2688d6bf"></script>
+  <script src="/js/i18n.js?v=5b3eff3b"></script>
   <script src="/js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

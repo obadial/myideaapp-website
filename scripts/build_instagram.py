@@ -38,9 +38,9 @@ MONTHS = G.MONTHS
 TXT = {
     "title": {"fr": "MyIdeApp sur Instagram : les posts de nos apps", "en": "MyIdeApp on Instagram: posts from our apps",
               "es": "MyIdeApp en Instagram: publicaciones de nuestras apps"},
-    "desc": {"fr": "Les derniers posts Instagram des apps MyIdeApp : Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, MyBudgetBrief.",
-             "en": "The latest Instagram posts from MyIdeApp's apps: Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, MyBudgetBrief.",
-             "es": "Las últimas publicaciones de Instagram de las apps de MyIdeApp: Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, MyBudgetBrief."},
+    "desc": {"fr": "Les derniers posts Instagram des apps MyIdeApp : Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, Budgetino.",
+             "en": "The latest Instagram posts from MyIdeApp's apps: Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, Budgetino.",
+             "es": "Las últimas publicaciones de Instagram de las apps de MyIdeApp: Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, Budgetino."},
     "h1": {"fr": ["Sur", "Instagram"], "en": ["On", "Instagram"], "es": ["En", "Instagram"]},
     "intro": {"fr": "Conseils, coulisses et nouveautés : chaque app a son compte. Voici leurs derniers posts.",
               "en": "Tips, behind the scenes and what's new: each app has its own account. Here are their latest posts.",

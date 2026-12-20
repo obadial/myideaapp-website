@@ -31,7 +31,7 @@ PALETTE = {
     "stockwatch": ("#0D1117", "#16A34A", "#F0F6FC"), "enjoymeal": ("#FAFAF8", "#FF6B35", "#2D2D2D"),
     "chapter": ("#120E14", "#B48CC8", "#F3ECF6"), "nova": ("#0F0E0C", "#C9A45A", "#F2EBD7"),
     "mantrame": ("#FDFAF5", "#7C9B7C", "#2D3A2D"), "lunarest": ("#0A0E1A", "#6B8DE3", "#EEF2FF"),
-    "inhale": ("#F4F7FC", "#6B8FB8", "#1B2A3F"), "budgetbrief": ("#071A2B", "#42A5F5", "#EAF4FD"),
+    "inhale": ("#F4F7FC", "#6B8FB8", "#1B2A3F"), "budgetbrief": ("#FFD23F", "#2A1A3E", "#2A1A3E"),
 }
 PALETTE.update({g["slug"]: tuple(g["palette"]) for g in GAMES})
 

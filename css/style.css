@@ -956,12 +956,12 @@ body {
   pointer-events: none;
 }
 .app-card--budgetbrief {
-  background: linear-gradient(145deg, #071422 0%, #0D2040 50%, #071422 100%);
+  background: linear-gradient(145deg, #2A1A3E 0%, #3B2656 50%, #2A1A3E 100%);
 }
 .app-card--budgetbrief::before {
   content: '';
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse at top right, rgba(33,150,243,0.22) 0%, transparent 60%);
+  background: radial-gradient(ellipse at top right, rgba(255,210,63,0.22) 0%, transparent 60%);
   pointer-events: none;
 }
 .app-card--chapter {
@@ -1024,7 +1024,7 @@ body {
 .app-card--runfree .app-card__chip { background: rgba(255,107,53,0.2); color: #FF8C5A; }
 .app-card--nova .app-card__chip { background: rgba(201,164,90,0.2); color: #D9B66B; }
 .app-card--chapter .app-card__chip { background: rgba(180,140,200,0.2); color: #C8A8DC; }
-.app-card--budgetbrief .app-card__chip { background: rgba(33,150,243,0.2); color: #64B5F6; }
+.app-card--budgetbrief .app-card__chip { background: rgba(255,210,63,0.2); color: #FFD23F; }
 .app-card--mantrame .app-card__chip { background: rgba(124,155,124,0.22); color: #A8C4A8; }
 .app-card--stockwatch .app-card__chip { background: rgba(22,163,74,0.22); color: #4ADE80; }
 .app-card--myfoodbook .app-card__chip { background: rgba(233,196,106,0.2); color: #E9C46A; }
@@ -1044,7 +1044,7 @@ body {
 .app-card--runfree .app-card__subtitle { color: #FF8C5A; }
 .app-card--nova .app-card__subtitle { color: #C9A45A; }
 .app-card--chapter .app-card__subtitle { color: #B48CC8; }
-.app-card--budgetbrief .app-card__subtitle { color: #42A5F5; }
+.app-card--budgetbrief .app-card__subtitle { color: #FFD23F; }
 .app-card--mantrame .app-card__subtitle { color: #A8C4A8; }
 .app-card--stockwatch .app-card__subtitle { color: #4ADE80; }
 .app-card--myfoodbook .app-card__subtitle { color: #E9C46A; }
@@ -1872,13 +1872,13 @@ a.navbar__logo { text-decoration: none; }
 .why__contact { text-align: center; margin-top: 2rem; }
 .footer__col--res a { display: block; }
 .app-card--budgetbrief .app-card__cta {
-  background: rgba(66,165,245,0.15);
-  border: 1px solid rgba(66,165,245,0.35);
-  color: #64B5F6;
+  background: rgba(255,210,63,0.15);
+  border: 1px solid rgba(255,210,63,0.35);
+  color: #FFD23F;
 }
 .app-card--budgetbrief:hover .app-card__cta {
-  background: #42A5F5; color: #fff;
-  border-color: #42A5F5;
+  background: #FFD23F; color: #2A1A3E;
+  border-color: #FFD23F;
 }
 .apps-section { padding-top: 4rem; }
 [data-theme="hydrome"] .logo-text,

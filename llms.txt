@@ -114,7 +114,7 @@ White noise, tracker & alarm. LunaRest is the sleep app that adapts to YOUR inte
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/lunarest/privacy.html
 
-### Inhale: Breathing Exercises
+### Inhale - Breathing Exercises
 Panic relief, sleep & calm. Breathe with the sun. It rises, you breathe in. It sets, you breathe out. There is nothing else to learn.
 - Page: https://myideapp.com/en/inhale/ (also in French: https://myideapp.com/inhale/, Spanish: https://myideapp.com/es/inhale/)
 - App Store: https://apps.apple.com/fr/app/id6770456441
@@ -125,14 +125,14 @@ Panic relief, sleep & calm. Breathe with the sun. It rises, you breathe in. It s
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/inhale/privacy.html
 
-### MyBudgetBrief - Budget
-Track spending, save more. MyBudgetBrief — Know Where Your Money Goes
+### Budgetino - Daily Budget
+Spending tracker, no bank. How much can I spend today? Budgetino answers every morning with a single number.
 - Page: https://myideapp.com/en/budgetbrief/ (also in French: https://myideapp.com/budgetbrief/, Spanish: https://myideapp.com/es/budgetbrief/)
 - App Store: https://apps.apple.com/fr/app/id6775309029
-- Key features: Smart budget dashboard; Fast expense logging; Monthly statistics; 100% private; Unlimited history (free; PDF export for any month; Recurring expenses tracking; 12-month statistics & trends
+- Key features: Today's receipt; Log an expense in two seconds; Can i afford it?; Recurring bills; Savings goals; Your month; Always with you; Home Screen widgets
 - Price: free to download; optional Premium $3.99/month or $17.99/year (France €3.99/€19.99)
-- Free: Expenses in under 5 seconds, budgets by category (8 categories), monthly stats, last 3 months of history
-- Premium adds: Unlimited history, PDF export, recurring expenses, 12-month stats, no ads
+- Free: Today's receipt, unlimited expenses, “Can I afford it?”, 5 recurring bills, 1 goal, 3 receipt photos a month, 3 months of history, today widget
+- Premium adds: Unlimited bills, goals and receipt photos, your own categories with limits, full history, PDF and CSV export, add from Apple Watch, month widget, Apple Pay payments logged via Shortcuts, no ads
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/budgetbrief/privacy.html
 
