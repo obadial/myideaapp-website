@@ -16,17 +16,17 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://myideapp.com/nova/privacy.html">
   <link rel="stylesheet" href="../css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="../css/style.css?v=3b788957">
+  <link rel="stylesheet" href="../css/style.css?v=07e59e45">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <style>
-    .navbar { background: rgba(15,14,12,0.92); border-bottom-color: rgba(201,164,90,0.15); }
-    .navbar__nav a { color: #A89F88; }
-    .navbar__nav a:hover, .navbar__nav a.active { color: #F2EBD7; }
-    .navbar__back { color: #A89F88; }
-    .navbar__back:hover { color: #C9A45A; }
-    .hamburger span { background: #F2EBD7; }
-    .mobile-nav { background: #0F0E0C; border-top-color: rgba(201,164,90,0.15); }
-    .mobile-nav a { color: #A89F88; border-bottom-color: rgba(201,164,90,0.1); }
+    .navbar { background: rgba(18,18,58,0.92); border-bottom-color: rgba(255,143,117,0.15); }
+    .navbar__nav a { color: #C9C9E8; }
+    .navbar__nav a:hover, .navbar__nav a.active { color: #FFFFFF; }
+    .navbar__back { color: #C9C9E8; }
+    .navbar__back:hover { color: #FF8F75; }
+    .hamburger span { background: #FFFFFF; }
+    .mobile-nav { background: #12123A; border-top-color: rgba(255,143,117,0.15); }
+    .mobile-nav a { color: #C9C9E8; border-bottom-color: rgba(255,143,117,0.1); }
   </style>
 </head>
 <body data-theme="legal-nova">
@@ -76,7 +76,7 @@
       <div class="container container--narrow">
         <a href="./" class="legal-page__back" data-i18n="legal_back">← Retour</a>
         <h1 class="legal-page__title" data-i18n="privacy_link">Politique de confidentialité</h1>
-        <p class="legal-page__meta">Nova · <span data-i18n="legal_updated">Dernière mise à jour</span> : 23 août 2026</p>
+        <p class="legal-page__meta">Nova · <span data-i18n="legal_updated">Dernière mise à jour</span> : 21 décembre 2026</p>
         <div class="legal-lang-tabs">
           <button class="legal-tab" data-legal-tab="fr">Français</button>
           <button class="legal-tab" data-legal-tab="en">English</button>
@@ -90,13 +90,13 @@
 
         <!-- ── Français ── -->
         <div class="legal-content" data-legal-content="fr">
-          <span class="legal-date">Dernière mise à jour : 23 août 2026</span>
+          <span class="legal-date">Dernière mise à jour : 21 décembre 2026</span>
           <div class="legal-text">
             <h2>1. Introduction</h2>
             <p>Nova ("nous") s'engage à protéger ta vie privée avec le plus grand soin. <strong>Responsable du traitement :</strong> Lucas Obadia, auto-entrepreneur exerçant sous le nom commercial MyIdeApp, SIREN 103 995 809, Paris (75), France — <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>. Les données de santé sexuelle sont des <strong>données de catégorie spéciale</strong> au sens du RGPD Art. 9 — elles bénéficient des protections les plus strictes. Cette politique explique comment nous traitons tes données lorsque tu utilises l'application Nova.</p>
 
             <h2>2. Principe fondamental : zéro donnée de santé sur nos serveurs</h2>
-            <p>Nova est conçue selon un principe <strong>offline-first</strong> radical : <strong>aucune donnée de santé sexuelle ne quitte jamais ton appareil</strong>. Tes vaccinations, résultats de tests IST, journal d'activité, programmes PrEP/PEP et symptômes sont stockés uniquement dans une base de données SQLite locale sur ton appareil.</p>
+            <p>Nova est conçue selon un principe <strong>offline-first</strong> radical : <strong>aucune donnée de santé sexuelle ne quitte jamais ton appareil</strong>. Tes tests, vaccins, traitements, ordonnances, rendez-vous, symptômes et ton journal sont enregistrés uniquement dans une base de données sur ton appareil. Ils n'en sortent que si tu le décides toi-même : en partageant un PDF, une sauvegarde ou un message.</p>
 
             <h2>3. Données collectées</h2>
             <p>Nova distingue deux catégories de données :</p>
@@ -105,14 +105,15 @@
               <li><strong>Vaccinations</strong> : nom du vaccin, numéro de dose, date, rappels.</li>
               <li><strong>Dépistages IST</strong> : type de test, date, résultats, rappels.</li>
               <li><strong>Journal d'activité</strong> : date, types d'activité (jamais de vrais noms de partenaires).</li>
-              <li><strong>Programmes PrEP/PEP/contraception</strong> : dates, rappels.</li>
+              <li><strong>Traitements</strong> (pilule, PrEP, patch, anneau, injection) : heures choisies, prises notées, rappels.</li>
+              <li><strong>Ordonnances et rendez-vous</strong> : dates, notes, rappels.</li>
               <li><strong>Symptômes</strong> : description, sévérité, date.</li>
             </ul>
             <p>Ces données ne sont <strong>jamais</strong> envoyées à nos serveurs, ni à des tiers.</p>
-            <h3>3.2 Données de compte (Firebase Auth)</h3>
+            <h3>3.2 Compte : aucun</h3>
             <ul>
-              <li>Adresse e-mail (si tu crées un compte e-mail), ou identifiant anonyme.</li>
-              <li>Ces données servent uniquement à l'authentification et ne sont jamais liées à tes données de santé.</li>
+              <li>Depuis la version 2.0, Nova s'utilise sans compte et ne te demande ni nom, ni adresse e-mail.</li>
+              <li>Versions 1.x : un identifiant anonyme, ou ton adresse e-mail si tu avais créé un compte, était conservé par Firebase Authentication (Google LLC), pour la connexion seulement et sans lien avec tes données de santé. « Tout effacer » dans les Réglages supprime aussi cet ancien compte s'il est encore connecté sur ton téléphone ; sinon, écris-nous.</li>
             </ul>
             <h3>3.3 Données analytiques (anonymisées)</h3>
             <ul>
@@ -122,21 +123,21 @@
             <h2>4. Base légale du traitement (RGPD)</h2>
             <ul>
               <li>Données de santé (Art. 9) : <strong>consentement explicite</strong> donné lors de la première utilisation de l'app.</li>
-              <li>Données de compte : exécution du contrat (fourniture du service).</li>
+              <li>Achats, et comptes des versions 1.x : exécution du contrat (fourniture du service).</li>
               <li>Analytiques anonymisées : intérêt légitime (amélioration du service).</li>
             </ul>
 
             <h2>5. Stockage, sécurité et sous-traitants</h2>
-            <p>Toutes les données de santé sont stockées <strong>exclusivement sur ton appareil</strong> via Drift (SQLite). L'authentification est assurée par <strong>Firebase Authentication (Google LLC)</strong>, conforme au RGPD via les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (DPF, décision d'adéquation du 10 juillet 2023). La gestion des abonnements est opérée par <strong>RevenueCat, Inc.</strong> (États-Unis), encadrée par les Clauses Contractuelles Types (décision 2021/914). La publicité est diffusée par <strong>AdMob (Google LLC)</strong>, encadrée par les mêmes CCT et le DPF. Les clés API sont stockées dans le trousseau sécurisé de l'appareil (Keychain iOS / Keystore Android).</p>
-            <p>La version gratuite affiche des publicités fournies par <strong>Google AdMob</strong> (Google LLC), encadrées par les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (décision d'adéquation du 10 juillet 2023). Ce traitement repose sur ton <strong>consentement</strong> (Art. 6§1a RGPD) : un formulaire s'affiche au premier lancement et te laisse choisir si les publicités sont personnalisées. Tu peux revenir sur ce choix à tout moment depuis <strong>Réglages › Choix publicitaires</strong>. Les abonnés Premium ne voient aucune publicité.</p>
+            <p>Toutes les données de santé sont stockées <strong>exclusivement sur ton appareil</strong> via Drift (SQLite). Les mesures d'usage (<strong>Firebase Analytics</strong>) et les anciens comptes des versions 1.x (<strong>Firebase Authentication</strong>) sont traités par <strong>Google LLC</strong>, conforme au RGPD via les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (DPF, décision d'adéquation du 10 juillet 2023). La gestion des achats est opérée par <strong>RevenueCat, Inc.</strong> (États-Unis), encadrée par les Clauses Contractuelles Types (décision 2021/914). La publicité est diffusée par <strong>AdMob (Google LLC)</strong>, encadrée par les mêmes CCT et le DPF.</p>
+            <p>La version gratuite affiche des publicités fournies par <strong>Google AdMob</strong> (Google LLC), encadrées par les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (décision d'adéquation du 10 juillet 2023). Ce traitement repose sur ton <strong>consentement</strong> (Art. 6§1a RGPD) : un formulaire s'affiche au premier lancement et te laisse choisir si les publicités sont personnalisées. Tu peux revenir sur ce choix à tout moment depuis <strong>Réglages › Choix publicitaires</strong>. Il n'y a aucune publicité avec Premium, ni après l'achat « sans publicité ».</p>
 
             <h2>6. Tes droits (RGPD Art. 15–22)</h2>
             <p>Tu as le droit :</p>
             <ul>
               <li>D'<strong>accéder</strong> à tes données (via Réglages dans l'app)</li>
               <li>De <strong>rectifier</strong> des données incorrectes (dans l'app)</li>
-              <li>D'<strong>effacer</strong> toutes tes données (Réglages → Supprimer le compte)</li>
-              <li>À la <strong>portabilité</strong> : contacte-nous pour exporter tes données</li>
+              <li>D'<strong>effacer</strong> toutes tes données (Réglages → Tout effacer)</li>
+              <li>À la <strong>portabilité</strong> : crée une sauvegarde depuis les Réglages ; nous n'avons pas tes notes</li>
               <li>De <strong>retirer ton consentement</strong> à tout moment (Art. 9§2a)</li>
               <li>De <strong>limiter</strong> le traitement de tes données (Art. 18 RGPD)</li>
               <li>De ne pas faire l'objet de <strong>décisions automatisées</strong> (Art. 22 RGPD)</li>
@@ -145,10 +146,10 @@
             </ul>
 
             <h2>7. Conservation des données</h2>
-            <p>Les données de santé existent uniquement sur ton appareil — elles sont supprimées si tu désinstalles l'app ou si tu utilises la fonction "Supprimer toutes les données" dans Réglages. Les données de compte Firebase sont supprimées lors de la suppression de compte.</p>
+            <p>Les données de santé existent uniquement sur ton appareil — elles sont supprimées si tu désinstalles l'app ou si tu utilises « Tout effacer » dans Réglages. Le fichier de sauvegarde que tu crées, chiffré avec ton mot de passe, reste là où tu l'as rangé : à toi de l'effacer. Les comptes des versions 1.x sont supprimés avec « Tout effacer » ou sur simple demande.</p>
 
             <h2>8. Publicité et tracking</h2>
-            <p>Nova utilise des publicités interstitielles via AdMob (Google). Pour diffuser ces publicités, l'identifiant publicitaire de l'appareil est utilisé conformément à la politique d'Apple (App Tracking Transparency — ATT). Tu peux refuser ce suivi dans la fenêtre ATT présentée au premier lancement, ou à tout moment via Réglages → Confidentialité → Suivi.</p>
+            <p>La version gratuite de Nova affiche une seule publicité, à l'ouverture de l'app, via AdMob (Google). Tes notes de santé ne sont jamais transmises à la publicité. Pour diffuser ces publicités, l'identifiant publicitaire de l'appareil est utilisé conformément à la politique d'Apple (App Tracking Transparency — ATT). Tu peux refuser ce suivi dans la fenêtre ATT présentée au premier lancement, ou à tout moment via Réglages → Confidentialité → Suivi.</p>
 
             <h2>9. Enfants</h2>
             <p>Nova est destinée aux adultes de 17 ans et plus (classification App Store 17+). Nous ne collectons pas sciemment de données d'enfants de moins de 17 ans.</p>
@@ -157,16 +158,16 @@
             <p>En cas de violation de données présentant un risque, nous notifierons la CNIL dans les 72 heures (Art. 33 RGPD). Si le risque est élevé, tu seras notifié(e) directement sans délai injustifié (Art. 34 RGPD).</p>
 
             <h3>Caractère obligatoire des données</h3>
-            <p>La fourniture de ton adresse e-mail est nécessaire pour créer un compte et accéder aux fonctionnalités de l'app. Les autres données (analytiques, publicitaires) sont facultatives — tu peux refuser le suivi publicitaire via le sélecteur ATT sur iOS, ou en réinitialisant ton identifiant publicitaire depuis <strong>Paramètres › Confidentialité › Annonces</strong> sur Android, sans impact sur les fonctionnalités principales.</p>
+            <p>Nova ne te demande aucune donnée personnelle pour fonctionner. Tu peux refuser le suivi publicitaire via le sélecteur ATT sur iOS, ou en réinitialisant ton identifiant publicitaire depuis <strong>Paramètres › Confidentialité › Annonces</strong> sur Android, sans impact sur les fonctionnalités principales.</p>
 
             <h2>11. Plateformes de distribution — App Store et Google Play</h2>
             <p>Nova est distribuée sur l'<strong>App Store</strong> (Apple Inc.) et sur <strong>Google Play</strong> (Google LLC). Le store depuis lequel tu télécharges l'app traite certaines données selon sa propre politique, sur laquelle nous n'avons pas la main : <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">politique de confidentialité d'Apple</a> et <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Google</a>.</p>
             <ul>
               <li><strong>Identifiant publicitaire</strong> : l'<strong>IDFA</strong> sur iOS, l'<strong>AAID</strong> sur Android. Cet identifiant est <strong>collecté et partagé</strong> avec Google LLC par la régie AdMob lorsque tu as accepté les publicités personnalisées. Sur iOS, le suivi est en outre soumis à ton accord via le sélecteur <strong>App Tracking Transparency (ATT)</strong> d'Apple. Sur Android, tu peux le réinitialiser ou le supprimer depuis <strong>Paramètres › Confidentialité › Annonces</strong>.</li>
-              <li><strong>Données d'achat</strong> : les abonnements Premium sont facturés par Apple (iOS) ou par Google (Android). Nous ne recevons de RevenueCat que le statut de l'abonnement — jamais tes données bancaires.</li>
+              <li><strong>Données d'achat</strong> : les abonnements et les achats uniques sont facturés par Apple (iOS) ou par Google (Android). Nous ne recevons de RevenueCat que le statut de tes achats — jamais tes données bancaires.</li>
               <li><strong>Diagnostics</strong> : selon les réglages de ton appareil, le store peut recevoir des rapports de plantage. Ce partage se règle dans les réglages système d'iOS ou d'Android, pas dans l'app.</li>
             </ul>
-            <p><strong>Suppression de tes données sans installer l'app :</strong> tu peux demander la suppression de ton compte et de toutes tes données en écrivant à <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sans avoir à installer ou réinstaller l'application. La même suppression est disponible dans l'app, via <strong>Paramètres › Supprimer mon compte</strong>. Marche à suivre détaillée : <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
+            <p><strong>Suppression de tes données sans installer l'app :</strong> tu peux demander la suppression d'un ancien compte (versions 1.x) en écrivant à <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sans avoir à installer ou réinstaller l'application. Dans l'app, <strong>Réglages › Tout effacer</strong> supprime tes notes et cet ancien compte. Marche à suivre détaillée : <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
 
             <h2>12. Contact</h2>
             <p>Questions sur ta vie privée ? Contacte-nous : <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a></p>
@@ -175,13 +176,13 @@
 
         <!-- ── English ── -->
         <div class="legal-content" data-legal-content="en">
-          <span class="legal-date">Last updated: August 23, 2026</span>
+          <span class="legal-date">Last updated: December 21, 2026</span>
           <div class="legal-text">
             <h2>1. Introduction</h2>
             <p>Nova ("we", "our", "us") is committed to protecting your privacy with the utmost care. <strong>Data controller:</strong> Lucas Obadia, sole trader operating under the trade name MyIdeApp, SIREN 103 995 809, Paris (75), France — <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>. Sexual health data constitutes <strong>special category data</strong> under GDPR Art. 9 — it receives the strictest protections. This policy explains how we handle your data when you use the Nova app.</p>
 
             <h2>2. Core principle: zero health data on our servers</h2>
-            <p>Nova is built on a radical <strong>offline-first</strong> principle: <strong>no sexual health data ever leaves your device</strong>. Your vaccinations, STI test results, activity journal, PrEP/PEP programs, and symptoms are stored solely in a local SQLite database on your device.</p>
+            <p>Nova is built on a radical <strong>offline-first</strong> principle: <strong>no sexual health data ever leaves your device</strong>. Your tests, vaccines, treatments, prescriptions, appointments, symptoms and journal are stored solely in a database on your device. They only leave it if you decide so yourself, by sharing a PDF, a backup or a message.</p>
 
             <h2>3. Data we collect</h2>
             <p>Nova distinguishes two categories of data:</p>
@@ -190,14 +191,15 @@
               <li><strong>Vaccinations</strong>: vaccine name, dose number, date, reminders.</li>
               <li><strong>STI screenings</strong>: test type, date, results, reminders.</li>
               <li><strong>Activity journal</strong>: date, activity types (never real partner names).</li>
-              <li><strong>PrEP/PEP/contraception programs</strong>: dates, reminders.</li>
+              <li><strong>Treatments</strong> (pill, PrEP, patch, ring, injection): chosen times, logged intakes, reminders.</li>
+              <li><strong>Prescriptions and appointments</strong>: dates, notes, reminders.</li>
               <li><strong>Symptoms</strong>: description, severity, date.</li>
             </ul>
             <p>This data is <strong>never</strong> sent to our servers or to any third parties.</p>
-            <h3>3.2 Account data (Firebase Auth)</h3>
+            <h3>3.2 Account: none</h3>
             <ul>
-              <li>Email address (if you create an email account), or anonymous identifier.</li>
-              <li>Used only for authentication and never linked to your health data.</li>
+              <li>Since version 2.0, Nova works without an account and never asks for your name or email address.</li>
+              <li>Versions 1.x: an anonymous identifier, or your email address if you had created an account, was kept by Firebase Authentication (Google LLC), for sign-in only and never linked to your health data. The erase-everything option in Settings also deletes that old account if it is still signed in on your phone; otherwise, write to us.</li>
             </ul>
             <h3>3.3 Analytics (anonymized)</h3>
             <ul>
@@ -207,21 +209,21 @@
             <h2>4. Legal basis for processing (GDPR)</h2>
             <ul>
               <li>Health data (Art. 9): <strong>explicit consent</strong> given during first app launch.</li>
-              <li>Account data: performance of contract (service provision).</li>
+              <li>Purchases, and accounts from versions 1.x: performance of contract (service provision).</li>
               <li>Anonymized analytics: legitimate interest (service improvement).</li>
             </ul>
 
             <h2>5. Storage and security</h2>
-            <p>All health data is stored <strong>exclusively on your device</strong> via Drift (SQLite). Authentication is handled by Firebase Authentication (Google LLC), GDPR-compliant via EU Standard Contractual Clauses (Commission Decision 2021/914) and, for Google LLC services, the EU-US Data Privacy Framework (DPF, adequacy decision of 10 July 2023). API keys are stored in your device's secure keychain (iOS Keychain / Android Keystore).</p>
-            <p>The free version shows ads served by <strong>Google AdMob</strong> (Google LLC), covered by the European Commission's Standard Contractual Clauses (decision 2021/914) and the EU-US Data Privacy Framework (adequacy decision of 10 July 2023). This processing relies on your <strong>consent</strong> (Art. 6(1)(a) GDPR): a form appears on first launch and lets you choose whether ads are personalised. You can change that choice at any time from <strong>Settings › Ad privacy choices</strong>. Premium subscribers see no ads.</p>
+            <p>All health data is stored <strong>exclusively on your device</strong> via Drift (SQLite). Usage measurements (Firebase Analytics) and old accounts from versions 1.x (Firebase Authentication) are processed by Google LLC, GDPR-compliant via EU Standard Contractual Clauses (Commission Decision 2021/914) and, for Google LLC services, the EU-US Data Privacy Framework (DPF, adequacy decision of 10 July 2023). Purchases are handled by RevenueCat, Inc. (United States), under the Standard Contractual Clauses (Decision 2021/914).</p>
+            <p>The free version shows ads served by <strong>Google AdMob</strong> (Google LLC), covered by the European Commission's Standard Contractual Clauses (decision 2021/914) and the EU-US Data Privacy Framework (adequacy decision of 10 July 2023). This processing relies on your <strong>consent</strong> (Art. 6(1)(a) GDPR): a form appears on first launch and lets you choose whether ads are personalised. You can change that choice at any time from <strong>Settings › Ad privacy choices</strong>. There are no ads with Premium, nor after the one-time purchase that removes them.</p>
 
             <h2>6. Your rights (GDPR Art. 15–22)</h2>
             <p>You have the right to:</p>
             <ul>
               <li><strong>Access</strong> your data (in-app via Settings)</li>
               <li><strong>Rectify</strong> incorrect data (in-app)</li>
-              <li><strong>Erase</strong> all your data (Settings → Delete account)</li>
-              <li><strong>Portability</strong>: contact us to export your data</li>
+              <li><strong>Erase</strong> all your data (Settings → erase everything)</li>
+              <li><strong>Portability</strong>: create a backup from Settings; we do not hold your notes</li>
               <li><strong>Withdraw consent</strong> at any time (Art. 9§2a)</li>
               <li>To <strong>restrict</strong> the processing of your data (Art. 18 GDPR)</li>
               <li>To not be subject to <strong>automated decision-making</strong> (Art. 22 GDPR)</li>
@@ -230,10 +232,10 @@
             </ul>
 
             <h2>7. Data retention</h2>
-            <p>Health data exists only on your device — it is deleted when you uninstall the app or use the "Delete all data" function in Settings. Firebase account data is deleted upon account deletion.</p>
+            <p>Health data exists only on your device — it is deleted when you uninstall the app or use the erase-everything option in Settings. The backup file you create, encrypted with your password, stays wherever you saved it: it is yours to delete. Accounts from versions 1.x are deleted with the same option or on request.</p>
 
             <h2>8. Advertising and tracking</h2>
-            <p>Nova uses interstitial advertising via AdMob (Google). To serve these ads, your device's advertising identifier is used in accordance with Apple's App Tracking Transparency (ATT) policy. You can decline this tracking in the ATT prompt shown at first launch, or at any time via Settings → Privacy → Tracking.</p>
+            <p>The free version of Nova shows a single ad, when the app opens, via AdMob (Google). Your health notes are never passed on to advertising. To serve these ads, your device's advertising identifier is used in accordance with Apple's App Tracking Transparency (ATT) policy. You can decline this tracking in the ATT prompt shown at first launch, or at any time via Settings → Privacy → Tracking.</p>
 
             <h2>9. Children</h2>
             <p>Nova is intended for adults aged 17 and over (App Store 17+ rating). We do not knowingly collect data from anyone under 17.</p>
@@ -245,10 +247,10 @@
             <p>Nova is distributed on the <strong>App Store</strong> (Apple Inc.) and on <strong>Google Play</strong> (Google LLC). The store you download the app from processes some data under its own policy, which is outside our control: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's privacy policy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
             <ul>
               <li><strong>Advertising identifier</strong>: <strong>IDFA</strong> on iOS, <strong>AAID</strong> on Android. This identifier is <strong>collected and shared</strong> with Google LLC by the AdMob network when you have accepted personalised ads. On iOS, tracking additionally requires your consent through Apple's <strong>App Tracking Transparency (ATT)</strong> prompt. On Android, you can reset or delete it from <strong>Settings › Privacy › Ads</strong>.</li>
-              <li><strong>Purchase data</strong>: Premium subscriptions are billed by Apple (iOS) or Google (Android). RevenueCat only tells us your subscription status — never your payment details.</li>
+              <li><strong>Purchase data</strong>: subscriptions and one-time purchases are billed by Apple (iOS) or Google (Android). RevenueCat only tells us your purchase status — never your payment details.</li>
               <li><strong>Diagnostics</strong>: depending on your device settings, the store may receive crash reports. This sharing is controlled in your iOS or Android system settings, not in the app.</li>
             </ul>
-            <p><strong>Deleting your data without installing the app:</strong> you can request deletion of your account and all your data by writing to <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, without having to install or reinstall the app. The same deletion is available in-app via <strong>Settings › Delete Account</strong>. Full instructions: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
+            <p><strong>Deleting your data without installing the app:</strong> you can request deletion of an old account (versions 1.x) by writing to <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, without having to install or reinstall the app. In the app, the erase-everything option in <strong>Settings</strong> deletes your notes and that old account. Full instructions: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
 
             <h2>12. Contact</h2>
             <p>Privacy questions? Contact us at: <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a></p>
@@ -257,13 +259,13 @@
 
         <!-- ── Español ── -->
         <div class="legal-content" data-legal-content="es">
-          <span class="legal-date">Última actualización: 23 de agosto de 2026</span>
+          <span class="legal-date">Última actualización: 21 de diciembre de 2026</span>
           <div class="legal-text">
             <h2>1. Introducción</h2>
             <p>Nova ("nosotros") se compromete a proteger tu privacidad con el mayor cuidado. <strong>Responsable del tratamiento:</strong> Lucas Obadia, autónomo que ejerce bajo el nombre comercial MyIdeApp, SIREN 103 995 809, París (75), Francia — <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>. Los datos de salud sexual son <strong>datos de categoría especial</strong> según el RGPD Art. 9 — reciben las protecciones más estrictas. Esta política explica cómo tratamos tus datos cuando usas la aplicación Nova.</p>
 
             <h2>2. Principio fundamental: cero datos de salud en nuestros servidores</h2>
-            <p>Nova está diseñada según un principio radical <strong>offline-first</strong>: <strong>ningún dato de salud sexual sale jamás de tu dispositivo</strong>. Tus vacunaciones, resultados de pruebas de ITS, diario de actividad, programas PrEP/PEP y síntomas se almacenan únicamente en una base de datos SQLite local en tu dispositivo.</p>
+            <p>Nova está diseñada según un principio radical <strong>offline-first</strong>: <strong>ningún dato de salud sexual sale jamás de tu dispositivo</strong>. Tus pruebas, vacunas, tratamientos, recetas, citas, síntomas y tu diario se guardan únicamente en una base de datos en tu dispositivo. Solo salen de él si tú lo decides, al compartir un PDF, una copia de seguridad o un mensaje.</p>
 
             <h2>3. Datos que recopilamos</h2>
             <p>Nova distingue dos categorías de datos:</p>
@@ -272,14 +274,15 @@
               <li><strong>Vacunaciones</strong>: nombre de la vacuna, número de dosis, fecha, recordatorios.</li>
               <li><strong>Análisis de ITS</strong>: tipo de prueba, fecha, resultados, recordatorios.</li>
               <li><strong>Diario de actividad</strong>: fecha, tipos de actividad (nunca nombres reales de parejas).</li>
-              <li><strong>Programas PrEP/PEP/anticoncepción</strong>: fechas, recordatorios.</li>
+              <li><strong>Tratamientos</strong> (píldora, PrEP, parche, anillo, inyección): horas elegidas, tomas anotadas, avisos.</li>
+              <li><strong>Recetas y citas</strong>: fechas, notas, avisos.</li>
               <li><strong>Síntomas</strong>: descripción, gravedad, fecha.</li>
             </ul>
             <p>Estos datos <strong>nunca</strong> se envían a nuestros servidores ni a terceros.</p>
-            <h3>3.2 Datos de cuenta (Firebase Auth)</h3>
+            <h3>3.2 Cuenta: ninguna</h3>
             <ul>
-              <li>Dirección de correo electrónico (si creas una cuenta), o identificador anónimo.</li>
-              <li>Usados únicamente para autenticación y nunca vinculados a tus datos de salud.</li>
+              <li>Desde la versión 2.0, Nova se usa sin cuenta y no te pide ni nombre ni correo electrónico.</li>
+              <li>Versiones 1.x: Firebase Authentication (Google LLC) conservaba un identificador anónimo, o tu correo si habías creado una cuenta, solo para iniciar sesión y sin relación con tus datos de salud. La opción de borrar todo en Ajustes elimina también esa antigua cuenta si sigue conectada en tu teléfono; si no, escríbenos.</li>
             </ul>
             <h3>3.3 Analíticas (anonimizadas)</h3>
             <ul>
@@ -289,21 +292,21 @@
             <h2>4. Base legal del tratamiento (RGPD)</h2>
             <ul>
               <li>Datos de salud (Art. 9): <strong>consentimiento explícito</strong> dado en el primer lanzamiento de la app.</li>
-              <li>Datos de cuenta: ejecución del contrato (prestación del servicio).</li>
+              <li>Compras, y cuentas de las versiones 1.x: ejecución del contrato (prestación del servicio).</li>
               <li>Analíticas anonimizadas: interés legítimo (mejora del servicio).</li>
             </ul>
 
             <h2>5. Almacenamiento y seguridad</h2>
-            <p>Todos los datos de salud se almacenan <strong>exclusivamente en tu dispositivo</strong> vía Drift (SQLite). La autenticación la gestiona Firebase Authentication (Google LLC), compatible con el RGPD mediante las Cláusulas Contractuales Tipo de la Comisión Europea (Decisión 2021/914) y el marco EU-US Data Privacy Framework (DPF, Decisión de adecuación del 10 de julio de 2023). Las claves API se almacenan en el llavero seguro del dispositivo (Keychain iOS / Keystore Android).</p>
-            <p>La versión gratuita muestra anuncios servidos por <strong>Google AdMob</strong> (Google LLC), amparados por las Cláusulas Contractuales Tipo de la Comisión Europea (decisión 2021/914) y el marco EU-US Data Privacy Framework (decisión de adecuación del 10 de julio de 2023). Este tratamiento se basa en tu <strong>consentimiento</strong> (Art. 6.1.a RGPD): un formulario aparece en el primer inicio y te permite elegir si los anuncios son personalizados. Puedes cambiar esa elección cuando quieras en <strong>Ajustes › Opciones de publicidad</strong>. Los suscriptores Premium no ven anuncios.</p>
+            <p>Todos los datos de salud se almacenan <strong>exclusivamente en tu dispositivo</strong> vía Drift (SQLite). Las mediciones de uso (Firebase Analytics) y las antiguas cuentas de las versiones 1.x (Firebase Authentication) las trata Google LLC, compatible con el RGPD mediante las Cláusulas Contractuales Tipo de la Comisión Europea (Decisión 2021/914) y el marco EU-US Data Privacy Framework (DPF, Decisión de adecuación del 10 de julio de 2023). Las compras las gestiona RevenueCat, Inc. (Estados Unidos), con las Cláusulas Contractuales Tipo (Decisión 2021/914).</p>
+            <p>La versión gratuita muestra anuncios servidos por <strong>Google AdMob</strong> (Google LLC), amparados por las Cláusulas Contractuales Tipo de la Comisión Europea (decisión 2021/914) y el marco EU-US Data Privacy Framework (decisión de adecuación del 10 de julio de 2023). Este tratamiento se basa en tu <strong>consentimiento</strong> (Art. 6.1.a RGPD): un formulario aparece en el primer inicio y te permite elegir si los anuncios son personalizados. Puedes cambiar esa elección cuando quieras en <strong>Ajustes › Opciones de publicidad</strong>. No hay anuncios con Premium, ni tras la compra única que los quita.</p>
 
             <h2>6. Tus derechos (RGPD Art. 15–22)</h2>
             <p>Tienes derecho a:</p>
             <ul>
               <li><strong>Acceder</strong> a tus datos (en la app, en Ajustes)</li>
               <li><strong>Rectificar</strong> datos incorrectos (en la app)</li>
-              <li><strong>Suprimir</strong> todos tus datos (Ajustes → Eliminar cuenta)</li>
-              <li><strong>Portabilidad</strong>: contáctanos para exportar tus datos</li>
+              <li><strong>Suprimir</strong> todos tus datos (Ajustes → borrar todo)</li>
+              <li><strong>Portabilidad</strong>: crea una copia de seguridad desde Ajustes; nosotros no tenemos tus notas</li>
               <li><strong>Retirar tu consentimiento</strong> en cualquier momento (Art. 9§2a)</li>
               <li>A <strong>limitar</strong> el tratamiento de tus datos (Art. 18 RGPD)</li>
               <li>A no ser objeto de <strong>decisiones automatizadas</strong> (Art. 22 RGPD)</li>
@@ -312,10 +315,10 @@
             </ul>
 
             <h2>7. Conservación de datos</h2>
-            <p>Los datos de salud existen únicamente en tu dispositivo — se eliminan al desinstalar la app o al usar la función "Eliminar todos los datos" en Ajustes. Los datos de cuenta de Firebase se eliminan al eliminar la cuenta.</p>
+            <p>Los datos de salud existen únicamente en tu dispositivo — se eliminan al desinstalar la app o al usar la opción de borrar todo en Ajustes. El archivo de copia de seguridad que creas, cifrado con tu contraseña, se queda donde lo guardaste: te corresponde borrarlo. Las cuentas de las versiones 1.x se eliminan con esa misma opción o si lo pides.</p>
 
             <h2>8. Publicidad y seguimiento</h2>
-            <p>Nova usa publicidad intersticial a través de AdMob (Google). Para mostrar estos anuncios, se utiliza el identificador publicitario del dispositivo de acuerdo con la política de transparencia de seguimiento de apps (ATT) de Apple. Puedes rechazar este seguimiento en la pantalla ATT del primer lanzamiento, o en cualquier momento en Ajustes → Privacidad → Seguimiento.</p>
+            <p>La versión gratuita de Nova muestra un solo anuncio, al abrir la app, a través de AdMob (Google). Tus notas de salud nunca se transmiten a la publicidad. Para mostrar estos anuncios, se utiliza el identificador publicitario del dispositivo de acuerdo con la política de transparencia de seguimiento de apps (ATT) de Apple. Puedes rechazar este seguimiento en la pantalla ATT del primer lanzamiento, o en cualquier momento en Ajustes → Privacidad → Seguimiento.</p>
 
             <h2>9. Menores</h2>
             <p>Nova está destinada a adultos de 17 años o más (clasificación App Store 17+). No recopilamos conscientemente datos de menores de 17 años.</p>
@@ -327,10 +330,10 @@
             <p>Nova se distribuye en la <strong>App Store</strong> (Apple Inc.) y en <strong>Google Play</strong> (Google LLC). La tienda desde la que descargas la app trata ciertos datos según su propia política, sobre la que no tenemos control: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">política de privacidad de Apple</a> y <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad de Google</a>.</p>
             <ul>
               <li><strong>Identificador publicitario</strong>: el <strong>IDFA</strong> en iOS y el <strong>AAID</strong> en Android. Este identificador es <strong>recopilado y compartido</strong> con Google LLC por la red AdMob cuando has aceptado la publicidad personalizada. En iOS, el seguimiento requiere además tu consentimiento mediante el selector <strong>App Tracking Transparency (ATT)</strong> de Apple. En Android, puedes restablecerlo o eliminarlo desde <strong>Ajustes › Privacidad › Anuncios</strong>.</li>
-              <li><strong>Datos de compra</strong>: las suscripciones Premium las factura Apple (iOS) o Google (Android). RevenueCat solo nos comunica el estado de la suscripción — nunca tus datos bancarios.</li>
+              <li><strong>Datos de compra</strong>: las suscripciones y las compras únicas las factura Apple (iOS) o Google (Android). RevenueCat solo nos comunica el estado de tus compras — nunca tus datos bancarios.</li>
               <li><strong>Diagnósticos</strong>: según los ajustes de tu dispositivo, la tienda puede recibir informes de fallos. Este intercambio se configura en los ajustes del sistema de iOS o Android, no en la app.</li>
             </ul>
-            <p><strong>Eliminar tus datos sin instalar la app:</strong> puedes solicitar la eliminación de tu cuenta y de todos tus datos escribiendo a <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sin necesidad de instalar ni reinstalar la aplicación. La misma eliminación está disponible en la app, en <strong>Ajustes › Eliminar cuenta</strong>. Instrucciones detalladas: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
+            <p><strong>Eliminar tus datos sin instalar la app:</strong> puedes solicitar la eliminación de una antigua cuenta (versiones 1.x) escribiendo a <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sin necesidad de instalar ni reinstalar la aplicación. En la app, la opción de borrar todo en <strong>Ajustes</strong> elimina tus notas y esa antigua cuenta. Instrucciones detalladas: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
 
             <h2>12. Contacto</h2>
             <p>¿Preguntas sobre privacidad? Contáctanos: <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a></p>
@@ -355,7 +358,7 @@
     </div>
   </footer>
 
-  <script src="../js/i18n.js?v=5b3eff3b"></script>
+  <script src="../js/i18n.js?v=cfe4735e"></script>
   <script src="../js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

@@ -257,31 +257,31 @@ ul { list-style: none; }
 
 /* ─── NOVA Theme ─────────────────────────────────────────── */
 [data-theme="nova"] {
-  --bg: #0F0E0C;
-  --bg2: #15130F;
-  --surface: #15130F;
-  --surface2: #1C1914;
-  --border: rgba(201,164,90,0.15);
-  --text: #F2EBD7;
-  --text2: #A89F88;
-  --text3: #6B6356;
-  --primary: #C9A45A;
-  --primary-dark: #8E7440;
-  --secondary: #7A8C73;
-  --accent: #C9A45A;
-  --accent-light: rgba(201,164,90,0.15);
-  --hero-grad: linear-gradient(135deg, #0F0E0C 0%, #15130F 50%, #0F0E0C 100%);
+  --bg: #12123A;
+  --bg2: #1B1B4B;
+  --surface: #1B1B4B;
+  --surface2: #25255C;
+  --border: rgba(255,143,117,0.15);
+  --text: #FFFFFF;
+  --text2: #C9C9E8;
+  --text3: #9A9AC6;
+  --primary: #FF8F75;
+  --primary-dark: #FF6A4D;
+  --secondary: #B4AEFF;
+  --accent: #FF8F75;
+  --accent-light: rgba(255,143,117,0.15);
+  --hero-grad: linear-gradient(135deg, #12123A 0%, #1B1B4B 50%, #12123A 100%);
 }
 [data-theme="legal-nova"] {
-  --bg: #0F0E0C;
-  --bg2: #15130F;
-  --surface: #15130F;
-  --border: rgba(201,164,90,0.12);
-  --text: #F2EBD7;
-  --text2: #A89F88;
-  --text3: #6B6356;
-  --primary: #C9A45A;
-  --secondary: #7A8C73;
+  --bg: #12123A;
+  --bg2: #1B1B4B;
+  --surface: #1B1B4B;
+  --border: rgba(255,143,117,0.12);
+  --text: #FFFFFF;
+  --text2: #C9C9E8;
+  --text3: #9A9AC6;
+  --primary: #FF8F75;
+  --secondary: #B4AEFF;
 }
 
 /* ─── StockWatch Theme (dark, finance green) ─────────────── */
@@ -947,12 +947,12 @@ body {
   pointer-events: none;
 }
 .app-card--nova {
-  background: linear-gradient(145deg, #0F0E0C 0%, #15130F 50%, #0F0E0C 100%);
+  background: linear-gradient(145deg, #12123A 0%, #1B1B4B 50%, #12123A 100%);
 }
 .app-card--nova::before {
   content: '';
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse at bottom right, rgba(201,164,90,0.18) 0%, transparent 60%);
+  background: radial-gradient(ellipse at bottom right, rgba(255,143,117,0.18) 0%, transparent 60%);
   pointer-events: none;
 }
 .app-card--budgetbrief {
@@ -1022,7 +1022,7 @@ body {
 .app-card--enjoymeal .app-card__chip { background: rgba(255,107,53,0.2); color: #FF9870; }
 .app-card--inhale .app-card__chip { background: rgba(255,154,115,0.2); color: #FFB58C; }
 .app-card--runfree .app-card__chip { background: rgba(255,107,53,0.2); color: #FF8C5A; }
-.app-card--nova .app-card__chip { background: rgba(201,164,90,0.2); color: #D9B66B; }
+.app-card--nova .app-card__chip { background: rgba(255,143,117,0.2); color: #FFB39F; }
 .app-card--chapter .app-card__chip { background: rgba(180,140,200,0.2); color: #C8A8DC; }
 .app-card--budgetbrief .app-card__chip { background: rgba(255,210,63,0.2); color: #FFD23F; }
 .app-card--mantrame .app-card__chip { background: rgba(124,155,124,0.22); color: #A8C4A8; }
@@ -1042,7 +1042,7 @@ body {
 .app-card--enjoymeal .app-card__subtitle { color: #C4956A; }
 .app-card--inhale .app-card__subtitle { color: #FFB58C; }
 .app-card--runfree .app-card__subtitle { color: #FF8C5A; }
-.app-card--nova .app-card__subtitle { color: #C9A45A; }
+.app-card--nova .app-card__subtitle { color: #FF8F75; }
 .app-card--chapter .app-card__subtitle { color: #B48CC8; }
 .app-card--budgetbrief .app-card__subtitle { color: #FFD23F; }
 .app-card--mantrame .app-card__subtitle { color: #A8C4A8; }
@@ -1099,13 +1099,13 @@ body {
   border-color: #D9431F;
 }
 .app-card--nova .app-card__cta {
-  background: rgba(201,164,90,0.15);
-  border: 1px solid rgba(201,164,90,0.35);
-  color: #D9B66B;
+  background: rgba(255,143,117,0.15);
+  border: 1px solid rgba(255,143,117,0.35);
+  color: #FFB39F;
 }
 .app-card--nova:hover .app-card__cta {
-  background: #C9A45A; color: #0F0E0C;
-  border-color: #C9A45A;
+  background: #FF8F75; color: #12123A;
+  border-color: #FF8F75;
 }
 .app-card--runfree .app-card__cta {
   background: rgba(230,130,60,0.15);

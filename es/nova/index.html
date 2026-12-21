@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6773055145">
-  <title>Nova — Seguimiento íntimo, privacidad absoluta | MyIdeApp</title>
-  <meta name="description" data-i18n-content="meta_nova_desc" content="Nova te ayuda a seguir vacunas, pruebas de ITS y actividad íntima. Todo permanece en tu dispositivo.">
+  <title>Nova — Píldora, PrEP, pruebas, vacunas: un cuaderno discreto</title>
+  <meta name="description" data-i18n-content="meta_nova_desc" content="Nova: cuaderno de salud íntima. Píldora, PrEP, pruebas de ITS, vacunas y citas, con avisos discretos. Sin cuenta, tus notas se quedan en tu teléfono.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Nova — Seguimiento íntimo, privacidad absoluta | MyIdeApp">
-  <meta property="og:description" data-i18n-content="meta_nova_desc" content="Nova te ayuda a seguir vacunas, pruebas de ITS y actividad íntima. Todo permanece en tu dispositivo.">
+  <meta property="og:title" content="Nova — Píldora, PrEP, pruebas, vacunas: un cuaderno discreto">
+  <meta property="og:description" data-i18n-content="meta_nova_desc" content="Nova: cuaderno de salud íntima. Píldora, PrEP, pruebas de ITS, vacunas y citas, con avisos discretos. Sin cuenta, tus notas se quedan en tu teléfono.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://myideapp.com/es/nova/">
   <meta property="og:image" content="https://myideapp.com/assets/og/nova-es.jpg">
@@ -26,39 +26,39 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="/css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="/css/style.css?v=3b788957">
+  <link rel="stylesheet" href="/css/style.css?v=07e59e45">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <style>
     /* Nova-specific nav */
-    .navbar { --bg-raw: 15,14,12; background: rgba(15,14,12,0.88); border-bottom-color: rgba(201,164,90,0.15); }
-    .navbar__nav a { color: #A89F88; }
-    .navbar__nav a:hover, .navbar__nav a.active { color: #F2EBD7; }
-    .navbar__back { color: #A89F88; }
-    .navbar__back:hover { color: #C9A45A; }
-    .hamburger span { background: #F2EBD7; }
-    .mobile-nav { background: #0F0E0C; border-top-color: rgba(201,164,90,0.15); }
-    .mobile-nav a { color: #A89F88; border-bottom-color: rgba(201,164,90,0.1); }
+    .navbar { --bg-raw: 18,18,58; background: rgba(18,18,58,0.88); border-bottom-color: rgba(255,143,117,0.15); }
+    .navbar__nav a { color: #C9C9E8; }
+    .navbar__nav a:hover, .navbar__nav a.active { color: #FFFFFF; }
+    .navbar__back { color: #C9C9E8; }
+    .navbar__back:hover { color: #FF8F75; }
+    .hamburger span { background: #FFFFFF; }
+    .mobile-nav { background: #12123A; border-top-color: rgba(255,143,117,0.15); }
+    .mobile-nav a { color: #C9C9E8; border-bottom-color: rgba(255,143,117,0.1); }
 
     /* Hero orb brass */
     .app-hero__orb {
-      background: radial-gradient(ellipse at 70% 40%, rgba(201,164,90,0.18) 0%, transparent 65%);
+      background: radial-gradient(ellipse at 70% 40%, rgba(255,143,117,0.18) 0%, transparent 65%);
     }
 
     /* Badge App Store */
     .store-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 10px 22px;
-      background: #15130F;
-      border: 1px solid #3A3528;
-      border-radius: 2px;
-      color: #F2EBD7;
+      background: #1B1B4B;
+      border: 1px solid #3A3A7A;
+      border-radius: 14px;
+      color: #FFFFFF;
       font-size: 0.875rem;
       font-weight: 500;
       text-decoration: none;
       margin-bottom: 1.5rem;
       transition: background 0.2s, transform 0.2s;
     }
-    .store-badge:hover { background: #1C1914; transform: translateY(-2px); }
+    .store-badge:hover { background: #25255C; transform: translateY(-2px); }
     .store-badge svg { width: 20px; height: 20px; flex-shrink: 0; }
 
     /* Tags feature */
@@ -69,30 +69,30 @@
     .nova-tag {
       display: inline-flex; align-items: center;
       padding: 4px 12px;
-      border-radius: 2px;
+      border-radius: 14px;
       font-size: 0.75rem;
       font-weight: 500;
       letter-spacing: 0.06em;
-      text-transform: uppercase;
-      background: rgba(201,164,90,0.08);
-      border: 1px solid rgba(201,164,90,0.2);
-      color: #A89F88;
+      
+      background: rgba(255,143,117,0.08);
+      border: 1px solid rgba(255,143,117,0.2);
+      color: #C9C9E8;
     }
 
     /* Stat row */
     .nova-stats {
       display: flex; gap: 2rem;
       padding: 1.5rem 0;
-      border-top: 1px solid rgba(201,164,90,0.12);
-      border-bottom: 1px solid rgba(201,164,90,0.12);
+      border-top: 1px solid rgba(255,143,117,0.12);
+      border-bottom: 1px solid rgba(255,143,117,0.12);
       margin: 1.75rem 0;
     }
     .nova-stat__value {
       font-size: 1.5rem; font-weight: 700;
-      color: #C9A45A; letter-spacing: -0.02em;
+      color: #FF8F75; letter-spacing: -0.02em;
       font-variant-numeric: tabular-nums;
     }
-    .nova-stat__label { font-size: 0.8rem; color: #6B6356; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .nova-stat__label { font-size: 0.8rem; color: #9A9AC6; margin-top: 2px; letter-spacing: 0.05em; }
 
     /* Brass rings visual */
     .nova-visual {
@@ -107,19 +107,19 @@
     }
     .nova-ring--1 {
       width: 320px; height: 320px;
-      border-top-color: rgba(201,164,90,0.35);
-      border-right-color: rgba(201,164,90,0.12);
+      border-top-color: rgba(255,143,117,0.35);
+      border-right-color: rgba(255,143,117,0.12);
     }
     .nova-ring--2 {
       width: 240px; height: 240px;
-      border-bottom-color: rgba(122,140,115,0.3);
-      border-left-color: rgba(122,140,115,0.1);
+      border-bottom-color: rgba(180,174,255,0.3);
+      border-left-color: rgba(180,174,255,0.1);
       animation-direction: reverse;
       animation-duration: 18s;
     }
     .nova-ring--3 {
       width: 160px; height: 160px;
-      border-top-color: rgba(201,164,90,0.5);
+      border-top-color: rgba(255,143,117,0.5);
       animation-duration: 12s;
     }
     @keyframes nova-spin {
@@ -128,16 +128,16 @@
     }
     .nova-circle {
       width: 110px; height: 110px;
-      background: linear-gradient(135deg, #1C1914, #252118);
+      background: linear-gradient(135deg, #25255C, #25255C);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
-      border: 1px solid rgba(201,164,90,0.3);
-      box-shadow: 0 12px 40px rgba(0,0,0,0.6), 0 0 40px rgba(201,164,90,0.1);
+      border: 1px solid rgba(255,143,117,0.3);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6), 0 0 40px rgba(255,143,117,0.1);
       position: relative; z-index: 1;
     }
     .nova-circle__inner {
       width: 88px; height: 88px;
-      background: #15130F;
+      background: #1B1B4B;
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
     }
@@ -147,32 +147,39 @@
     }
 
     /* Feature cards override for dark theme */
-    .features-section { background: #0F0E0C; }
+    .features-section { background: #12123A; }
     .feature-card {
-      background: #15130F;
-      border: 1px solid rgba(201,164,90,0.12);
+      background: #1B1B4B;
+      border: 1px solid rgba(255,143,117,0.12);
     }
-    .feature-card:hover { border-color: rgba(201,164,90,0.3); }
-    .feature-card__title { color: #F2EBD7; }
-    .feature-card__desc { color: #A89F88; }
+    .feature-card:hover { border-color: rgba(255,143,117,0.3); }
+    .feature-card__title { color: #FFFFFF; }
+    .feature-card__desc { color: #C9C9E8; }
 
     /* Feature icon — brass dot */
     .feature-card__icon {
       width: 36px; height: 36px;
-      background: rgba(201,164,90,0.1);
-      border: 1px solid rgba(201,164,90,0.2);
-      border-radius: 2px;
+      background: rgba(255,143,117,0.1);
+      border: 1px solid rgba(255,143,117,0.2);
+      border-radius: 14px;
       display: flex; align-items: center; justify-content: center;
-      color: #C9A45A;
+      color: #FF8F75;
       font-size: 1rem;
       margin-bottom: 0.875rem;
     }
 
+    .feature-card:nth-child(1) .feature-card__icon { background: #FF8F75; color: #12123A; border: 0; }
+    .feature-card:nth-child(2) .feature-card__icon { background: #7FDCBD; color: #12123A; border: 0; }
+    .feature-card:nth-child(3) .feature-card__icon { background: #FFB3D3; color: #12123A; border: 0; }
+    .feature-card:nth-child(4) .feature-card__icon { background: #B4AEFF; color: #12123A; border: 0; }
+    .feature-card:nth-child(5) .feature-card__icon { background: #FF6A4D; color: #12123A; border: 0; }
+    .feature-card:nth-child(6) .feature-card__icon { background: #FFCF56; color: #12123A; border: 0; }
+
     /* RGPD strip */
     .nova-rgpd {
-      background: #15130F;
-      border-top: 1px solid rgba(201,164,90,0.12);
-      border-bottom: 1px solid rgba(201,164,90,0.12);
+      background: #1B1B4B;
+      border-top: 1px solid rgba(255,143,117,0.12);
+      border-bottom: 1px solid rgba(255,143,117,0.12);
       padding: 3rem 0;
     }
     .nova-rgpd__inner {
@@ -182,14 +189,14 @@
     .nova-rgpd__badge {
       flex-shrink: 0;
       width: 56px; height: 56px;
-      background: rgba(201,164,90,0.1);
-      border: 1px solid rgba(201,164,90,0.25);
-      border-radius: 2px;
+      background: rgba(255,143,117,0.1);
+      border: 1px solid rgba(255,143,117,0.25);
+      border-radius: 14px;
       display: flex; align-items: center; justify-content: center;
-      color: #C9A45A;
+      color: #FF8F75;
     }
-    .nova-rgpd__text h3 { font-size: 1rem; font-weight: 600; color: #F2EBD7; margin-bottom: 0.5rem; }
-    .nova-rgpd__text p { font-size: 0.9rem; color: #A89F88; line-height: 1.65; }
+    .nova-rgpd__text h3 { font-size: 1rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.5rem; }
+    .nova-rgpd__text p { font-size: 0.9rem; color: #C9C9E8; line-height: 1.65; }
     .nova-rgpd__items {
       flex: 1; min-width: 280px;
       display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
@@ -199,29 +206,29 @@
     }
     .nova-rgpd__item-dot {
       width: 6px; height: 6px; border-radius: 50%;
-      background: #C9A45A; flex-shrink: 0;
+      background: #FF8F75; flex-shrink: 0;
       margin-top: 6px;
     }
-    .nova-rgpd__item-text { font-size: 0.875rem; color: #A89F88; line-height: 1.5; }
+    .nova-rgpd__item-text { font-size: 0.875rem; color: #C9C9E8; line-height: 1.5; }
 
     /* Legal strip override */
-    .legal-strip { background: #15130F; border-top: 1px solid rgba(201,164,90,0.12); }
-    .legal-strip__text h3 { color: #F2EBD7; }
-    .legal-strip__text p { color: #A89F88; }
-    .legal-link { color: #A89F88; border: 1px solid rgba(201,164,90,0.2); background: rgba(201,164,90,0.05); }
-    .legal-link:hover { color: #C9A45A; border-color: rgba(201,164,90,0.4); background: rgba(201,164,90,0.1); }
+    .legal-strip { background: #1B1B4B; border-top: 1px solid rgba(255,143,117,0.12); }
+    .legal-strip__text h3 { color: #FFFFFF; }
+    .legal-strip__text p { color: #C9C9E8; }
+    .legal-link { color: #C9C9E8; border: 1px solid rgba(255,143,117,0.2); background: rgba(255,143,117,0.05); }
+    .legal-link:hover { color: #FF8F75; border-color: rgba(255,143,117,0.4); background: rgba(255,143,117,0.1); }
 
     /* Section title */
-    .section-title { color: #F2EBD7; }
+    .section-title { color: #FFFFFF; }
 
     /* Footer override */
-    .footer { background: #0F0E0C; border-top: 1px solid rgba(201,164,90,0.1); }
-    .footer .logo-text { color: #A89F88; }
-    .footer p, .footer a { color: #6B6356; }
-    .footer a:hover { color: #C9A45A; }
-    .footer h4 { color: #A89F88; }
-    .footer__bottom { border-top-color: rgba(201,164,90,0.08); }
-    .footer__bottom p { color: #3D3830; }
+    .footer { background: #12123A; border-top: 1px solid rgba(255,143,117,0.1); }
+    .footer .logo-text { color: #C9C9E8; }
+    .footer p, .footer a { color: #9A9AC6; }
+    .footer a:hover { color: #FF8F75; }
+    .footer h4 { color: #C9C9E8; }
+    .footer__bottom { border-top-color: rgba(255,143,117,0.08); }
+    .footer__bottom p { color: #8080B0; }
     .instagram-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 12px 24px;
@@ -242,7 +249,7 @@
   "name": "Nova",
   "operatingSystem": "iOS",
   "applicationCategory": "HealthApplication",
-  "description": "Nova te ayuda a seguir vacunas, pruebas de ITS y actividad íntima. Todo permanece en tu dispositivo.",
+  "description": "Nova: cuaderno de salud íntima. Píldora, PrEP, pruebas de ITS, vacunas y citas, con avisos discretos. Sin cuenta, tus notas se quedan en tu teléfono.",
   "url": "https://myideapp.com/es/nova/",
   "offers": [
     {
@@ -253,11 +260,11 @@
     {
       "@type": "Offer",
       "name": "Premium monthly",
-      "price": "0.99",
+      "price": "2.99",
       "priceCurrency": "EUR",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "0.99",
+        "price": "2.99",
         "priceCurrency": "EUR",
         "unitCode": "MON"
       }
@@ -265,11 +272,11 @@
     {
       "@type": "Offer",
       "name": "Premium annual",
-      "price": "4.99",
+      "price": "14.99",
       "priceCurrency": "EUR",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "4.99",
+        "price": "14.99",
         "priceCurrency": "EUR",
         "unitCode": "ANN"
       }
@@ -277,11 +284,11 @@
     {
       "@type": "Offer",
       "name": "Premium monthly",
-      "price": "0.99",
+      "price": "2.99",
       "priceCurrency": "USD",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "0.99",
+        "price": "2.99",
         "priceCurrency": "USD",
         "unitCode": "MON"
       }
@@ -289,11 +296,11 @@
     {
       "@type": "Offer",
       "name": "Premium annual",
-      "price": "3.99",
+      "price": "12.99",
       "priceCurrency": "USD",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "3.99",
+        "price": "12.99",
         "priceCurrency": "USD",
         "unitCode": "ANN"
       }
@@ -305,7 +312,7 @@
     "name": "MyIdeApp",
     "url": "https://myideapp.com/"
   },
-  "alternateName": "Nova - Sexual Health",
+  "alternateName": "Nova: Sexual Health & PrEP",
   "inLanguage": [
     "en",
     "fr",
@@ -317,18 +324,18 @@
     "ar"
   ],
   "featureList": [
-    "Complete privacy",
-    "What you can track",
-    "Vaccination records",
-    "STI / STD tests",
-    "Contraception & treatments",
-    "Activity log",
-    "Symptom log",
-    "Health stats",
-    "Discreet partner suggestion",
-    "Pdf export",
-    "9 languages",
-    "About this app"
+    "Discreet reminders",
+    "Everything in one place",
+    "Tests",
+    "Vaccines",
+    "Prescriptions and appointments",
+    "For your eyes only",
+    "Preview hidden when you switch apps",
+    "Backup protected by your own password",
+    "Need help, fast",
+    "Free",
+    "Nova premium",
+    "Nova is not a medical service"
   ],
   "sameAs": [
     "https://apps.apple.com/app/id6773055145",
@@ -420,29 +427,29 @@
             <span class="app-hero__app-name">Nova</span>
           </div>
 
-          <h1 class="app-hero__tagline" data-i18n="nova_tagline">Tu historial de salud íntima.</h1>
-          <p class="app-hero__subtitle" data-i18n="nova_subtitle">Seguimiento íntimo, privacidad absoluta</p>
-          <p class="app-hero__description" data-i18n="nova_description">Nova te ayuda a seguir tus vacunas, análisis de ITS y actividad íntima. Sin juicios — todos tus datos permanecen en tu dispositivo.</p>
+          <h1 class="app-hero__tagline" data-i18n="nova_tagline">Tu salud íntima, en un solo sitio.</h1>
+          <p class="app-hero__subtitle" data-i18n="nova_subtitle">Píldora, PrEP, pruebas, vacunas: un cuaderno discreto</p>
+          <p class="app-hero__description" data-i18n="nova_description">Anota tus pruebas, vacunas, tratamiento y citas. Nova te avisa con un simple «Es la hora.» Sin cuenta, y tus notas se quedan en tu teléfono.</p>
 
           <div class="nova-tags">
-            <span class="nova-tag" data-i18n="nova_tag_vaccines">Vacunaciones</span>
-            <span class="nova-tag" data-i18n="nova_tag_sti">Análisis de ITS</span>
-            <span class="nova-tag" data-i18n="nova_tag_journal">Diario privado</span>
-            <span class="nova-tag" data-i18n="nova_tag_prep">PrEP / PEP</span>
+            <span class="nova-tag" data-i18n="nova_tag_vaccines">Píldora</span>
+            <span class="nova-tag" data-i18n="nova_tag_sti">Pruebas de ITS</span>
+            <span class="nova-tag" data-i18n="nova_tag_journal">Vacunas</span>
+            <span class="nova-tag" data-i18n="nova_tag_prep">PrEP</span>
           </div>
 
           <div class="nova-stats">
             <div>
               <div class="nova-stat__value">0</div>
-              <div class="nova-stat__label" data-i18n="nova_stat_servers">Servidores</div>
+              <div class="nova-stat__label" data-i18n="nova_stat_servers">Cuentas que crear</div>
             </div>
             <div>
-              <div class="nova-stat__value">10</div>
+              <div class="nova-stat__value">9</div>
               <div class="nova-stat__label" data-i18n="nova_stat_languages">Idiomas</div>
             </div>
             <div>
               <div class="nova-stat__value">100%</div>
-              <div class="nova-stat__label" data-i18n="nova_stat_local">Local</div>
+              <div class="nova-stat__label" data-i18n="nova_stat_local">Notas en tu teléfono</div>
             </div>
           </div>
 
@@ -487,16 +494,16 @@
       <div class="facts" data-lang-block="es" lang="es">
         <h2 class="facts__title">Nova en resumen</h2>
         <dl class="facts__list">
-          <dt>Precio</dt><dd>Descarga gratuita. Premium opcional: 0,99 €/mes o 4,99 €/año (Estados Unidos: 0.99 $/mes o 3.99 $/año).</dd>
-          <dt>Incluido gratis</dt><dd>Vacunas con recordatorios, pruebas de ITS y resultados, anticoncepción, PrEP y PEP, diario (30 entradas), síntomas, estadísticas</dd>
-          <dt>Premium añade</dt><dd>Diario ilimitado, exportación PDF para tu médico, sugerencia discreta de prueba a una pareja, sin anuncios</dd>
+          <dt>Precio</dt><dd>Descarga gratuita. Premium opcional: 2,99 €/mes o 14,99 €/año (Estados Unidos: 2.99 $/mes o 12.99 $/año).</dd>
+          <dt>Incluido gratis</dt><dd>Pruebas, vacunas y citas con avisos, un tratamiento (píldora, PrEP, parche…), SOS, síntomas, mensaje a una pareja, bloqueo, copia de seguridad, 30 momentos en el diario. Un anuncio al abrir</dd>
+          <dt>Premium añade</dt><dd>Diario ilimitado y tendencias, varios tratamientos y control de cajas, PDF para el médico, widgets y Apple Watch, iconos neutros, sin anuncios</dd>
           <dt>Datos</dt><dd>Guardados solo en tu dispositivo. Sin cuenta obligatoria y sin venta de datos.</dd>
           <dt>Publicidad</dt><dd>Anuncios a pantalla completa ocasionales en la versión gratuita, ninguno con Premium.</dd>
           <dt>Idiomas</dt><dd>9: inglés, francés, alemán, español, italiano, portugués (PT y BR), hindi, árabe</dd>
           <dt>Plataformas</dt><dd>iPhone (iOS 15.0+). Android: próximamente.</dd>
         </dl>
-        <p class="facts__note">Solo para mayores de 18 años. Sin contenido explícito.</p>
-        <p class="facts__date">Información verificada el 11 de octubre de 2026.</p>
+        <p class="facts__note">7 días de prueba en la suscripción anual. También en pago único: acceso de por vida 29,99 €, quitar anuncios 2,99 €. Para mayores de 17 años. Nova es un cuaderno con avisos, no un servicio médico.</p>
+        <p class="facts__date">Información verificada el 21 de diciembre de 2026.</p>
       </div>
     </div>
   </section>
@@ -508,49 +515,49 @@
 
   <section class="features-section section">
     <div class="container">
-      <h2 class="section-title fade-up" data-i18n="nova_feat_title">Funcionalidades</h2>
+      <h2 class="section-title fade-up" data-i18n="nova_feat_title">Qué hace Nova</h2>
       <div class="features-grid">
         <div class="feature-card fade-up fade-up-delay-1">
           <div class="feature-card__icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
-          <h3 class="feature-card__title" data-i18n="nova_feat1_title">Seguimiento de vacunas</h3>
-          <p class="feature-card__desc" data-i18n="nova_feat1_desc">Registra tus vacunas (VPH, Hepatitis B, COVID-19...) y recibe recordatorios para próximas dosis.</p>
+          <h3 class="feature-card__title" data-i18n="nova_feat1_title">Píldora, PrEP, parche, anillo</h3>
+          <p class="feature-card__desc" data-i18n="nova_feat1_desc">Un aviso a la hora que elijas. Toca «Tomada» o pospón 15 minutos sin abrir la app.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
           <div class="feature-card__icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
           </div>
-          <h3 class="feature-card__title" data-i18n="nova_feat2_title">Análisis de ITS</h3>
-          <p class="feature-card__desc" data-i18n="nova_feat2_desc">Registra tus resultados de cribado y programa recordatorios para estar al día.</p>
+          <h3 class="feature-card__title" data-i18n="nova_feat2_title">Pruebas y vacunas</h3>
+          <p class="feature-card__desc" data-i18n="nova_feat2_desc">Anota varios resultados a la vez, guarda tus dosis y elige la próxima fecha.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
           <div class="feature-card__icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
           </div>
-          <h3 class="feature-card__title" data-i18n="nova_feat3_title">Diario privado</h3>
-          <p class="feature-card__desc" data-i18n="nova_feat3_desc">Lleva un registro privado de tu actividad sexual. Todo permanece en tu dispositivo.</p>
+          <h3 class="feature-card__title" data-i18n="nova_feat3_title">Diario y síntomas</h3>
+          <p class="feature-card__desc" data-i18n="nova_feat3_desc">Para acordarte el día de la consulta. Con Premium, un PDF para enseñar al médico.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-1">
           <div class="feature-card__icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 8v4l3 3"/></svg>
           </div>
-          <h3 class="feature-card__title" data-i18n="nova_feat4_title">PrEP &amp; Anticoncepción</h3>
-          <p class="feature-card__desc" data-i18n="nova_feat4_desc">Sigue tus programas de PrEP, PEP y anticoncepción con recordatorios diarios precisos.</p>
+          <h3 class="feature-card__title" data-i18n="nova_feat4_title">Citas y recetas</h3>
+          <p class="feature-card__desc" data-i18n="nova_feat4_desc">Una sola pantalla de inicio muestra lo que queda por hacer hoy y lo que viene.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
           <div class="feature-card__icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
           </div>
-          <h3 class="feature-card__title" data-i18n="nova_feat5_title">Sugerir una prueba</h3>
-          <p class="feature-card__desc" data-i18n="nova_feat5_desc">Sugiere discretamente hacerse la prueba a una pareja, de forma anónima y cuidadosa.</p>
+          <h3 class="feature-card__title" data-i18n="nova_feat5_title">SOS y avisar a una pareja</h3>
+          <p class="feature-card__desc" data-i18n="nova_feat5_desc">Urgencias cerca de ti, líneas de ayuda y asociaciones según el país, y un mensaje listo para enviar.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
           <div class="feature-card__icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
           </div>
-          <h3 class="feature-card__title" data-i18n="nova_feat6_title">Privacidad absoluta</h3>
-          <p class="feature-card__desc" data-i18n="nova_feat6_desc">Ningún dato de salud se envía a ningún servidor. Todo permanece en tu dispositivo, cifrado.</p>
+          <h3 class="feature-card__title" data-i18n="nova_feat6_title">Solo para ti</h3>
+          <p class="feature-card__desc" data-i18n="nova_feat6_desc">Bloqueo, vista previa oculta, avisos neutros y una copia protegida con tu contraseña.</p>
         </div>
       </div>
     </div>
@@ -565,34 +572,34 @@
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
           <div class="nova-rgpd__text" style="margin-top:1rem; max-width:280px;">
-            <h3 data-i18n="nova_rgpd_title">Datos de salud sensibles</h3>
-            <p data-i18n="nova_rgpd_desc">Los datos de salud sexual son datos de categoría especial según el RGPD Art. 9. Nova aplica las protecciones más estrictas.</p>
+            <h3 data-i18n="nova_rgpd_title">Tus notas son tuyas</h3>
+            <p data-i18n="nova_rgpd_desc">Lo que anotas sobre tu salud es sensible. Nova nunca nos lo envía.</p>
           </div>
         </div>
         <div class="nova-rgpd__items">
           <div class="nova-rgpd__item">
             <div class="nova-rgpd__item-dot"></div>
-            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd1">Cero datos enviados a servidores</div>
+            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd1">Tus notas de salud se quedan en tu teléfono</div>
           </div>
           <div class="nova-rgpd__item">
             <div class="nova-rgpd__item-dot"></div>
-            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd2">Almacenamiento local SQLite cifrado</div>
+            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd2">Bloqueo con la cara, la huella o el código</div>
           </div>
           <div class="nova-rgpd__item">
             <div class="nova-rgpd__item-dot"></div>
-            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd3">Consentimiento explícito RGPD</div>
+            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd3">Un aviso nunca nombra un tratamiento ni una prueba</div>
           </div>
           <div class="nova-rgpd__item">
             <div class="nova-rgpd__item-dot"></div>
-            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd4">Eliminación completa bajo demanda</div>
+            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd4">Bórralo todo cuando quieras</div>
           </div>
           <div class="nova-rgpd__item">
             <div class="nova-rgpd__item-dot"></div>
-            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd5">Sin publicidad, sin seguimiento conductual</div>
+            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd5">Gratis: un solo anuncio, al abrir</div>
           </div>
           <div class="nova-rgpd__item">
             <div class="nova-rgpd__item-dot"></div>
-            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd6">Abierto a todos, sin juicios</div>
+            <div class="nova-rgpd__item-text" data-i18n="nova_rgpd6">Un cuaderno, no un médico: ni diagnóstico ni consejos</div>
           </div>
         </div>
       </div>
@@ -630,16 +637,20 @@
       <h2 class="section-title">Preguntas frecuentes</h2>
       <div class="faq" style="max-width:760px;margin:2rem auto 0;">
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Mis datos de salud sexual están protegidos?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Sí. Son datos de categoría especial (RGPD art. 9): Nova los guarda solo en local, nunca en un servidor.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Se envían mis notas de salud a algún sitio?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">No. Tus pruebas, vacunas, tratamientos, síntomas y diario se quedan en tu teléfono. Nunca los recibimos, y la publicidad tampoco.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Qué puedo seguir con Nova?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Tus vacunas (VPH, hepatitis B, mpox…), tus pruebas de ITS, tu seguimiento de PrEP/PEP y un diario privado de actividad íntima.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Nova sirve también para la píldora?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Sí: píldora, parche, anillo, inyección y PrEP. Tú eliges la hora, y Premium añade varios tratamientos y el control de tu caja.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Nova envía recordatorios?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Sí, para tus próximas dosis de vacunas, tus pruebas y tus tratamientos preventivos PrEP y PEP.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Qué muestra un aviso de Nova en la pantalla bloqueada?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Solo «Es la hora.» Nunca el nombre de un tratamiento o una prueba. Un aviso puede no sonar si el teléfono está apagado o las notificaciones desactivadas.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Nova da consejos médicos?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">No. Nova es un cuaderno con avisos: ni diagnóstico, ni consejos, ni plazos calculados. Para cualquier duda de salud, consulta a un médico o farmacéutico.</p>
         </details>
       </div>
       </div>
@@ -654,26 +665,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Mis datos de salud sexual están protegidos?",
+      "name": "¿Se envían mis notas de salud a algún sitio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Son datos de categoría especial (RGPD art. 9): Nova los guarda solo en local, nunca en un servidor."
+        "text": "No. Tus pruebas, vacunas, tratamientos, síntomas y diario se quedan en tu teléfono. Nunca los recibimos, y la publicidad tampoco."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Qué puedo seguir con Nova?",
+      "name": "¿Nova sirve también para la píldora?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tus vacunas (VPH, hepatitis B, mpox…), tus pruebas de ITS, tu seguimiento de PrEP/PEP y un diario privado de actividad íntima."
+        "text": "Sí: píldora, parche, anillo, inyección y PrEP. Tú eliges la hora, y Premium añade varios tratamientos y el control de tu caja."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Nova envía recordatorios?",
+      "name": "¿Qué muestra un aviso de Nova en la pantalla bloqueada?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, para tus próximas dosis de vacunas, tus pruebas y tus tratamientos preventivos PrEP y PEP."
+        "text": "Solo «Es la hora.» Nunca el nombre de un tratamiento o una prueba. Un aviso puede no sonar si el teléfono está apagado o las notificaciones desactivadas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Nova da consejos médicos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Nova es un cuaderno con avisos: ni diagnóstico, ni consejos, ni plazos calculados. Para cualquier duda de salud, consulta a un médico o farmacéutico."
       }
     }
   ]
@@ -745,7 +764,7 @@
     </div>
   </footer>
 
-  <script src="/js/i18n.js?v=5b3eff3b"></script>
+  <script src="/js/i18n.js?v=cfe4735e"></script>
   <script src="/js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

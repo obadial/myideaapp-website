@@ -81,14 +81,14 @@ Remember every match & date. Never mix up the people you're dating again.
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/chapter/privacy.html
 
-### Nova - Sexual Health
-Private Health Tracker. Nova is your private, non-judgmental sexual health companion — designed for adults 18+.
+### Nova: Sexual Health & PrEP
+Birth control pill, STI tests. Nova is your private health notebook: birth control pill, PrEP, tests, vaccines, prescriptions and appointments, with discreet reminders. No account. For people aged 17 and over.
 - Page: https://myideapp.com/en/nova/ (also in French: https://myideapp.com/nova/, Spanish: https://myideapp.com/es/nova/)
 - App Store: https://apps.apple.com/fr/app/id6773055145
-- Key features: Complete privacy; What you can track; Vaccination records; STI / STD tests; Contraception & treatments; Activity log; Symptom log; Health stats
-- Price: free to download; optional Premium $0.99/month or $3.99/year (France €0.99/€4.99)
-- Free: Vaccinations with reminders, STI tests and results, contraception, PrEP and PEP, journal (30 entries), symptoms, stats
-- Premium adds: Unlimited journal, PDF export for your doctor, discreet partner screening suggestion, no ads
+- Key features: Discreet reminders; Everything in one place; Tests; Vaccines; Prescriptions and appointments; For your eyes only; Preview hidden when you switch apps; Backup protected by your own password
+- Price: free to download; optional Premium $2.99/month or $12.99/year (France €2.99/€14.99)
+- Free: Tests, vaccines and appointments with reminders, one treatment (pill, PrEP, patch…), SOS, symptoms, message to a partner, lock, backup, 30 journal moments. One ad at launch
+- Premium adds: Unlimited journal and trends, several treatments and box tracking, PDF for your doctor, widgets and Apple Watch, neutral icons, no ads
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/nova/privacy.html
 

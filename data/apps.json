@@ -227,26 +227,27 @@
       "ios_min": "15.0",
       "apple_health": false,
       "price": {
-        "monthly_eur": "0,99",
-        "annual_eur": "4,99",
-        "monthly_usd": "0.99",
-        "annual_usd": "3.99"
+        "monthly_eur": "2,99",
+        "annual_eur": "14,99",
+        "monthly_usd": "2.99",
+        "annual_usd": "12.99"
       },
       "free": {
-        "fr": "Vaccins avec rappels, tests IST et résultats, contraception, PrEP et PEP, journal (30 entrées), symptômes, statistiques",
-        "en": "Vaccinations with reminders, STI tests and results, contraception, PrEP and PEP, journal (30 entries), symptoms, stats",
-        "es": "Vacunas con recordatorios, pruebas de ITS y resultados, anticoncepción, PrEP y PEP, diario (30 entradas), síntomas, estadísticas"
+        "fr": "Tests, vaccins et rendez-vous avec leurs rappels, un traitement (pilule, PrEP, patch…), SOS, symptômes, message à un partenaire, verrou, sauvegarde, 30 moments dans le journal. Une publicité au lancement",
+        "en": "Tests, vaccines and appointments with reminders, one treatment (pill, PrEP, patch…), SOS, symptoms, message to a partner, lock, backup, 30 journal moments. One ad at launch",
+        "es": "Pruebas, vacunas y citas con avisos, un tratamiento (píldora, PrEP, parche…), SOS, síntomas, mensaje a una pareja, bloqueo, copia de seguridad, 30 momentos en el diario. Un anuncio al abrir"
       },
       "premium": {
-        "fr": "Journal illimité, export PDF pour le médecin, suggestion de dépistage discrète à un partenaire, sans publicité",
-        "en": "Unlimited journal, PDF export for your doctor, discreet partner screening suggestion, no ads",
-        "es": "Diario ilimitado, exportación PDF para tu médico, sugerencia discreta de prueba a una pareja, sin anuncios"
+        "fr": "Journal illimité et tendances, plusieurs traitements et suivi des boîtes, PDF pour le médecin, widgets et Apple Watch, icônes neutres, sans publicité",
+        "en": "Unlimited journal and trends, several treatments and box tracking, PDF for your doctor, widgets and Apple Watch, neutral icons, no ads",
+        "es": "Diario ilimitado y tendencias, varios tratamientos y control de cajas, PDF para el médico, widgets y Apple Watch, iconos neutros, sin anuncios"
       },
       "extra": {
-        "fr": "Réservée aux 18 ans et plus. Aucun contenu explicite.",
-        "en": "Adults 18+ only. No explicit content.",
-        "es": "Solo para mayores de 18 años. Sin contenido explícito."
-      }
+        "fr": "7 jours d'essai sur l'abonnement annuel. Aussi en paiement unique : accès à vie 29,99 €, enlever la publicité 2,99 €. Réservée aux 17 ans et plus. Nova est un carnet avec des rappels, pas un service médical.",
+        "en": "7-day free trial on the annual plan. Also as one-time purchases: lifetime access $24.99, remove ads $2.99. For people aged 17 and over. Nova is a notebook with reminders, not a medical service.",
+        "es": "7 días de prueba en la suscripción anual. También en pago único: acceso de por vida 29,99 €, quitar anuncios 2,99 €. Para mayores de 17 años. Nova es un cuaderno con avisos, no un servicio médico."
+      },
+      "updated": "2026-12-21"
     },
     {
       "slug": "mantrame",

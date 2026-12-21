@@ -323,38 +323,50 @@
     "nova": [
       {
         "q": {
-          "fr": "Mes données de santé sexuelle sont-elles protégées ?",
-          "en": "Is my sexual health data protected?",
-          "es": "¿Mis datos de salud sexual están protegidos?"
+          "fr": "Mes notes de santé sont-elles envoyées quelque part ?",
+          "en": "Are my health notes sent anywhere?",
+          "es": "¿Se envían mis notas de salud a algún sitio?"
         },
         "a": {
-          "fr": "Oui. Ce sont des données de catégorie spéciale (RGPD Art. 9) : Nova les stocke uniquement en local, jamais sur un serveur.",
-          "en": "Yes. This is special-category data (GDPR Art. 9): Nova stores it only locally, never on a server.",
-          "es": "Sí. Son datos de categoría especial (RGPD art. 9): Nova los guarda solo en local, nunca en un servidor."
+          "fr": "Non. Tes tests, vaccins, traitements, symptômes et ton journal restent sur ton téléphone. Nous ne les recevons jamais, et la publicité non plus.",
+          "en": "No. Your tests, vaccines, treatments, symptoms and journal stay on your phone. We never receive them, and neither does advertising.",
+          "es": "No. Tus pruebas, vacunas, tratamientos, síntomas y diario se quedan en tu teléfono. Nunca los recibimos, y la publicidad tampoco."
         }
       },
       {
         "q": {
-          "fr": "Que puis-je suivre avec Nova ?",
-          "en": "What can I track with Nova?",
-          "es": "¿Qué puedo seguir con Nova?"
+          "fr": "Nova sert-elle aussi pour la pilule ?",
+          "en": "Does Nova work for the birth control pill too?",
+          "es": "¿Nova sirve también para la píldora?"
         },
         "a": {
-          "fr": "Tes vaccinations (HPV, hépatite B, monkeypox…), tes dépistages IST, ton suivi PrEP/PEP et un journal d'activité intime privé.",
-          "en": "Your vaccinations (HPV, hepatitis B, mpox…), STI tests, PrEP/PEP tracking and a private intimate activity log.",
-          "es": "Tus vacunas (VPH, hepatitis B, mpox…), tus pruebas de ITS, tu seguimiento de PrEP/PEP y un diario privado de actividad íntima."
+          "fr": "Oui : pilule, patch, anneau, injection et PrEP. Tu choisis l'heure, et Premium ajoute plusieurs traitements et le suivi de ta boîte.",
+          "en": "Yes: pill, patch, ring, injection and PrEP. You choose the time, and Premium adds several treatments and box tracking.",
+          "es": "Sí: píldora, parche, anillo, inyección y PrEP. Tú eliges la hora, y Premium añade varios tratamientos y el control de tu caja."
         }
       },
       {
         "q": {
-          "fr": "Nova envoie-t-elle des rappels ?",
-          "en": "Does Nova send reminders?",
-          "es": "¿Nova envía recordatorios?"
+          "fr": "Que dit un rappel de Nova sur l'écran verrouillé ?",
+          "en": "What does a Nova reminder show on the lock screen?",
+          "es": "¿Qué muestra un aviso de Nova en la pantalla bloqueada?"
         },
         "a": {
-          "fr": "Oui, pour tes prochaines doses de vaccins, tes dépistages et tes traitements préventifs PrEP et PEP.",
-          "en": "Yes, for your next vaccine doses, your tests and your PrEP and PEP preventive treatments.",
-          "es": "Sí, para tus próximas dosis de vacunas, tus pruebas y tus tratamientos preventivos PrEP y PEP."
+          "fr": "Seulement « C'est l'heure. » Jamais le nom d'un traitement ou d'un test. Un rappel peut ne pas sonner si le téléphone est éteint ou si les notifications sont coupées.",
+          "en": "Only “It's time.” Never the name of a treatment or a test. A reminder may not ring if the phone is off or notifications are disabled.",
+          "es": "Solo «Es la hora.» Nunca el nombre de un tratamiento o una prueba. Un aviso puede no sonar si el teléfono está apagado o las notificaciones desactivadas."
+        }
+      },
+      {
+        "q": {
+          "fr": "Nova donne-t-elle des conseils médicaux ?",
+          "en": "Does Nova give medical advice?",
+          "es": "¿Nova da consejos médicos?"
+        },
+        "a": {
+          "fr": "Non. Nova est un carnet avec des rappels : ni diagnostic, ni conseil, ni délai calculé. Pour toute question de santé, demande à un médecin ou à un pharmacien.",
+          "en": "No. Nova is a notebook with reminders: no diagnosis, no advice, no calculated time limits. For any health question, ask a doctor or pharmacist.",
+          "es": "No. Nova es un cuaderno con avisos: ni diagnóstico, ni consejos, ni plazos calculados. Para cualquier duda de salud, consulta a un médico o farmacéutico."
         }
       }
     ],
