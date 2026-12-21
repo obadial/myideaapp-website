@@ -71,13 +71,13 @@ Intuitive Eating, No Diet. EnjoyMeal is your inclusive, science-backed nutrition
 - Privacy policy: https://myideapp.com/enjoymeal/privacy.html
 
 ### Chapter - Dating Journal
-Remember every match & date. Never mix up the people you're dating again.
+Date notes, reminders & lock. Chapter is a private notebook for the people you meet. Before you see someone again, read one page: what to remember, what to ask, what you've already told. No account. For people aged 17 and over.
 - Page: https://myideapp.com/en/chapter/ (also in French: https://myideapp.com/chapter/, Spanish: https://myideapp.com/es/chapter/)
 - App Store: https://apps.apple.com/fr/app/id6774410173
-- Key features: Key features; One chapter per person; Face ID / Touch ID lock; Offline-first; Available in 9 languages; Not a tracker — a notebook; Chapter pro; Unlimited chapters
-- Price: free to download; optional Premium $0.99/month or $3.99/year (France €0.99/€4.99)
-- Free: 5 people ("chapters"), free-form notes, topic tags, 3 reminders per person, Face ID / Touch ID lock
-- Premium adds: Unlimited chapters and reminders, no ads
+- Key features: Before; After; The whole story; Search inside your notes; It's over? Close the chapter; Nobody else reads it; Hidden preview when you switch apps; Backup file protected by your password
+- Price: free to download; optional Premium $2.99/month or $12.99/year (France €2.99/€14.99)
+- Free: 5 open chapters, unlimited notes, dates and reminders, search, lock, backup. One ad at launch
+- Premium adds: Unlimited chapters, monthly and yearly review, PDF of a chapter, widgets and Apple Watch, discreet icons, no ads
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/chapter/privacy.html
 

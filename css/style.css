@@ -965,12 +965,12 @@ body {
   pointer-events: none;
 }
 .app-card--chapter {
-  background: linear-gradient(145deg, #0E0B10 0%, #14101A 50%, #0E0B10 100%);
+  background: linear-gradient(145deg, #2A0619 0%, #4F0D2F 50%, #2A0619 100%);
 }
 .app-card--chapter::before {
   content: '';
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse at bottom right, rgba(180,140,200,0.18) 0%, transparent 60%);
+  background: radial-gradient(ellipse at bottom right, rgba(255,95,69,0.18) 0%, transparent 60%);
   pointer-events: none;
 }
 .app-card--mantrame {
@@ -1023,7 +1023,7 @@ body {
 .app-card--inhale .app-card__chip { background: rgba(255,154,115,0.2); color: #FFB58C; }
 .app-card--runfree .app-card__chip { background: rgba(255,107,53,0.2); color: #FF8C5A; }
 .app-card--nova .app-card__chip { background: rgba(255,143,117,0.2); color: #FFB39F; }
-.app-card--chapter .app-card__chip { background: rgba(180,140,200,0.2); color: #C8A8DC; }
+.app-card--chapter .app-card__chip { background: rgba(255,95,69,0.2); color: #FFB3A5; }
 .app-card--budgetbrief .app-card__chip { background: rgba(255,210,63,0.2); color: #FFD23F; }
 .app-card--mantrame .app-card__chip { background: rgba(124,155,124,0.22); color: #A8C4A8; }
 .app-card--stockwatch .app-card__chip { background: rgba(22,163,74,0.22); color: #4ADE80; }
@@ -1043,7 +1043,7 @@ body {
 .app-card--inhale .app-card__subtitle { color: #FFB58C; }
 .app-card--runfree .app-card__subtitle { color: #FF8C5A; }
 .app-card--nova .app-card__subtitle { color: #FF8F75; }
-.app-card--chapter .app-card__subtitle { color: #B48CC8; }
+.app-card--chapter .app-card__subtitle { color: #FF5F45; }
 .app-card--budgetbrief .app-card__subtitle { color: #FFD23F; }
 .app-card--mantrame .app-card__subtitle { color: #A8C4A8; }
 .app-card--stockwatch .app-card__subtitle { color: #4ADE80; }
@@ -1126,13 +1126,13 @@ body {
   border-color: #4FC3F7;
 }
 .app-card--chapter .app-card__cta {
-  background: rgba(180,140,200,0.15);
-  border: 1px solid rgba(180,140,200,0.35);
-  color: #C8A8DC;
+  background: rgba(255,95,69,0.15);
+  border: 1px solid rgba(255,95,69,0.35);
+  color: #FFB3A5;
 }
 .app-card--chapter:hover .app-card__cta {
-  background: #B48CC8; color: #fff;
-  border-color: #B48CC8;
+  background: #FF5F45; color: #33091F;
+  border-color: #FF5F45;
 }
 .app-card--mantrame .app-card__cta {
   background: rgba(124,155,124,0.15);

@@ -290,33 +290,45 @@
           "es": "¿Para qué sirve Chapter?"
         },
         "a": {
-          "fr": "À noter tes rencontres, tes ressentis et tes histoires amoureuses dans un carnet de dating privé, à l'abri des regards.",
-          "en": "To write down your dates, feelings and love stories in a private dating journal, away from prying eyes.",
-          "es": "Para anotar tus citas, lo que sientes y tus historias de amor en un diario de citas privado, lejos de miradas ajenas."
+          "fr": "À te souvenir. Un chapitre par personne, une page à relire avant de vous revoir, et une note rapide après. Tu notes ce que tu as vécu, jamais la personne.",
+          "en": "To help you remember. One chapter per person, one page to read before you meet again, and a quick note afterwards. You write about what you lived, you never rate the person.",
+          "es": "Para recordar. Un capítulo por persona, una página para leer antes de volver a veros y una nota rápida después. Escribes lo que has vivido, nunca puntúas a la persona."
         }
       },
       {
         "q": {
-          "fr": "Mes entrées sont-elles privées ?",
-          "en": "Are my entries private?",
-          "es": "¿Mis entradas son privadas?"
+          "fr": "Mes notes sont-elles envoyées quelque part ?",
+          "en": "Are my notes sent anywhere?",
+          "es": "¿Se envían mis notas a algún sitio?"
         },
         "a": {
-          "fr": "Oui, tous tes chapitres sont stockés localement sur ton iPhone. Aucun cloud, aucun partage.",
-          "en": "Yes, all your chapters are stored locally on your iPhone. No cloud, no sharing.",
-          "es": "Sí, todos tus capítulos se guardan localmente en tu iPhone. Sin nube, sin compartir."
+          "fr": "Non, nous ne les recevons jamais. Elles restent sur ton téléphone. Si la copie iCloud de ton iPhone est activée, elles en font partie, et tu peux en exclure Chapter dans les réglages de l'app.",
+          "en": "No, we never receive them. They stay on your phone. If your iPhone's iCloud backup is on, they are part of it, and you can leave Chapter out of it in the app's settings.",
+          "es": "No, nunca las recibimos. Se quedan en tu teléfono. Si la copia de iCloud de tu iPhone está activada, forman parte de ella, y puedes excluir Chapter en los ajustes de la app."
         }
       },
       {
         "q": {
-          "fr": "Puis-je organiser mes entrées ?",
-          "en": "Can I organize my entries?",
-          "es": "¿Puedo organizar mis entradas?"
+          "fr": "Que voit-on sur l'écran verrouillé ?",
+          "en": "What shows on the lock screen?",
+          "es": "¿Qué se ve en la pantalla bloqueada?"
         },
         "a": {
-          "fr": "Oui, avec des tags personnalisés, une recherche et un fil chronologique pour relire ton parcours.",
-          "en": "Yes, with custom tags, search and a timeline to look back on your journey.",
-          "es": "Sí, con etiquetas personalizadas, búsqueda y una línea de tiempo para releer tu recorrido."
+          "fr": "Une phrase neutre, sans prénom. Les widgets et la montre suivent la même règle, sauf si tu choisis d'afficher les prénoms.",
+          "en": "A neutral sentence, without a name. Widgets and the watch follow the same rule, unless you choose to show names.",
+          "es": "Una frase neutra, sin ningún nombre. Los widgets y el reloj siguen la misma regla, salvo que elijas mostrar los nombres."
+        }
+      },
+      {
+        "q": {
+          "fr": "J'utilisais Chapter 1 : que deviennent mes chapitres ?",
+          "en": "I was using Chapter 1: what happens to my chapters?",
+          "es": "Usaba Chapter 1: ¿qué pasa con mis capítulos?"
+        },
+        "a": {
+          "fr": "Ils sont tous gardés, même au-delà de 5, avec leurs notes et leurs rappels. Le compte n'est plus nécessaire.",
+          "en": "They are all kept, even beyond 5, with their notes and reminders. The account is no longer needed.",
+          "es": "Se conservan todos, incluso más de 5, con sus notas y recordatorios. La cuenta ya no hace falta."
         }
       }
     ],

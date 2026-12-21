@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6774410173">
-  <title>Chapter — Your private dating journal | MyIdeApp</title>
-  <meta name="description" data-i18n-content="meta_chapter_desc" content="Chapter is a private dating journal for your dates, feelings and stories. Your entries stay on your device.">
+  <title>Chapter — A private notebook for your dates | MyIdeApp</title>
+  <meta name="description" data-i18n-content="meta_chapter_desc" content="Chapter is a private dating journal. One page to read before each date, your notes and discreet reminders. No account, and your notes stay on your phone.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Chapter — Your private dating journal | MyIdeApp">
-  <meta property="og:description" data-i18n-content="meta_chapter_desc" content="Chapter is a private dating journal for your dates, feelings and stories. Your entries stay on your device.">
+  <meta property="og:title" content="Chapter — A private notebook for your dates | MyIdeApp">
+  <meta property="og:description" data-i18n-content="meta_chapter_desc" content="Chapter is a private dating journal. One page to read before each date, your notes and discreet reminders. No account, and your notes stay on your phone.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://myideapp.com/en/chapter/">
   <meta property="og:image" content="https://myideapp.com/assets/og/chapter-en.jpg">
@@ -26,41 +26,41 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="/css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="/css/style.css?v=07e59e45">
+  <link rel="stylesheet" href="/css/style.css?v=53b45591">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <style>
     /* ─── Chapter theme ─────────────────────────────────────── */
     [data-theme="chapter"] {
-      --bg: #0E0B10;
-      --bg2: #14101A;
-      --surface: #14101A;
-      --surface2: #1B1524;
-      --border: rgba(180,130,200,0.15);
-      --text: #F0EAF5;
-      --text2: #A89AB6;
-      --text3: #6B5E78;
-      --primary: #B48CC8;
-      --primary-dark: #7A5A96;
-      --secondary: #C8A06E;
-      --accent: #B48CC8;
-      --accent-light: rgba(180,140,200,0.15);
-      --hero-grad: linear-gradient(135deg, #0E0B10 0%, #14101A 50%, #0E0B10 100%);
+      --bg: #2A0619;
+      --bg2: #3A0A23;
+      --surface: #3A0A23;
+      --surface2: #4F0D2F;
+      --border: rgba(255,95,69,0.15);
+      --text: #FFFFFF;
+      --text2: #F0C9D3;
+      --text3: #C99AA9;
+      --primary: #FF5F45;
+      --primary-dark: #E04A32;
+      --secondary: #FFCF70;
+      --accent: #FF5F45;
+      --accent-light: rgba(255,95,69,0.15);
+      --hero-grad: linear-gradient(135deg, #2A0619 0%, #3A0A23 50%, #2A0619 100%);
     }
 
     .store-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 12px 24px;
-      background: #B48CC8;
-      color: #fff;
+      background: #FF5F45;
+      color: #33091F;
       border-radius: 12px;
       font-size: 0.9375rem; font-weight: 700;
       text-decoration: none;
       transition: all 0.22s;
-      box-shadow: 0 4px 20px rgba(180,140,200,0.4);
+      box-shadow: 0 4px 20px rgba(255,95,69,0.4);
       width: fit-content;
       align-self: flex-start;
     }
-    .store-badge:hover { background: #7A5A96; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(180,140,200,0.5); }
+    .store-badge:hover { background: #E04A32; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(255,95,69,0.5); }
     .store-badge svg { width: 20px; height: 20px; }
 
     /* Feature chips */
@@ -73,22 +73,22 @@
       padding: 5px 14px;
       border-radius: 100px;
       font-size: 0.8125rem; font-weight: 600;
-      background: rgba(180,140,200,0.1);
-      border: 1px solid rgba(180,140,200,0.2);
-      color: #A89AB6;
+      background: rgba(255,95,69,0.1);
+      border: 1px solid rgba(255,95,69,0.2);
+      color: #F0C9D3;
     }
 
     /* Stats */
     .stats-row {
       display: flex; gap: 2rem;
       padding: 1.5rem 0;
-      border-top: 1px solid rgba(180,140,200,0.12);
-      border-bottom: 1px solid rgba(180,140,200,0.12);
+      border-top: 1px solid rgba(255,95,69,0.12);
+      border-bottom: 1px solid rgba(255,95,69,0.12);
       margin: 1.5rem 0;
     }
     .stat { text-align: center; }
-    .stat__value { font-size: 1.75rem; font-weight: 900; color: #B48CC8; letter-spacing: -0.03em; }
-    .stat__label { font-size: 0.8125rem; color: #A89AB6; margin-top: 2px; }
+    .stat__value { font-size: 1.75rem; font-weight: 900; color: #FF5F45; letter-spacing: -0.03em; }
+    .stat__label { font-size: 0.8125rem; color: #F0C9D3; margin-top: 2px; }
 
     /* Journal visual */
     .chapter-visual {
@@ -100,7 +100,7 @@
     .chapter-ring {
       position: absolute;
       border-radius: 50%;
-      border: 1px solid rgba(180,140,200,0.12);
+      border: 1px solid rgba(255,95,69,0.12);
       animation: pulse-ring-ch 5s ease-in-out infinite;
     }
     .chapter-ring--1 { width: 200px; height: 200px; animation-delay: 0s; }
@@ -113,14 +113,14 @@
     .chapter-circle {
       width: 160px; height: 160px;
       border-radius: 50%;
-      background: radial-gradient(circle, #2A1E36 0%, #B48CC8 100%);
+      background: radial-gradient(circle, #8A1C4A 0%, #FF5F45 100%);
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 0 60px rgba(180,140,200,0.35);
+      box-shadow: 0 0 60px rgba(255,95,69,0.35);
       animation: glow-ch 5s ease-in-out infinite;
     }
     @keyframes glow-ch {
-      0%, 100% { box-shadow: 0 0 40px rgba(180,140,200,0.25); }
-      50% { box-shadow: 0 0 80px rgba(180,140,200,0.55); }
+      0%, 100% { box-shadow: 0 0 40px rgba(255,95,69,0.25); }
+      50% { box-shadow: 0 0 80px rgba(255,95,69,0.55); }
     }
     .chapter-circle__inner {
       width: 100px; height: 100px;
@@ -150,7 +150,7 @@
   "name": "Chapter",
   "operatingSystem": "iOS",
   "applicationCategory": "LifestyleApplication",
-  "description": "Chapter is a private dating journal for your dates, feelings and stories. Your entries stay on your device.",
+  "description": "Chapter is a private dating journal. One page to read before each date, your notes and discreet reminders. No account, and your notes stay on your phone.",
   "url": "https://myideapp.com/en/chapter/",
   "offers": [
     {
@@ -161,11 +161,11 @@
     {
       "@type": "Offer",
       "name": "Premium monthly",
-      "price": "0.99",
+      "price": "2.99",
       "priceCurrency": "USD",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "0.99",
+        "price": "2.99",
         "priceCurrency": "USD",
         "unitCode": "MON"
       }
@@ -173,11 +173,11 @@
     {
       "@type": "Offer",
       "name": "Premium annual",
-      "price": "3.99",
+      "price": "12.99",
       "priceCurrency": "USD",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "price": "3.99",
+        "price": "12.99",
         "priceCurrency": "USD",
         "unitCode": "ANN"
       }
@@ -201,16 +201,17 @@
     "ar"
   ],
   "featureList": [
-    "Key features",
-    "One chapter per person",
-    "Face ID / Touch ID lock",
-    "Offline-first",
-    "Available in 9 languages",
-    "Not a tracker — a notebook",
-    "Chapter pro",
-    "Unlimited chapters",
-    "Unlimited reminders",
-    "No ads"
+    "Before",
+    "After",
+    "The whole story",
+    "Search inside your notes",
+    "It's over? Close the chapter",
+    "Nobody else reads it",
+    "Hidden preview when you switch apps",
+    "Backup file protected by your password",
+    "A first date?",
+    "Free",
+    "Chapter premium"
   ],
   "sameAs": [
     "https://apps.apple.com/app/id6774410173",
@@ -299,23 +300,23 @@
             <img src="/assets/chapter/icon-192.png" alt="Chapter icon" style="width:40px;height:40px;border-radius:10px;object-fit:cover;">
             <span class="app-hero__app-name">Chapter</span>
           </div>
-          <h1 class="app-hero__tagline" data-i18n="chapter_tagline">One chapter per person.</h1>
-          <p class="app-hero__subtitle" data-i18n="chapter_subtitle">Your private dating journal</p>
-          <p class="app-hero__description" data-i18n="chapter_description">Chapter is the place to note your dates, feelings, and love stories — in complete privacy. Your chapters stay on your device, away from prying eyes.</p>
+          <h1 class="app-hero__tagline" data-i18n="chapter_tagline">Pick up where you left off.</h1>
+          <p class="app-hero__subtitle" data-i18n="chapter_subtitle">A private notebook for your dates</p>
+          <p class="app-hero__description" data-i18n="chapter_description">Before you see someone again, read one page: what to remember, what to ask, what you've already told. Afterwards, write it down in 30 seconds. No account, and your notes stay on your phone.</p>
 
           <div class="feature-chips">
-            <span class="feature-chip">📖 <span data-i18n="chapter_hchip1">Private journal</span></span>
-            <span class="feature-chip">🔒 <span data-i18n="chapter_hchip2">100% private</span></span>
-            <span class="feature-chip">🔐 <span data-i18n="chapter_hchip3">Face ID &amp; Touch ID</span></span>
-            <span class="feature-chip">💬 <span data-i18n="chapter_hchip4">Notes &amp; feelings</span></span>
-            <span class="feature-chip">📅 <span data-i18n="chapter_hchip5">Timeline</span></span>
-            <span class="feature-chip">🏷️ <span data-i18n="chapter_hchip6">Tags &amp; filters</span></span>
+            <span class="feature-chip"><span data-i18n="chapter_hchip1">Page to read before</span></span>
+            <span class="feature-chip"><span data-i18n="chapter_hchip2">No account</span></span>
+            <span class="feature-chip"><span data-i18n="chapter_hchip3">Lock</span></span>
+            <span class="feature-chip"><span data-i18n="chapter_hchip4">30-second note</span></span>
+            <span class="feature-chip"><span data-i18n="chapter_hchip5">Agenda</span></span>
+            <span class="feature-chip"><span data-i18n="chapter_hchip6">Apple Watch</span></span>
           </div>
 
           <div class="stats-row">
             <div class="stat">
               <div class="stat__value">0</div>
-              <div class="stat__label" data-i18n="chapter_stat_cloud">Cloud data</div>
+              <div class="stat__label" data-i18n="chapter_stat_cloud">Accounts to create</div>
             </div>
             <div class="stat">
               <div class="stat__value">17+</div>
@@ -363,15 +364,16 @@
       <div class="facts" data-lang-block="en" lang="en">
         <h2 class="facts__title">Chapter at a glance</h2>
         <dl class="facts__list">
-          <dt>Price</dt><dd>Free to download. Optional Premium: $0.99/month or $3.99/year (France: €0.99/month or €4.99/year).</dd>
-          <dt>Free features</dt><dd>5 people (&quot;chapters&quot;), free-form notes, topic tags, 3 reminders per person, Face ID / Touch ID lock</dd>
-          <dt>Premium adds</dt><dd>Unlimited chapters and reminders, no ads</dd>
+          <dt>Price</dt><dd>Free to download. Optional Premium: $2.99/month or $12.99/year (France: €2.99/month or €14.99/year).</dd>
+          <dt>Free features</dt><dd>5 open chapters, unlimited notes, dates and reminders, search, lock, backup. One ad at launch</dd>
+          <dt>Premium adds</dt><dd>Unlimited chapters, monthly and yearly review, PDF of a chapter, widgets and Apple Watch, discreet icons, no ads</dd>
           <dt>Data</dt><dd>Stored only on your device. No account required, data never sold.</dd>
           <dt>Ads</dt><dd>Occasional full-screen ads in the free version, none with Premium.</dd>
           <dt>Languages</dt><dd>9: English, French, German, Spanish, Italian, Portuguese (PT and BR), Hindi, Arabic</dd>
           <dt>Platforms</dt><dd>iPhone (iOS 16.0+). Android: coming soon.</dd>
         </dl>
-        <p class="facts__date">Information checked on October 11, 2026.</p>
+        <p class="facts__note">7-day free trial on the annual plan. Also as one-time purchases: lifetime access $24.99, remove ads $2.99. For people aged 17 and over.</p>
+        <p class="facts__date">Information checked on December 21, 2026.</p>
       </div>
     </div>
   </section>
@@ -383,37 +385,37 @@
 
   <section class="features-section section">
     <div class="container">
-      <h2 class="section-title fade-up" data-i18n="chapter_feat_title">Features</h2>
+      <h2 class="section-title fade-up" data-i18n="chapter_feat_title">What Chapter does</h2>
       <div class="features-grid">
         <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">📖</div>
-          <h3 class="feature-card__title" data-i18n="chapter_feat1_title">Dating journal</h3>
-          <p class="feature-card__desc" data-i18n="chapter_feat1_desc">Note your dates, first impressions, and anecdotes. Each chapter tells a story — yours.</p>
+          <div class="feature-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
+          <h3 class="feature-card__title" data-i18n="chapter_feat1_title">Before: one page to read</h3>
+          <p class="feature-card__desc" data-i18n="chapter_feat1_desc">“Remember”, “Ask”, “Already told”. A quiet reminder tells you when to read it, without showing a name.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🔒</div>
-          <h3 class="feature-card__title" data-i18n="chapter_feat2_title">Absolute privacy</h3>
-          <p class="feature-card__desc" data-i18n="chapter_feat2_desc">All your chapters are stored locally on your iPhone. No cloud, no sharing — your stories belong to you.</p>
+          <div class="feature-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></div>
+          <h3 class="feature-card__title" data-i18n="chapter_feat2_title">After: 30 seconds</h3>
+          <p class="feature-card__desc" data-i18n="chapter_feat2_desc">How you felt, what you talked about, what to keep. You never rate anyone.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
-          <div class="feature-card__icon">💬</div>
-          <h3 class="feature-card__title" data-i18n="chapter_feat3_title">Notes &amp; feelings</h3>
-          <p class="feature-card__desc" data-i18n="chapter_feat3_desc">Express yourself freely: emotions, compatibility, red flags or green flags. No filter, no judgment.</p>
+          <div class="feature-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5z"/></svg></div>
+          <h3 class="feature-card__title" data-i18n="chapter_feat3_title">The whole story</h3>
+          <p class="feature-card__desc" data-i18n="chapter_feat3_desc">Every date, moment and special day, in order, with a search inside your notes.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">📅</div>
-          <h3 class="feature-card__title" data-i18n="chapter_feat4_title">Timeline</h3>
-          <p class="feature-card__desc" data-i18n="chapter_feat4_desc">Find your entries in chronological order. Reread your journey and measure your growth.</p>
+          <div class="feature-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></div>
+          <h3 class="feature-card__title" data-i18n="chapter_feat4_title">Agenda and reviews</h3>
+          <p class="feature-card__desc" data-i18n="chapter_feat4_desc">Your upcoming dates on one page. With Premium, monthly and yearly reviews: facts, not a verdict.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🏷️</div>
-          <h3 class="feature-card__title" data-i18n="chapter_feat5_title">Tags &amp; filters</h3>
-          <p class="feature-card__desc" data-i18n="chapter_feat5_desc">Organise your chapters with custom tags. Search, filter, find easily.</p>
+          <div class="feature-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 5.6a5.5 5.5 0 00-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 00-7.8 7.8L12 22l8.8-8.6a5.5 5.5 0 000-7.8z"/></svg></div>
+          <h3 class="feature-card__title" data-i18n="chapter_feat5_title">“Our story”</h3>
+          <p class="feature-card__desc" data-i18n="chapter_feat5_desc">Getting serious? The book goes on. Over? Close the chapter: out of sight, or deleted.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-3">
-          <div class="feature-card__icon">✨</div>
-          <h3 class="feature-card__title" data-i18n="chapter_feat6_title">Soothing design</h3>
-          <p class="feature-card__desc" data-i18n="chapter_feat6_desc">A soft, elegant interface that invites writing. Because your journal deserves to be beautiful.</p>
+          <div class="feature-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+          <h3 class="feature-card__title" data-i18n="chapter_feat6_title">Nobody else reads it</h3>
+          <p class="feature-card__desc" data-i18n="chapter_feat6_desc">Lock, hidden preview, no names in notifications, and a backup protected by your password.</p>
         </div>
       </div>
     </div>
@@ -451,15 +453,19 @@
       <div class="faq" style="max-width:760px;margin:2rem auto 0;">
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">What is Chapter for?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">To write down your dates, feelings and love stories in a private dating journal, away from prying eyes.</p>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">To help you remember. One chapter per person, one page to read before you meet again, and a quick note afterwards. You write about what you lived, you never rate the person.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Are my entries private?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, all your chapters are stored locally on your iPhone. No cloud, no sharing.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Are my notes sent anywhere?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">No, we never receive them. They stay on your phone. If your iPhone's iCloud backup is on, they are part of it, and you can leave Chapter out of it in the app's settings.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Can I organize my entries?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, with custom tags, search and a timeline to look back on your journey.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">What shows on the lock screen?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">A neutral sentence, without a name. Widgets and the watch follow the same rule, unless you choose to show names.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">I was using Chapter 1: what happens to my chapters?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">They are all kept, even beyond 5, with their notes and reminders. The account is no longer needed.</p>
         </details>
       </div>
       </div>
@@ -477,23 +483,31 @@
       "name": "What is Chapter for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "To write down your dates, feelings and love stories in a private dating journal, away from prying eyes."
+        "text": "To help you remember. One chapter per person, one page to read before you meet again, and a quick note afterwards. You write about what you lived, you never rate the person."
       }
     },
     {
       "@type": "Question",
-      "name": "Are my entries private?",
+      "name": "Are my notes sent anywhere?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, all your chapters are stored locally on your iPhone. No cloud, no sharing."
+        "text": "No, we never receive them. They stay on your phone. If your iPhone's iCloud backup is on, they are part of it, and you can leave Chapter out of it in the app's settings."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I organize my entries?",
+      "name": "What shows on the lock screen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with custom tags, search and a timeline to look back on your journey."
+        "text": "A neutral sentence, without a name. Widgets and the watch follow the same rule, unless you choose to show names."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I was using Chapter 1: what happens to my chapters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They are all kept, even beyond 5, with their notes and reminders. The account is no longer needed."
       }
     }
   ]
@@ -564,7 +578,7 @@
     </div>
   </footer>
 
-  <script src="/js/i18n.js?v=483d3f39"></script>
+  <script src="/js/i18n.js?v=8f28e71c"></script>
   <script src="/js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

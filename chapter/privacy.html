@@ -16,19 +16,19 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://myideapp.com/chapter/privacy.html">
   <link rel="stylesheet" href="../css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="../css/style.css?v=07e59e45">
+  <link rel="stylesheet" href="../css/style.css?v=53b45591">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <style>
     [data-theme="legal-chapter"] {
-      --bg: #0E0B10;
-      --bg2: #14101A;
-      --surface: #14101A;
-      --border: rgba(180,140,200,0.12);
-      --text: #F0EAF5;
-      --text2: #A89AB6;
-      --text3: #6B5E78;
-      --primary: #B48CC8;
-      --secondary: #C8A06E;
+      --bg: #2A0619;
+      --bg2: #3A0A23;
+      --surface: #3A0A23;
+      --border: rgba(255,95,69,0.12);
+      --text: #FFFFFF;
+      --text2: #F0C9D3;
+      --text3: #C99AA9;
+      --primary: #FF5F45;
+      --secondary: #FFCF70;
     }
   </style>
 </head>
@@ -98,10 +98,12 @@
 
             <h2>2. Données collectées</h2>
             <ul>
-              <li><strong>Données de compte (optionnel)</strong> : adresse e-mail lors de la création de compte via Firebase Authentication, ou connexion anonyme sans données personnelles.</li>
-              <li><strong>Identifiant publicitaire</strong> : identifiant appareil utilisé par Google AdMob pour afficher des publicités personnalisées aux utilisateurs de la version gratuite.</li>
-              <li><strong>Données d'abonnement</strong> : statut d'abonnement géré par RevenueCat (historique des achats intégrés). Nous ne voyons ni ne stockons jamais vos coordonnées bancaires.</li>
-              <li><strong>Données de l'application</strong> : vos chapitres, notes et ressentis sont stockés <strong>localement sur votre appareil uniquement</strong> (base de données SQLite). Ils ne sont jamais transmis à nos serveurs.</li>
+            <li><strong>Tes notes</strong> (chapitres, rendez-vous, moments, rappels) : enregistrées <strong>uniquement sur ton appareil</strong>. Nous ne les recevons jamais. Elles n'en sortent que si tu le décides : en partageant un PDF, une sauvegarde ou un message.</li>
+            <li><strong>Copie iCloud de l'iPhone</strong> : si tu l'as activée dans les réglages de ton iPhone, tes notes en font partie, comme pour les autres apps. Cette copie est entre toi et Apple. Tu peux en exclure Chapter dans <strong>Réglages › Sauvegarde</strong>. Sur Android, tes notes ne sont pas incluses dans la copie automatique du téléphone.</li>
+            <li><strong>Compte : aucun</strong>. Depuis la version 2.0, Chapter s'utilise sans compte et ne te demande ni nom, ni adresse e-mail. Versions 1.x : un identifiant anonyme, ou ton adresse e-mail si tu avais créé un compte, était conservé par Firebase Authentication (Google LLC), pour la connexion seulement et sans lien avec tes notes.</li>
+            <li><strong>Mesures d'usage</strong> : statistiques techniques anonymisées via Firebase Analytics (ouverture de l'app, modèle d'appareil, pays). Jamais le contenu de tes notes.</li>
+            <li><strong>Identifiant publicitaire</strong> : utilisé par Google AdMob dans la version gratuite, selon ton choix.</li>
+            <li><strong>Achats</strong> : statut de tes achats, géré par RevenueCat. Nous ne voyons jamais tes coordonnées bancaires.</li>
             </ul>
 
             <h2>3. Données NON collectées</h2>
@@ -116,23 +118,24 @@
             <ul>
               <li><strong>Fourniture du service</strong> : exécution du contrat (Art. 6.1.b RGPD).</li>
               <li><strong>Amélioration de l'application</strong> : intérêt légitime (Art. 6.1.f RGPD).</li>
-              <li><strong>Publicité personnalisée (AdMob)</strong> : votre consentement via le bandeau de consentement (Art. 6.1.a RGPD, TCF v2.2).</li>
+              <li><strong>Publicité personnalisée (AdMob)</strong> : ton consentement via le bandeau de consentement (Art. 6.1.a RGPD, TCF v2.2).</li>
               <li><strong>Gestion des abonnements</strong> : exécution du contrat (Art. 6.1.b RGPD).</li>
             </ul>
 
             <h2>5. Sous-traitants</h2>
             <ul>
-              <li><strong>Firebase (Google LLC)</strong> — authentification et analytics anonymes.</li>
+              <li><strong>Firebase (Google LLC)</strong> — mesures d'usage anonymisées, et anciens comptes des versions 1.x.</li>
               <li><strong>AdMob (Google LLC)</strong> — publicité pour les utilisateurs de la version gratuite.</li>
               <li><strong>RevenueCat Inc.</strong> — gestion des abonnements et historique des achats.</li>
             </ul>
 
             <h2>6. Durée de conservation</h2>
-            <p>Les données de compte sont conservées jusqu'à la suppression de votre compte ou votre demande d'effacement. Les données analytiques anonymes sont conservées 14 mois au plus. Vos chapitres et notes restent sur votre appareil tant que vous ne les supprimez pas vous-même.</p>
-            <p>La version gratuite affiche des publicités fournies par <strong>Google AdMob</strong> (Google LLC), encadrées par les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (décision d'adéquation du 10 juillet 2023). Ce traitement repose sur ton <strong>consentement</strong> (Art. 6§1a RGPD) : un formulaire s'affiche au premier lancement et te laisse choisir si les publicités sont personnalisées. Tu peux revenir sur ce choix à tout moment depuis <strong>Réglages › Choix publicitaires</strong>. Les abonnés Premium ne voient aucune publicité.</p>
+            <p>Tes notes restent sur ton appareil jusqu'à ce que tu les effaces, que tu utilises « Tout effacer » dans les Réglages ou que tu désinstalles l'app. Le fichier de sauvegarde que tu crées, chiffré avec ton mot de passe, reste là où tu l'as rangé : à toi de l'effacer. Les comptes des versions 1.x sont supprimés avec « Tout effacer » s'ils sont encore connectés sur ton téléphone, ou sur simple demande. Les mesures d'usage anonymisées sont conservées 14 mois au plus.</p>
+            <p>La version gratuite affiche une seule publicité, à l'ouverture de l'app, fournie par <strong>Google AdMob</strong> (Google LLC), encadré par les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (décision d'adéquation du 10 juillet 2023). Ce traitement repose sur ton <strong>consentement</strong> (Art. 6§1a RGPD) : un formulaire s'affiche au premier lancement et te laisse choisir si les publicités sont personnalisées. Tu peux revenir sur ce choix à tout moment depuis les <strong>Réglages</strong>. Il n'y a aucune publicité avec Premium, ni après l'achat « sans publicité ».</p>
 
-            <h2>7. Vos droits</h2>
-            <p>Vous disposez des droits d'accès, de rectification, d'effacement, de limitation, de portabilité, d'opposition et de ne pas faire l'objet de <strong>décisions automatisées</strong> (Art. 22 RGPD). Pour les exercer : utilisez la fonctionnalité « Supprimer mon compte » dans l'application (<strong>Paramètres &gt; Compte &gt; Supprimer mon compte</strong>) ou contactez-nous via <a href="../contact.html">notre site web</a>. Vous avez également le droit d'introduire une réclamation auprès de la <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>), autorité de contrôle française compétente (Art. 77 RGPD).</p>
+            <h2>7. Tes droits</h2>
+            <p>Tu as les droits d'accès, de rectification, d'effacement, de limitation (Art. 18 RGPD), de portabilité, d'opposition, et celui de ne pas faire l'objet de <strong>décisions automatisées</strong> (Art. 22 RGPD). Tes notes sont sur ton appareil : tu les corriges dans l'app, tu les emportes avec une sauvegarde, et tu les effaces avec <strong>Réglages › Tout effacer</strong>. Pour le reste, écris-nous à <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>. Tu as également le droit d'introduire une réclamation auprès de la <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>), autorité de contrôle française compétente (Art. 77 RGPD).</p>
+            <p><strong>Les personnes dont tu parles</strong> : tes notes concernent quelqu'un d'autre. Garde-les pour toi, n'écris pas de nom complet et ne les publie pas.</p>
 
             <h2>8. Transferts de données</h2>
             <p>Les données peuvent être transférées hors UE vers les sous-traitants suivants :</p>
@@ -140,19 +143,19 @@
               <li><strong>Firebase / AdMob (Google LLC)</strong> : transferts encadrés par les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (DPF, décision d'adéquation du 10 juillet 2023).</li>
               <li><strong>RevenueCat, Inc.</strong> : transferts encadrés par les Clauses Contractuelles Types de la Commission européenne (décision 2021/914).</li>
             </ul>
-            <p>Vos chapitres et notes restent sur votre appareil et ne sont jamais transférés.</p>
+            <p>Tes chapitres et notes restent sur ton appareil et ne sont jamais transférés.</p>
 
             <h2>9. Mineurs</h2>
             <p>Chapter n'est pas destiné aux personnes de moins de 17 ans.</p>
 
             <h2>10. Violation de données</h2>
-            <p>En cas de violation de données à caractère personnel présentant un risque pour vos droits et libertés, nous notifierons la CNIL dans les 72 heures suivant la prise de connaissance (Art. 33 RGPD). Si la violation présente un risque élevé, vous en serez informé directement sans délai injustifié (Art. 34 RGPD).</p>
+            <p>En cas de violation de données à caractère personnel présentant un risque pour tes droits et libertés, nous notifierons la CNIL dans les 72 heures suivant la prise de connaissance (Art. 33 RGPD). Si la violation présente un risque élevé, tu en seras informé directement sans délai injustifié (Art. 34 RGPD).</p>
 
             <h2>11. Modifications</h2>
-            <p>Nous pouvons mettre à jour cette politique. Vous serez notifié dans l'application en cas de modification substantielle.</p>
+            <p>Nous pouvons mettre à jour cette politique. Tu seras prévenu dans l'application en cas de modification substantielle.</p>
 
             <h3>Caractère obligatoire des données</h3>
-            <p>La fourniture de ton adresse e-mail est nécessaire pour créer un compte et accéder aux fonctionnalités de l'app. Les autres données (analytiques, publicitaires) sont facultatives — tu peux refuser le suivi publicitaire via le sélecteur ATT sur iOS, ou en réinitialisant ton identifiant publicitaire depuis <strong>Paramètres › Confidentialité › Annonces</strong> sur Android, sans impact sur les fonctionnalités principales.</p>
+            <p>Chapter ne te demande aucune donnée personnelle pour fonctionner. Tu peux refuser le suivi publicitaire via le sélecteur ATT sur iOS, ou en réinitialisant ton identifiant publicitaire depuis <strong>Paramètres › Confidentialité › Annonces</strong> sur Android, sans impact sur les fonctionnalités.</p>
 
             <h2>12. Plateformes de distribution — App Store et Google Play</h2>
             <p>Chapter est distribuée sur l'<strong>App Store</strong> (Apple Inc.) et sur <strong>Google Play</strong> (Google LLC). Le store depuis lequel tu télécharges l'app traite certaines données selon sa propre politique, sur laquelle nous n'avons pas la main : <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">politique de confidentialité d'Apple</a> et <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Google</a>.</p>
@@ -161,7 +164,7 @@
               <li><strong>Données d'achat</strong> : les abonnements Premium sont facturés par Apple (iOS) ou par Google (Android). Nous ne recevons de RevenueCat que le statut de l'abonnement — jamais tes données bancaires.</li>
               <li><strong>Diagnostics</strong> : selon les réglages de ton appareil, le store peut recevoir des rapports de plantage. Ce partage se règle dans les réglages système d'iOS ou d'Android, pas dans l'app.</li>
             </ul>
-            <p><strong>Suppression de tes données sans installer l'app :</strong> tu peux demander la suppression de ton compte et de toutes tes données en écrivant à <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sans avoir à installer ou réinstaller l'application. La même suppression est disponible dans l'app, via <strong>Paramètres › Supprimer mon compte</strong>. Marche à suivre détaillée : <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
+            <p><strong>Suppression de tes données sans installer l'app :</strong> tu peux demander la suppression d'un ancien compte (versions 1.x) en écrivant à <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sans avoir à installer ou réinstaller l'application. Dans l'app, <strong>Réglages › Tout effacer</strong> supprime tes notes et cet ancien compte s'il est encore connecté. Marche à suivre détaillée : <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
 
             <h2>13. Contact</h2>
             <p>Via notre site web : <a href="../contact.html">myideapp.com/contact</a></p>
@@ -178,10 +181,12 @@
 
             <h2>2. Data We Collect</h2>
             <ul>
-              <li><strong>Account data (optional)</strong>: email address when creating an account via Firebase Authentication, or anonymous sign-in with no personal data.</li>
-              <li><strong>Advertising identifier</strong>: device identifier used by Google AdMob to display personalized ads to free-tier users.</li>
-              <li><strong>Subscription data</strong>: subscription status managed by RevenueCat (in-app purchase history). We never see or store your payment card details.</li>
-              <li><strong>App content</strong>: your chapters, notes, and reflections are stored <strong>locally on your device only</strong> (SQLite database). They are never transmitted to our servers.</li>
+            <li><strong>Your notes</strong> (chapters, dates, moments, reminders): stored <strong>on your device only</strong>. We never receive them. They leave it only if you decide so, by sharing a PDF, a backup or a message.</li>
+            <li><strong>iCloud backup of the iPhone</strong>: if you turned it on in your iPhone settings, your notes are part of it, as with other apps. That copy is between you and Apple. You can leave Chapter out of it in <strong>Settings › Backup</strong>. On Android, your notes are not included in the phone's automatic backup.</li>
+            <li><strong>Account: none</strong>. Since version 2.0, Chapter works without an account and never asks for your name or email address. Versions 1.x: an anonymous identifier, or your email address if you had created an account, was kept by Firebase Authentication (Google LLC), for sign-in only and never linked to your notes.</li>
+            <li><strong>Usage measurements</strong>: anonymized technical statistics via Firebase Analytics (app opens, device model, country). Never the content of your notes.</li>
+            <li><strong>Advertising identifier</strong>: used by Google AdMob in the free version, according to your choice.</li>
+            <li><strong>Purchases</strong>: status of your purchases, handled by RevenueCat. We never see your bank details.</li>
             </ul>
 
             <h2>3. Data We Do NOT Collect</h2>
@@ -202,17 +207,18 @@
 
             <h2>5. Third-Party Services</h2>
             <ul>
-              <li><strong>Firebase (Google LLC)</strong> — authentication and anonymous analytics.</li>
+              <li><strong>Firebase (Google LLC)</strong> — anonymized usage measurements, and old accounts from versions 1.x.</li>
               <li><strong>AdMob (Google LLC)</strong> — advertising for free-tier users.</li>
               <li><strong>RevenueCat Inc.</strong> — subscription management and purchase history.</li>
             </ul>
 
             <h2>6. Data Retention</h2>
-            <p>Account data is retained until you delete your account or request erasure. Anonymous analytics data is retained for 14 months at most. Your chapters and notes stay on your device until you delete them yourself.</p>
-            <p>The free version shows ads served by <strong>Google AdMob</strong> (Google LLC), covered by the European Commission's Standard Contractual Clauses (decision 2021/914) and the EU-US Data Privacy Framework (adequacy decision of 10 July 2023). This processing relies on your <strong>consent</strong> (Art. 6(1)(a) GDPR): a form appears on first launch and lets you choose whether ads are personalised. You can change that choice at any time from <strong>Settings › Ad privacy choices</strong>. Premium subscribers see no ads.</p>
+            <p>Your notes stay on your device until you delete them, use the erase-everything option in Settings or uninstall the app. The backup file you create, encrypted with your password, stays wherever you saved it: it is yours to delete. Accounts from versions 1.x are deleted with the same option if they are still signed in on your phone, or on request. Anonymized usage measurements are kept for 14 months at most.</p>
+            <p>The free version shows a single ad, when the app opens, served by <strong>Google AdMob</strong> (Google LLC), covered by the European Commission's Standard Contractual Clauses (decision 2021/914) and the EU-US Data Privacy Framework (adequacy decision of 10 July 2023). This processing relies on your <strong>consent</strong> (Art. 6(1)(a) GDPR): a form appears on first launch and lets you choose whether ads are personalised. You can change that choice at any time in <strong>Settings</strong>. There are no ads with Premium, nor after the one-time purchase that removes them.</p>
 
             <h2>7. Your Rights (GDPR)</h2>
-            <p>You have the right to: access, rectify, erase, restrict processing, data portability, object, and <strong>not be subject to automated decision-making (Art. 22 GDPR)</strong>. Use "Delete Account" in the app (<strong>Settings &gt; Account &gt; Delete Account</strong>) or contact us via <a href="../contact.html">our website</a>. You also have the right to lodge a complaint with your supervisory authority — including the <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>) for French-resident users (Art. 77 GDPR).</p>
+            <p>You have the rights of access, rectification, erasure, restriction (Art. 18 GDPR), portability and objection, and the right not to be subject to <strong>automated decision-making</strong> (Art. 22 GDPR). Your notes are on your device: you correct them in the app, take them with you with a backup, and delete them with the erase-everything option in <strong>Settings</strong>. For anything else, write to <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>. You may also lodge a complaint with the <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>), the French supervisory authority (Art. 77 GDPR).</p>
+            <p><strong>The people you write about</strong>: your notes concern someone else. Keep them to yourself, avoid full names and do not publish them.</p>
 
             <h2>8. Data Transfers</h2>
             <p>Data may be transferred outside the EU to the following processors:</p>
@@ -238,7 +244,7 @@
               <li><strong>Purchase data</strong>: Premium subscriptions are billed by Apple (iOS) or Google (Android). RevenueCat only tells us your subscription status — never your payment details.</li>
               <li><strong>Diagnostics</strong>: depending on your device settings, the store may receive crash reports. This sharing is controlled in your iOS or Android system settings, not in the app.</li>
             </ul>
-            <p><strong>Deleting your data without installing the app:</strong> you can request deletion of your account and all your data by writing to <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, without having to install or reinstall the app. The same deletion is available in-app via <strong>Settings › Delete Account</strong>. Full instructions: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
+            <p><strong>Deleting your data without installing the app:</strong> you can request the deletion of an old account (versions 1.x) by writing to <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, without having to install or reinstall the app. In the app, the erase-everything option in <strong>Settings</strong> deletes your notes and that old account if it is still signed in. Step-by-step instructions: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
 
             <h2>13. Contact</h2>
             <p>Via our website: <a href="../contact.html">myideapp.com/contact</a></p>
@@ -255,10 +261,12 @@
 
             <h2>2. Datos recopilados</h2>
             <ul>
-              <li><strong>Datos de cuenta (opcional)</strong>: dirección de correo electrónico mediante Firebase Authentication, o inicio de sesión anónimo sin datos personales.</li>
-              <li><strong>Identificador publicitario</strong>: identificador de dispositivo utilizado por Google AdMob para mostrar anuncios personalizados a usuarios gratuitos.</li>
-              <li><strong>Datos de suscripción</strong>: estado de suscripción gestionado por RevenueCat. Nunca vemos ni almacenamos sus datos de pago.</li>
-              <li><strong>Contenido de la aplicación</strong>: sus capítulos y notas se almacenan <strong>únicamente de forma local en su dispositivo</strong> (base de datos SQLite). Nunca se transmiten a nuestros servidores.</li>
+            <li><strong>Tus notas</strong> (capítulos, citas, momentos, recordatorios): se guardan <strong>únicamente en tu dispositivo</strong>. Nunca las recibimos. Solo salen de él si tú lo decides, al compartir un PDF, una copia de seguridad o un mensaje.</li>
+            <li><strong>Copia de iCloud del iPhone</strong>: si la has activado en los ajustes de tu iPhone, tus notas forman parte de ella, como en las demás apps. Esa copia queda entre Apple y tú. Puedes excluir Chapter en <strong>Ajustes › Copia de seguridad</strong>. En Android, tus notas no se incluyen en la copia automática del teléfono.</li>
+            <li><strong>Cuenta: ninguna</strong>. Desde la versión 2.0, Chapter se usa sin cuenta y no te pide ni nombre ni correo electrónico. Versiones 1.x: Firebase Authentication (Google LLC) conservaba un identificador anónimo, o tu correo si habías creado una cuenta, solo para iniciar sesión y sin relación con tus notas.</li>
+            <li><strong>Mediciones de uso</strong>: estadísticas técnicas anonimizadas vía Firebase Analytics (apertura de la app, modelo de dispositivo, país). Nunca el contenido de tus notas.</li>
+            <li><strong>Identificador publicitario</strong>: lo utiliza Google AdMob en la versión gratuita, según tu elección.</li>
+            <li><strong>Compras</strong>: estado de tus compras, gestionado por RevenueCat. Nunca vemos tus datos bancarios.</li>
             </ul>
 
             <h2>3. Datos NO recopilados</h2>
@@ -273,23 +281,24 @@
             <ul>
               <li><strong>Prestación del servicio</strong>: ejecución del contrato (Art. 6.1.b RGPD).</li>
               <li><strong>Mejora de la aplicación</strong>: interés legítimo (Art. 6.1.f RGPD).</li>
-              <li><strong>Publicidad personalizada (AdMob)</strong>: su consentimiento mediante el banner de consentimiento (Art. 6.1.a RGPD, TCF v2.2).</li>
+              <li><strong>Publicidad personalizada (AdMob)</strong>: tu consentimiento mediante el banner de consentimiento (Art. 6.1.a RGPD, TCF v2.2).</li>
               <li><strong>Gestión de suscripciones</strong>: ejecución del contrato (Art. 6.1.b RGPD).</li>
             </ul>
 
             <h2>5. Prestadores de servicios</h2>
             <ul>
-              <li><strong>Firebase (Google LLC)</strong> — autenticación y análisis anónimos. Transferencias encuadradas por Cláusulas Contractuales Tipos (decisión 2021/914) + marco EU-US Data Privacy Framework (DPF, decisión de adecuación del 10 de julio de 2023).</li>
+              <li><strong>Firebase (Google LLC)</strong> — mediciones de uso anonimizadas y antiguas cuentas de las versiones 1.x. Transferencias encuadradas por Cláusulas Contractuales Tipos (decisión 2021/914) + marco EU-US Data Privacy Framework (DPF, decisión de adecuación del 10 de julio de 2023).</li>
               <li><strong>RevenueCat, Inc.</strong> — gestión de suscripciones e historial de compras. Transferencias encuadradas por Cláusulas Contractuales Tipos (decisión 2021/914).</li>
               <li><strong>AdMob (Google LLC)</strong> — publicidad para usuarios gratuitos. Transferencias encuadradas por Cláusulas Contractuales Tipos (decisión 2021/914) + marco EU-US Data Privacy Framework (DPF, decisión de adecuación del 10 de julio de 2023).</li>
             </ul>
 
             <h2>6. Conservación de datos</h2>
-            <p>Hasta que elimine su cuenta o solicite la supresión. Analytics anónimos: 14 meses como máximo. Sus capítulos y notas permanecen en su dispositivo hasta que los elimine usted mismo.</p>
-            <p>La versión gratuita muestra anuncios servidos por <strong>Google AdMob</strong> (Google LLC), amparados por las Cláusulas Contractuales Tipo de la Comisión Europea (decisión 2021/914) y el marco EU-US Data Privacy Framework (decisión de adecuación del 10 de julio de 2023). Este tratamiento se basa en tu <strong>consentimiento</strong> (Art. 6.1.a RGPD): un formulario aparece en el primer inicio y te permite elegir si los anuncios son personalizados. Puedes cambiar esa elección cuando quieras en <strong>Ajustes › Opciones de publicidad</strong>. Los suscriptores Premium no ven anuncios.</p>
+            <p>Tus notas permanecen en tu dispositivo hasta que las borres, uses la opción de borrar todo en Ajustes o desinstales la app. El archivo de copia de seguridad que creas, cifrado con tu contraseña, se queda donde lo guardaste: te corresponde borrarlo. Las cuentas de las versiones 1.x se eliminan con esa misma opción si siguen conectadas en tu teléfono, o si lo pides. Las mediciones de uso anonimizadas se conservan 14 meses como máximo.</p>
+            <p>La versión gratuita muestra un solo anuncio, al abrir la app, servido por <strong>Google AdMob</strong> (Google LLC), amparado por las Cláusulas Contractuales Tipo de la Comisión Europea (decisión 2021/914) y el marco EU-US Data Privacy Framework (decisión de adecuación del 10 de julio de 2023). Este tratamiento se basa en tu <strong>consentimiento</strong> (Art. 6.1.a RGPD): un formulario aparece en el primer inicio y te permite elegir si los anuncios son personalizados. Puedes cambiar esa elección cuando quieras en <strong>Ajustes</strong>. No hay anuncios con Premium, ni tras la compra única que los quita.</p>
 
             <h2>7. Sus derechos</h2>
-            <p>Acceso, rectificación, supresión, limitación, portabilidad, oposición y <strong>no ser objeto de decisiones automatizadas (Art. 22 RGPD)</strong>. Use "Eliminar cuenta" en la app (<strong>Configuración &gt; Cuenta &gt; Eliminar mi cuenta</strong>) o contáctenos a través de <a href="../contact.html">nuestro sitio web</a>. También tiene derecho a presentar una reclamación ante la <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>) para usuarios residentes en Francia (Art. 77 RGPD).</p>
+            <p>Tienes derecho de acceso, rectificación, supresión, limitación (Art. 18 RGPD), portabilidad y oposición, y a no ser objeto de <strong>decisiones automatizadas</strong> (Art. 22 RGPD). Tus notas están en tu dispositivo: las corriges en la app, te las llevas con una copia de seguridad y las eliminas con la opción de borrar todo en <strong>Ajustes</strong>. Para lo demás, escríbenos a <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>. También puedes presentar una reclamación ante la <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>), autoridad de control francesa (Art. 77 RGPD).</p>
+            <p><strong>Las personas de las que hablas</strong>: tus notas tratan de otra persona. Guárdalas para ti, evita los nombres completos y no las publiques.</p>
 
             <h2>8. Transferencias de datos</h2>
             <p>Los datos pueden transferirse fuera de la UE a los siguientes prestadores:</p>
@@ -315,7 +324,7 @@
               <li><strong>Datos de compra</strong>: las suscripciones Premium las factura Apple (iOS) o Google (Android). RevenueCat solo nos comunica el estado de la suscripción — nunca tus datos bancarios.</li>
               <li><strong>Diagnósticos</strong>: según los ajustes de tu dispositivo, la tienda puede recibir informes de fallos. Este intercambio se configura en los ajustes del sistema de iOS o Android, no en la app.</li>
             </ul>
-            <p><strong>Eliminar tus datos sin instalar la app:</strong> puedes solicitar la eliminación de tu cuenta y de todos tus datos escribiendo a <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sin necesidad de instalar ni reinstalar la aplicación. La misma eliminación está disponible en la app, en <strong>Ajustes › Eliminar cuenta</strong>. Instrucciones detalladas: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
+            <p><strong>Eliminar tus datos sin instalar la app:</strong> puedes solicitar la eliminación de una antigua cuenta (versiones 1.x) escribiendo a <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a>, sin necesidad de instalar ni reinstalar la aplicación. En la app, la opción de borrar todo en <strong>Ajustes</strong> elimina tus notas y esa antigua cuenta si sigue conectada. Instrucciones detalladas: <a href="../suppression-compte.html">myideapp.com/suppression-compte.html</a>.</p>
 
             <h2>13. Contacto</h2>
             <p>A través de nuestro sitio web: <a href="../contact.html">myideapp.com/contact</a></p>
@@ -340,7 +349,7 @@
     </div>
   </footer>
 
-  <script src="../js/i18n.js?v=483d3f39"></script>
+  <script src="../js/i18n.js?v=8f28e71c"></script>
   <script src="../js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

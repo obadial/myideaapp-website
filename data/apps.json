@@ -203,21 +203,27 @@
       "ios_min": "16.0",
       "apple_health": false,
       "price": {
-        "monthly_eur": "0,99",
-        "annual_eur": "4,99",
-        "monthly_usd": "0.99",
-        "annual_usd": "3.99"
+        "monthly_eur": "2,99",
+        "annual_eur": "14,99",
+        "monthly_usd": "2.99",
+        "annual_usd": "12.99"
       },
       "free": {
-        "fr": "5 personnes (« chapitres »), notes libres, sujets abordés, 3 rappels par personne, verrouillage Face ID / Touch ID",
-        "en": "5 people (\"chapters\"), free-form notes, topic tags, 3 reminders per person, Face ID / Touch ID lock",
-        "es": "5 personas (« capítulos »), notas libres, temas tratados, 3 recordatorios por persona, bloqueo con Face ID / Touch ID"
+        "fr": "5 chapitres ouverts, notes, rendez-vous et rappels illimités, recherche, verrou, sauvegarde. Une publicité au lancement",
+        "en": "5 open chapters, unlimited notes, dates and reminders, search, lock, backup. One ad at launch",
+        "es": "5 capítulos abiertos, notas, citas y recordatorios ilimitados, búsqueda, bloqueo, copia de seguridad. Un anuncio al abrir"
       },
       "premium": {
-        "fr": "Chapitres et rappels illimités, sans publicité",
-        "en": "Unlimited chapters and reminders, no ads",
-        "es": "Capítulos y recordatorios ilimitados, sin anuncios"
-      }
+        "fr": "Chapitres illimités, bilan du mois et de l'année, PDF d'un chapitre, widgets et Apple Watch, icônes discrètes, sans publicité",
+        "en": "Unlimited chapters, monthly and yearly review, PDF of a chapter, widgets and Apple Watch, discreet icons, no ads",
+        "es": "Capítulos ilimitados, balance del mes y del año, PDF de un capítulo, widgets y Apple Watch, iconos discretos, sin anuncios"
+      },
+      "extra": {
+        "fr": "7 jours d'essai sur l'abonnement annuel. Aussi en paiement unique : accès à vie 29,99 €, enlever la publicité 2,99 €. Réservée aux 17 ans et plus.",
+        "en": "7-day free trial on the annual plan. Also as one-time purchases: lifetime access $24.99, remove ads $2.99. For people aged 17 and over.",
+        "es": "7 días de prueba en la suscripción anual. También en pago único: acceso de por vida 29,99 €, quitar anuncios 2,99 €. Para mayores de 17 años."
+      },
+      "updated": "2026-12-21"
     },
     {
       "slug": "nova",
