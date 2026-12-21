@@ -123,7 +123,8 @@ def patch_jsonld(page: str, en_name: str, features: list[str], store_url: str) -
         data["alternateName"] = en_name
         data["inLanguage"] = LANGUAGES
         if features:
-            data["featureList"] = features[:12]
+            # « Smart alarm » (fiche LunaRest) : l'app ne mesure pas les cycles.
+            data["featureList"] = ["Scheduled alarm" if f.lower() == "smart alarm" else f for f in features[:12]]
         if profiles:
             data["sameAs"] = profiles
         return ('<script type="application/ld+json">\n'

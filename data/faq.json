@@ -38,9 +38,9 @@
           "es": "¿Rhythm se sincroniza con Apple Salud?"
         },
         "a": {
-          "fr": "Oui, tu peux synchroniser Rhythm avec Apple Health pour une vision complète de ton cycle et de ton bien-être.",
-          "en": "Yes, you can sync Rhythm with Apple Health for a complete view of your cycle and wellbeing.",
-          "es": "Sí, puedes sincronizar Rhythm con Apple Salud para tener una visión completa de tu ciclo y tu bienestar."
+          "fr": "Oui, si tu l'actives : le flux de tes règles est alors ajouté à Apple Santé.",
+          "en": "Yes, if you turn it on: your period flow is then added to Apple Health.",
+          "es": "Sí, si lo activas: el flujo de tu regla se añade entonces a Apple Salud."
         }
       }
     ],
@@ -416,21 +416,21 @@
           "es": "¿Cómo me ayuda LunaRest a dormir mejor?"
         },
         "a": {
-          "fr": "Avec plus de 50 sons d'ambiance et des histoires apaisantes pour s'endormir, un suivi de la qualité du sommeil et un réveil intelligent.",
-          "en": "With 50+ ambient sounds and calming stories to fall asleep, sleep quality tracking and a smart alarm.",
-          "es": "Con más de 50 sonidos ambientales e historias relajantes para dormirte, seguimiento de la calidad del sueño y un despertador inteligente."
+          "fr": "Avec 12 sons d'ambiance, des histoires audio pour t'endormir, des exercices de respiration et un suivi de tes nuits.",
+          "en": "With 12 ambient sounds, audio stories to fall asleep to, breathing exercises and a log of your nights.",
+          "es": "Con 12 sonidos ambientales, historias de audio para dormirte, ejercicios de respiración y un registro de tus noches."
         }
       },
       {
         "q": {
-          "fr": "Comment fonctionne le réveil intelligent ?",
-          "en": "How does the smart alarm work?",
-          "es": "¿Cómo funciona el despertador inteligente?"
+          "fr": "Comment fonctionne le réveil ?",
+          "en": "How does the alarm work?",
+          "es": "¿Cómo funciona la alarma?"
         },
         "a": {
-          "fr": "LunaRest te réveille au moment optimal de ton cycle de sommeil pour te sentir plus reposé.",
-          "en": "LunaRest wakes you at the best moment of your sleep cycle so you feel more rested.",
-          "es": "LunaRest te despierta en el mejor momento de tu ciclo de sueño para que te sientas más descansado."
+          "fr": "Tu choisis l'heure et les jours de la semaine, et LunaRest t'envoie une notification. Il fait partie de Premium. LunaRest ne mesure pas tes cycles de sommeil.",
+          "en": "You pick the time and the days of the week, and LunaRest sends you a notification. It is part of Premium. LunaRest does not measure your sleep cycles.",
+          "es": "Eliges la hora y los días de la semana, y LunaRest te envía una notificación. Forma parte de Premium. LunaRest no mide tus ciclos de sueño."
         }
       },
       {

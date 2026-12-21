@@ -64,7 +64,7 @@
       <div class="container container--narrow">
         <a href="./" class="legal-page__back" data-i18n="legal_back">← Retour</a>
         <h1 class="legal-page__title" data-i18n="privacy_link">Politique de confidentialité</h1>
-        <p class="legal-page__meta">LunaRest · <span data-i18n="legal_updated">Dernière mise à jour</span> : 23 août 2026</p>
+        <p class="legal-page__meta">LunaRest · <span data-i18n="legal_updated">Dernière mise à jour</span> : 21 décembre 2026</p>
         <div class="legal-lang-tabs">
           <button class="legal-tab" data-legal-tab="fr">Français</button>
           <button class="legal-tab" data-legal-tab="en">English</button>
@@ -78,7 +78,7 @@
 
         <!-- ── Français ── -->
         <div class="legal-content" data-legal-content="fr">
-          <span class="legal-date">Dernière mise à jour : 23 août 2026</span>
+          <span class="legal-date">Dernière mise à jour : 21 décembre 2026</span>
           <div class="legal-text">
             <h2>1. Responsable du traitement</h2>
             <p>Lucas Obadia, auto-entrepreneur exerçant sous le nom commercial MyIdeApp, SIREN 103 995 809, Paris (75), France — <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a></p>
@@ -86,8 +86,10 @@
             <h2>2. Données collectées</h2>
             <ul>
               <li><strong>Données de compte (optionnel)</strong> : adresse e-mail et nom d'affichage lors de la création de compte.</li>
-              <li><strong>Données de sommeil</strong> : durée des sessions, scores, notes, détection de ronflements — stockées localement sur votre appareil uniquement.</li>
-              <li><strong>Base légale (Art. 9§2a RGPD) :</strong> les données de sommeil et de santé collectées via Apple HealthKit sont des données de catégorie spéciale — leur traitement est fondé sur ton <strong>consentement explicite</strong> donné lors de l'activation de la synchronisation HealthKit dans l'app.</li>
+              <li><strong>Données de sommeil</strong> : durée des sessions, scores, notes, détection de ronflements — stockées localement sur votre appareil uniquement. Les toutes premières versions enregistraient les sessions de sommeil chez Firebase (Google LLC) ; pour faire effacer une ancienne copie, écris-nous.</li>
+              <li><strong>Apple Santé ou Health Connect (optionnel)</strong> : si tu actives la synchronisation, LunaRest y écrit tes nuits (temps au lit et temps de sommeil). Ces données restent sur ton appareil. Ce sont des données de santé (catégorie spéciale) : leur traitement repose sur ton <strong>consentement explicite</strong> (Art. 9§2a RGPD), que tu peux retirer en désactivant la synchronisation.</li>
+              <li><strong>Microphone (optionnel, fonctions Premium)</strong> : il sert à détecter les ronflements pendant la nuit et à enregistrer une note vocale dans ton journal de rêves. Il n'est actif que lorsque tu lances ces fonctions. L'enregistrement de la nuit est un fichier temporaire sur ton téléphone ; les notes vocales y restent jusqu'à leur suppression ou celle de l'app. Aucun son n'est envoyé à nos serveurs ni à un tiers.</li>
+              <li><strong>Histoires et drapeaux</strong> : les histoires audio sont téléchargées depuis Firebase Storage (Google LLC), et les petits drapeaux du choix de la langue depuis flagcdn.com. Ces services reçoivent ton adresse IP, comme pour toute page web.</li>
               <li><strong>Données d'utilisation</strong> : analytics anonymes, rapports de plantage, métriques de performance.</li>
               <li><strong>Données de paiement</strong> : statut d'abonnement géré par RevenueCat. Nous ne voyons ni ne stockons jamais vos coordonnées bancaires.</li>
             </ul>
@@ -101,14 +103,14 @@
 
             <h2>4. Sous-traitants</h2>
             <ul>
-              <li><strong>Firebase (Google LLC)</strong> — authentification et analytics.</li>
+              <li><strong>Firebase (Google LLC)</strong> — authentification, analytics et téléchargement des histoires audio.</li>
               <li><strong>AdMob (Google LLC)</strong> — publicité pour les utilisateurs gratuits.</li>
               <li><strong>RevenueCat Inc.</strong> — gestion des abonnements.</li>
               <li><strong>Apple HealthKit</strong> (iOS) et <strong>Health Connect</strong> (Android, Google LLC) — synchronisation optionnelle de données de santé, uniquement sur votre appareil.</li>
             </ul>
 
             <h2>5. Durée de conservation</h2>
-            <p>Vos données sont conservées jusqu'à la suppression de votre compte ou votre demande d'effacement. Les données analytics anonymes sont conservées 24 mois.</p>
+            <p>Vos données sont conservées jusqu'à la suppression de votre compte ou votre demande d'effacement. Les données analytics anonymes sont conservées 14 mois au plus.</p>
             <p>La version gratuite affiche des publicités fournies par <strong>Google AdMob</strong> (Google LLC), encadrées par les Clauses Contractuelles Types de la Commission européenne (décision 2021/914) et le cadre EU-US Data Privacy Framework (décision d'adéquation du 10 juillet 2023). Ce traitement repose sur ton <strong>consentement</strong> (Art. 6§1a RGPD) : un formulaire s'affiche au premier lancement et te laisse choisir si les publicités sont personnalisées. Tu peux revenir sur ce choix à tout moment depuis <strong>Réglages › Choix publicitaires</strong>. Les abonnés Premium ne voient aucune publicité.</p>
 
             <h2>6. Vos droits</h2>
@@ -150,7 +152,7 @@
 
         <!-- ── English ── -->
         <div class="legal-content" data-legal-content="en">
-          <span class="legal-date">Last updated: August 23, 2026</span>
+          <span class="legal-date">Last updated: December 21, 2026</span>
           <div class="legal-text">
             <h2>1. Data Controller</h2>
             <p>Lucas Obadia, sole trader operating under the trade name MyIdeApp, SIREN 103 995 809, Paris (75), France — <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a></p>
@@ -158,8 +160,10 @@
             <h2>2. Data We Collect</h2>
             <ul>
               <li><strong>Account data (optional)</strong>: email address and display name when you create an account.</li>
-              <li><strong>Sleep data</strong>: sleep session durations, scores, notes, snore detection events — stored locally on your device only.</li>
-              <li><strong>Legal basis (Art. 9§2a GDPR):</strong> sleep and health data collected via Apple HealthKit are special category data — their processing is based on your <strong>explicit consent</strong> given when enabling HealthKit synchronisation in the app.</li>
+              <li><strong>Sleep data</strong>: sleep session durations, scores, notes, snore detection events — stored locally on your device only. The very first versions stored sleep sessions with Firebase (Google LLC); to have an old copy erased, write to us.</li>
+              <li><strong>Apple Health or Health Connect (optional)</strong>: if you enable syncing, LunaRest writes your nights there (time in bed and time asleep). This data stays on your device. It is health data (special category): its processing is based on your <strong>explicit consent</strong> (Art. 9(2)(a) GDPR), which you can withdraw by turning syncing off.</li>
+              <li><strong>Microphone (optional, Premium features)</strong>: used to detect snoring overnight and to record a voice note in your dream journal. It is active only when you start these features. The overnight recording is a temporary file on your phone; voice notes stay there until you delete them or the app. No sound is sent to our servers or to any third party.</li>
+              <li><strong>Stories and flags</strong>: audio stories are downloaded from Firebase Storage (Google LLC), and the small flags on the language screen from flagcdn.com. These services receive your IP address, as with any web page.</li>
               <li><strong>Usage data</strong>: anonymous analytics about features used, crash reports, and performance metrics.</li>
               <li><strong>Payment data</strong>: subscription status managed by RevenueCat. We never see or store your payment card details.</li>
             </ul>
@@ -173,14 +177,14 @@
 
             <h2>4. Third-Party Services</h2>
             <ul>
-              <li><strong>Firebase (Google LLC)</strong> — authentication and analytics.</li>
+              <li><strong>Firebase (Google LLC)</strong> — authentication, analytics and audio story downloads.</li>
               <li><strong>AdMob (Google LLC)</strong> — advertising for free-tier users.</li>
               <li><strong>RevenueCat Inc.</strong> — subscription management.</li>
               <li><strong>Apple HealthKit</strong> (iOS) and <strong>Health Connect</strong> (Android, Google LLC) — optional health data sync, solely on your device.</li>
             </ul>
 
             <h2>5. Data Retention</h2>
-            <p>Your data is retained until you delete your account or request erasure. Anonymous analytics data is retained for 24 months.</p>
+            <p>Your data is retained until you delete your account or request erasure. Anonymous analytics data is retained for 14 months at most.</p>
             <p>The free version shows ads served by <strong>Google AdMob</strong> (Google LLC), covered by the European Commission's Standard Contractual Clauses (decision 2021/914) and the EU-US Data Privacy Framework (adequacy decision of 10 July 2023). This processing relies on your <strong>consent</strong> (Art. 6(1)(a) GDPR): a form appears on first launch and lets you choose whether ads are personalised. You can change that choice at any time from <strong>Settings › Ad privacy choices</strong>. Premium subscribers see no ads.</p>
 
             <h2>6. Your Rights (GDPR)</h2>
@@ -219,7 +223,7 @@
 
         <!-- ── Español ── -->
         <div class="legal-content" data-legal-content="es">
-          <span class="legal-date">Última actualización: 23 de agosto de 2026</span>
+          <span class="legal-date">Última actualización: 21 de diciembre de 2026</span>
           <div class="legal-text">
             <h2>1. Responsable del tratamiento</h2>
             <p>Lucas Obadia, autónomo que ejerce bajo el nombre comercial MyIdeApp, SIREN 103 995 809, París (75), Francia — <a href="mailto:contact.myideapp@icloud.com">contact.myideapp@icloud.com</a></p>
@@ -227,8 +231,10 @@
             <h2>2. Datos recopilados</h2>
             <ul>
               <li><strong>Datos de cuenta (opcional)</strong>: dirección de correo electrónico y nombre de usuario.</li>
-              <li><strong>Datos de sueño</strong>: duración de sesiones, puntuaciones, notas y detección de ronquidos, almacenados únicamente de forma local en su dispositivo.</li>
-              <li><strong>Base legal (Art. 9§2a RGPD):</strong> los datos de sueño y de salud recopilados a través de Apple HealthKit son datos de categoría especial — su tratamiento se basa en tu <strong>consentimiento explícito</strong> dado al activar la sincronización con HealthKit en la app.</li>
+              <li><strong>Datos de sueño</strong>: duración de sesiones, puntuaciones, notas y detección de ronquidos, almacenados únicamente de forma local en su dispositivo. Las primeras versiones guardaban las sesiones de sueño en Firebase (Google LLC); para borrar una copia antigua, escríbenos.</li>
+              <li><strong>Apple Salud o Health Connect (opcional)</strong>: si activas la sincronización, LunaRest escribe allí tus noches (tiempo en la cama y tiempo de sueño). Estos datos permanecen en tu dispositivo. Son datos de salud (categoría especial): su tratamiento se basa en tu <strong>consentimiento explícito</strong> (art. 9.2.a RGPD), que puedes retirar desactivando la sincronización.</li>
+              <li><strong>Micrófono (opcional, funciones Premium)</strong>: sirve para detectar los ronquidos durante la noche y para grabar una nota de voz en tu diario de sueños. Solo está activo cuando inicias esas funciones. La grabación de la noche es un archivo temporal en tu teléfono; las notas de voz permanecen allí hasta que las borres o elimines la app. Ningún sonido se envía a nuestros servidores ni a terceros.</li>
+              <li><strong>Historias y banderas</strong>: las historias de audio se descargan de Firebase Storage (Google LLC), y las banderitas de la elección de idioma de flagcdn.com. Estos servicios reciben tu dirección IP, como con cualquier página web.</li>
               <li><strong>Datos de uso</strong>: analíticas anónimas e informes de fallos.</li>
               <li><strong>Datos de pago</strong>: estado de suscripción gestionado por RevenueCat. Nunca vemos ni almacenamos sus datos de pago.</li>
             </ul>
@@ -242,11 +248,11 @@
 
             <h2>4. Terceros</h2>
             <ul>
-              <li>Firebase (Google), AdMob (Google), RevenueCat, Apple HealthKit (solo en dispositivo).</li>
+              <li>Firebase (Google LLC; autenticación, analytics e historias de audio), AdMob (Google LLC), RevenueCat, flagcdn.com, Apple HealthKit (iOS) y Health Connect (Android), solo en el dispositivo.</li>
             </ul>
 
             <h2>5. Conservación de datos</h2>
-            <p>Hasta que elimine su cuenta o solicite la supresión. Analytics anónimos: 24 meses.</p>
+            <p>Hasta que elimine su cuenta o solicite la supresión. Analytics anónimos: 14 meses como máximo.</p>
             <p>La versión gratuita muestra anuncios servidos por <strong>Google AdMob</strong> (Google LLC), amparados por las Cláusulas Contractuales Tipo de la Comisión Europea (decisión 2021/914) y el marco EU-US Data Privacy Framework (decisión de adecuación del 10 de julio de 2023). Este tratamiento se basa en tu <strong>consentimiento</strong> (Art. 6.1.a RGPD): un formulario aparece en el primer inicio y te permite elegir si los anuncios son personalizados. Puedes cambiar esa elección cuando quieras en <strong>Ajustes › Opciones de publicidad</strong>. Los suscriptores Premium no ven anuncios.</p>
 
             <h2>6. Sus derechos</h2>
@@ -300,7 +306,7 @@
     </div>
   </footer>
 
-  <script src="../js/i18n.js?v=cfe4735e"></script>
+  <script src="../js/i18n.js?v=483d3f39"></script>
   <script src="../js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

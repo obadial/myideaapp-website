@@ -76,7 +76,7 @@ Remember every match & date. Never mix up the people you're dating again.
 - App Store: https://apps.apple.com/fr/app/id6774410173
 - Key features: Key features; One chapter per person; Face ID / Touch ID lock; Offline-first; Available in 9 languages; Not a tracker — a notebook; Chapter pro; Unlimited chapters
 - Price: free to download; optional Premium $0.99/month or $3.99/year (France €0.99/€4.99)
-- Free: 5 people ("chapters"), free-form notes, topic tags, reminders, Face ID / Touch ID lock
+- Free: 5 people ("chapters"), free-form notes, topic tags, 3 reminders per person, Face ID / Touch ID lock
 - Premium adds: Unlimited chapters and reminders, no ads
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/chapter/privacy.html
@@ -98,7 +98,7 @@ Daily Self-Love Routine. MantraMe delivers one powerful affirmation every day to
 - App Store: https://apps.apple.com/app/id6775309231
 - Key features: Features; Daily affirmation, beautifully presented; 5 themed categories; Works offline; Completely private; Mantrame pro
 - Price: free to download; optional Premium $1.99/month or $8.99/year (France €1.99/€9.99)
-- Free: One affirmation a day, favorites, daily reminder, offline
+- Free: 2 categories (Self-Love, Calm), one affirmation a day, favorites, daily reminder, offline
 - Premium adds: All 5 categories (Self-Love, Confidence, Calm, Gratitude, Strength), streak tracking, no ads
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/mantrame/privacy.html
@@ -109,8 +109,8 @@ White noise, tracker & alarm. LunaRest is the sleep app that adapts to YOUR inte
 - App Store: https://apps.apple.com/app/id6762608744
 - Key features: Your adaptive day; Dream journal; Sleep debt bank; Jet-lag & shift planner; Sleep sounds & mixer; Bedtime routines; Breathing exercises; Sleep tracking
 - Price: free to download; optional Premium $3.99/month or $24.99/year (France €4.99/€29.99)
-- Free: Sleep sounds and mixer, bedtime routines, 4 breathing techniques, sleep logging, alarm, chronotype, moon phase
-- Premium adds: Sleep statistics, chronotype-adapted day, sleep debt, jet-lag and shift planner, no ads
+- Free: 5 ambient sounds, 9 audio stories, bedtime routines, 4 breathing techniques, sleep logging, chronotype, moon phase
+- Premium adds: All 12 sounds and 18 stories, mixer, scheduled alarm, sleep statistics and sleep debt, snore detection, dream journal, jet-lag and shift planner, no ads
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/lunarest/privacy.html
 

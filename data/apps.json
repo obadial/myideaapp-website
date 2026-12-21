@@ -209,9 +209,9 @@
         "annual_usd": "3.99"
       },
       "free": {
-        "fr": "5 personnes (« chapitres »), notes libres, sujets abordés, rappels, verrouillage Face ID / Touch ID",
-        "en": "5 people (\"chapters\"), free-form notes, topic tags, reminders, Face ID / Touch ID lock",
-        "es": "5 personas (« capítulos »), notas libres, temas tratados, recordatorios, bloqueo con Face ID / Touch ID"
+        "fr": "5 personnes (« chapitres »), notes libres, sujets abordés, 3 rappels par personne, verrouillage Face ID / Touch ID",
+        "en": "5 people (\"chapters\"), free-form notes, topic tags, 3 reminders per person, Face ID / Touch ID lock",
+        "es": "5 personas (« capítulos »), notas libres, temas tratados, 3 recordatorios por persona, bloqueo con Face ID / Touch ID"
       },
       "premium": {
         "fr": "Chapitres et rappels illimités, sans publicité",
@@ -262,9 +262,9 @@
         "annual_usd": "8.99"
       },
       "free": {
-        "fr": "Une affirmation par jour, favoris, rappel quotidien, hors ligne",
-        "en": "One affirmation a day, favorites, daily reminder, offline",
-        "es": "Una afirmación al día, favoritos, recordatorio diario, sin conexión"
+        "fr": "2 catégories (Amour de soi, Calme), une affirmation par jour, favoris, rappel quotidien, hors ligne",
+        "en": "2 categories (Self-Love, Calm), one affirmation a day, favorites, daily reminder, offline",
+        "es": "2 categorías (Amor propio, Calma), una afirmación al día, favoritos, recordatorio diario, sin conexión"
       },
       "premium": {
         "fr": "Les 5 catégories (Amour de soi, Confiance, Calme, Gratitude, Force), suivi de la série, sans publicité",
@@ -285,15 +285,16 @@
         "annual_usd": "24.99"
       },
       "free": {
-        "fr": "Sons de sommeil et mixeur, routines du soir, 4 techniques de respiration, enregistrement du sommeil, réveil, chronotype, phase de lune",
-        "en": "Sleep sounds and mixer, bedtime routines, 4 breathing techniques, sleep logging, alarm, chronotype, moon phase",
-        "es": "Sonidos para dormir y mezclador, rutinas nocturnas, 4 técnicas de respiración, registro del sueño, alarma, cronotipo, fase lunar"
+        "fr": "5 sons d'ambiance, 9 histoires audio, routines du soir, 4 techniques de respiration, enregistrement du sommeil, chronotype, phase de lune",
+        "en": "5 ambient sounds, 9 audio stories, bedtime routines, 4 breathing techniques, sleep logging, chronotype, moon phase",
+        "es": "5 sonidos ambientales, 9 historias de audio, rutinas nocturnas, 4 técnicas de respiración, registro del sueño, cronotipo, fase lunar"
       },
       "premium": {
-        "fr": "Statistiques de sommeil, journée adaptée au chronotype, dette de sommeil, plan jet-lag et horaires décalés, sans publicité",
-        "en": "Sleep statistics, chronotype-adapted day, sleep debt, jet-lag and shift planner, no ads",
-        "es": "Estadísticas de sueño, día adaptado al cronotipo, deuda de sueño, plan de jet lag y turnos, sin anuncios"
-      }
+        "fr": "Les 12 sons et les 18 histoires, mixeur, réveil programmable, statistiques et dette de sommeil, détection des ronflements, journal de rêves, plan jet-lag et horaires décalés, sans publicité",
+        "en": "All 12 sounds and 18 stories, mixer, scheduled alarm, sleep statistics and sleep debt, snore detection, dream journal, jet-lag and shift planner, no ads",
+        "es": "Los 12 sonidos y las 18 historias, mezclador, alarma programable, estadísticas y deuda de sueño, detección de ronquidos, diario de sueños, plan de jet lag y turnos, sin anuncios"
+      },
+      "updated": "2026-12-21"
     },
     {
       "slug": "inhale",
