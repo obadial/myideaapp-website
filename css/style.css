@@ -68,20 +68,20 @@ ul { list-style: none; }
 
 /* ─── LUNAREST Theme ─────────────────────────────────────── */
 [data-theme="lunarest"] {
-  --bg: #0A0E1A;
-  --bg2: #0D1228;
-  --surface: #131929;
-  --surface2: #1C2438;
-  --border: rgba(107,141,227,0.12);
-  --text: #EEF2FF;
-  --text2: #8B9AC4;
-  --text3: #4A5578;
-  --primary: #6B8DE3;
-  --primary-dark: #4A6BC8;
-  --secondary: #9B7FE8;
-  --accent: #FFB347;
-  --accent-light: #FFD080;
-  --hero-grad: linear-gradient(135deg, #0A0E1A 0%, #0F1535 50%, #1A1040 100%);
+  --bg: #072B2C;
+  --bg2: #0A3536;
+  --surface: #0D4344;
+  --surface2: #17595A;
+  --border: rgba(255,157,92,0.12);
+  --text: #FFF8EF;
+  --text2: #B9D6D2;
+  --text3: #86A9A6;
+  --primary: #FF9D5C;
+  --primary-dark: #FFB27D;
+  --secondary: #A8DED0;
+  --accent: #FFDF7E;
+  --accent-light: #FFEBB0;
+  --hero-grad: linear-gradient(135deg, #072B2C 0%, #0D4344 50%, #17595A 100%);
 }
 
 /* ─── INHALE Theme ───────────────────────────────────────── */
@@ -215,15 +215,15 @@ ul { list-style: none; }
   --secondary: #9B7FB5;
 }
 [data-theme="legal-lunarest"] {
-  --bg: #0A0E1A;
-  --bg2: #0D1228;
-  --surface: #131929;
-  --border: rgba(107,141,227,0.12);
-  --text: #EEF2FF;
-  --text2: #8B9AC4;
-  --text3: #4A5578;
-  --primary: #6B8DE3;
-  --secondary: #9B7FE8;
+  --bg: #072B2C;
+  --bg2: #0A3536;
+  --surface: #0D4344;
+  --border: rgba(255,157,92,0.12);
+  --text: #FFF8EF;
+  --text2: #B9D6D2;
+  --text3: #86A9A6;
+  --primary: #FF9D5C;
+  --secondary: #A8DED0;
 }
 
 /* ─── RUNFREE Theme ──────────────────────────────────────── */
@@ -665,7 +665,7 @@ body {
 }
 [data-theme="lunarest"] .logo-text,
 [data-theme="legal-lunarest"] .logo-text {
-  background: linear-gradient(135deg, #6B8DE3, #9B7FE8);
+  background: linear-gradient(135deg, #FF9D5C, #A8DED0);
   -webkit-background-clip: text;
   background-clip: text;
 }
@@ -709,7 +709,7 @@ body {
 [data-theme="rhythm"] .lang-btn.active,
 [data-theme="legal-rhythm"] .lang-btn.active { background: #C96B8A; color: #fff; }
 [data-theme="lunarest"] .lang-btn.active,
-[data-theme="legal-lunarest"] .lang-btn.active { background: #6B8DE3; color: #fff; }
+[data-theme="legal-lunarest"] .lang-btn.active { background: #FF9D5C; color: #0C3233; }
 [data-theme="studio"] .lang-btn.active { background: linear-gradient(135deg, #C96B8A, #6B8DE3); color: #fff; }
 [data-theme="enjoymeal"] .lang-btn.active,
 [data-theme="legal-enjoymeal"] .lang-btn.active { background: #FF6B35; color: #fff; }
@@ -900,12 +900,12 @@ body {
   pointer-events: none;
 }
 .app-card--lunarest {
-  background: linear-gradient(145deg, #060B1A 0%, #0D1535 50%, #120D2A 100%);
+  background: linear-gradient(145deg, #072B2C 0%, #0D4344 50%, #072B2C 100%);
 }
 .app-card--lunarest::before {
   content: '';
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse at bottom right, rgba(107,141,227,0.25) 0%, transparent 60%);
+  background: radial-gradient(ellipse at bottom right, rgba(255,157,92,0.25) 0%, transparent 60%);
   pointer-events: none;
 }
 .app-card--enjoymeal {
@@ -1018,7 +1018,7 @@ body {
   width: fit-content;
 }
 .app-card--rhythm .app-card__chip { background: rgba(201,107,138,0.2); color: #E8A0B8; }
-.app-card--lunarest .app-card__chip { background: rgba(107,141,227,0.2); color: #9AB4F0; }
+.app-card--lunarest .app-card__chip { background: rgba(255,157,92,0.2); color: #FFC79F; }
 .app-card--enjoymeal .app-card__chip { background: rgba(255,107,53,0.2); color: #FF9870; }
 .app-card--inhale .app-card__chip { background: rgba(255,154,115,0.2); color: #FFB58C; }
 .app-card--runfree .app-card__chip { background: rgba(255,107,53,0.2); color: #FF8C5A; }
@@ -1038,7 +1038,7 @@ body {
   margin-bottom: var(--sp-sm);
 }
 .app-card--rhythm .app-card__subtitle { color: #D4899F; }
-.app-card--lunarest .app-card__subtitle { color: #8B9AC4; }
+.app-card--lunarest .app-card__subtitle { color: #B9D6D2; }
 .app-card--enjoymeal .app-card__subtitle { color: #C4956A; }
 .app-card--inhale .app-card__subtitle { color: #FFB58C; }
 .app-card--runfree .app-card__subtitle { color: #FF8C5A; }
@@ -1072,13 +1072,13 @@ body {
   border-color: #C96B8A;
 }
 .app-card--lunarest .app-card__cta {
-  background: rgba(107,141,227,0.15);
-  border: 1px solid rgba(107,141,227,0.3);
-  color: #9AB4F0;
+  background: rgba(255,157,92,0.15);
+  border: 1px solid rgba(255,157,92,0.3);
+  color: #FFC79F;
 }
 .app-card--lunarest:hover .app-card__cta {
-  background: #6B8DE3; color: #fff;
-  border-color: #6B8DE3;
+  background: #FF9D5C; color: #0C3233;
+  border-color: #FF9D5C;
 }
 .app-card--enjoymeal .app-card__cta {
   background: rgba(255,107,53,0.15);
@@ -1254,7 +1254,7 @@ body {
 }
 [data-theme="lunarest"] .app-hero__orb {
   width: 700px; height: 700px;
-  background: radial-gradient(circle, #6B8DE3, transparent);
+  background: radial-gradient(circle, #FF9D5C, transparent);
   top: -30%; left: -10%;
 }
 [data-theme="enjoymeal"] .app-hero__orb {
@@ -1321,12 +1321,12 @@ body {
   transform: translateY(-2px);
 }
 [data-theme="lunarest"] .btn-store {
-  background: var(--primary); color: #fff;
-  box-shadow: 0 4px 20px rgba(107,141,227,0.4);
+  background: var(--primary); color: #0C3233;
+  box-shadow: 0 4px 20px rgba(255,157,92,0.4);
 }
 [data-theme="lunarest"] .btn-store:hover {
   background: var(--primary-dark);
-  box-shadow: 0 8px 32px rgba(107,141,227,0.5);
+  box-shadow: 0 8px 32px rgba(255,157,92,0.5);
   transform: translateY(-2px);
 }
 .btn-store svg { width: 20px; height: 20px; }
@@ -1427,7 +1427,7 @@ body {
   box-shadow: var(--shadow-md);
 }
 [data-theme="rhythm"] .feature-card:hover { border-color: rgba(201,107,138,0.3); }
-[data-theme="lunarest"] .feature-card:hover { border-color: rgba(107,141,227,0.25); }
+[data-theme="lunarest"] .feature-card:hover { border-color: rgba(255,157,92,0.25); }
 .feature-card__icon {
   width: 48px; height: 48px;
   border-radius: var(--r-md);
@@ -1436,7 +1436,7 @@ body {
   margin-bottom: var(--sp-sm);
 }
 [data-theme="rhythm"] .feature-card__icon { background: rgba(201,107,138,0.1); }
-[data-theme="lunarest"] .feature-card__icon { background: rgba(107,141,227,0.1); }
+[data-theme="lunarest"] .feature-card__icon { background: rgba(255,157,92,0.1); }
 .feature-card__title {
   font-size: 1rem; font-weight: 700;
   color: var(--text); margin-bottom: 6px;
@@ -1467,7 +1467,7 @@ body {
   transition: all var(--transition);
 }
 [data-theme="rhythm"] .legal-link:hover { border-color: var(--primary); color: var(--primary); background: rgba(201,107,138,0.06); }
-[data-theme="lunarest"] .legal-link:hover { border-color: var(--primary); color: var(--primary); background: rgba(107,141,227,0.06); }
+[data-theme="lunarest"] .legal-link:hover { border-color: var(--primary); color: var(--primary); background: rgba(255,157,92,0.06); }
 
 /* ─── LEGAL PAGE ─────────────────────────────────────────── */
 .legal-page {
@@ -1515,7 +1515,7 @@ body {
 [data-theme="legal-rhythm"] .legal-tab.active,
 [data-theme="legal-rhythm"] .legal-tab:hover { background: rgba(201,107,138,0.08); }
 [data-theme="legal-lunarest"] .legal-tab.active,
-[data-theme="legal-lunarest"] .legal-tab:hover { background: rgba(107,141,227,0.08); }
+[data-theme="legal-lunarest"] .legal-tab:hover { background: rgba(255,157,92,0.08); }
 
 .legal-body {
   padding: var(--sp-xl) 0 var(--sp-2xl);

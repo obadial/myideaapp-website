@@ -423,38 +423,50 @@
     "lunarest": [
       {
         "q": {
-          "fr": "Comment LunaRest m'aide à mieux dormir ?",
-          "en": "How does LunaRest help me sleep better?",
-          "es": "¿Cómo me ayuda LunaRest a dormir mejor?"
+          "fr": "À qui sert LunaRest ?",
+          "en": "Who is LunaRest for?",
+          "es": "¿Para quién es LunaRest?"
         },
         "a": {
-          "fr": "Avec 12 sons d'ambiance, des histoires audio pour t'endormir, des exercices de respiration et un suivi de tes nuits.",
-          "en": "With 12 ambient sounds, audio stories to fall asleep to, breathing exercises and a log of your nights.",
-          "es": "Con 12 sonidos ambientales, historias de audio para dormirte, ejercicios de respiración y un registro de tus noches."
+          "fr": "Aux personnes qui travaillent de nuit, en 3x8, en 2x12 ou avec un cycle qui change. Tu entres ton cycle une fois, et l'app te propose une plage de sommeil pour chaque jour. Elle marche aussi avec des horaires fixes.",
+          "en": "For people who work nights, 3x8, 2x12 or a changing cycle. You enter your cycle once, and the app suggests a sleep window for each day. It works with regular hours too.",
+          "es": "Para quienes trabajan de noche, en 3x8, en 2x12 o con un ciclo que cambia. Anotas tu ciclo una vez y la app te propone una hora de dormir para cada día. También sirve con horarios fijos."
         }
       },
       {
         "q": {
-          "fr": "Comment fonctionne le réveil ?",
-          "en": "How does the alarm work?",
-          "es": "¿Cómo funciona la alarma?"
+          "fr": "Le réveil sonne-t-il si mon iPhone est en silencieux ?",
+          "en": "Does the alarm ring if my iPhone is on silent?",
+          "es": "¿Suena la alarma si mi iPhone está en silencio?"
         },
         "a": {
-          "fr": "Tu choisis l'heure et les jours de la semaine, et LunaRest t'envoie une notification. Il fait partie de Premium. LunaRest ne mesure pas tes cycles de sommeil.",
-          "en": "You pick the time and the days of the week, and LunaRest sends you a notification. It is part of Premium. LunaRest does not measure your sleep cycles.",
-          "es": "Eliges la hora y los días de la semana, y LunaRest te envía una notificación. Forma parte de Premium. LunaRest no mide tus ciclos de sueño."
+          "fr": "À partir d'iOS 26, oui, si tu autorises les réveils. Avant iOS 26, c'est une notification : elle peut ne pas s'entendre en silencieux ou avec un mode Concentration. Dans ce cas, garde aussi le réveil de ton téléphone.",
+          "en": "From iOS 26, yes, if you allow alarms. Before iOS 26, it is a notification: you may not hear it in silent mode or with a Focus on. In that case, keep your phone's own alarm too.",
+          "es": "Desde iOS 26, sí, si autorizas las alarmas. Antes de iOS 26, es una notificación: puede que no la oigas en silencio o con un modo de concentración. En ese caso, usa también la alarma de tu teléfono."
         }
       },
       {
         "q": {
-          "fr": "Mes données de sommeil sont-elles privées ?",
-          "en": "Is my sleep data private?",
-          "es": "¿Mis datos de sueño son privados?"
+          "fr": "Mes nuits et les sons enregistrés sont-ils envoyés quelque part ?",
+          "en": "Are my nights or recordings sent anywhere?",
+          "es": "¿Se envían mis noches o las grabaciones a algún sitio?"
         },
         "a": {
-          "fr": "Oui, elles restent sur ton appareil. Tes nuits t'appartiennent.",
-          "en": "Yes, it stays on your device. Your nights belong to you.",
-          "es": "Sí, se quedan en tu dispositivo. Tus noches te pertenecen."
+          "fr": "Non, nous ne les recevons jamais. Ton planning, tes nuits et les courts extraits de bruits restent sur ton téléphone, et tu peux tout effacer dans les réglages.",
+          "en": "No, we never receive them. Your schedule, your nights and the short noise clips stay on your phone, and you can delete everything in the settings.",
+          "es": "No, nunca los recibimos. Tus turnos, tus noches y los breves fragmentos de ruido se quedan en tu teléfono, y puedes borrarlo todo en los ajustes."
+        }
+      },
+      {
+        "q": {
+          "fr": "J'utilisais LunaRest 1 : que deviennent mes nuits ?",
+          "en": "I was using LunaRest 1: what happens to my nights?",
+          "es": "Usaba LunaRest 1: ¿qué pasa con mis noches?"
+        },
+        "a": {
+          "fr": "Elles sont gardées, avec tes rêves, tes réveils et tes favoris. Le compte n'est plus nécessaire.",
+          "en": "They are kept, along with your dreams, alarms and favourites. The account is no longer needed.",
+          "es": "Se conservan, con tus sueños, tus alarmas y tus favoritos. La cuenta ya no hace falta."
         }
       }
     ],

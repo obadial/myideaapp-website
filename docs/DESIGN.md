@@ -44,12 +44,12 @@
 ### LunaRest (charte app)
 | Variable | Hex | Usage |
 |----------|-----|-------|
-| `--bg` | `#0A0E1A` | Fond marine très sombre |
-| `--primary` | `#6B8DE3` | Bleu principal |
-| `--secondary` | `#9B7FE8` | Violet |
-| `--accent` | `#FFB347` | Or/ambre |
-| `--text` | `#EEF2FF` | Texte clair |
-| `--text2` | `#8B9AC4` | Texte secondaire |
+| `--bg` | `#072B2C` | Fond canard très sombre |
+| `--primary` | `#FF9D5C` | Abricot principal |
+| `--secondary` | `#A8DED0` | Menthe |
+| `--accent` | `#FFDF7E` | Jaune soleil |
+| `--text` | `#FFF8EF` | Texte clair |
+| `--text2` | `#B9D6D2` | Texte secondaire |
 
 ---
 

@@ -285,22 +285,27 @@
       "ios_min": "15.0",
       "apple_health": true,
       "price": {
-        "monthly_eur": "4,99",
-        "annual_eur": "29,99",
+        "monthly_eur": "3,99",
+        "annual_eur": "19,99",
         "monthly_usd": "3.99",
-        "annual_usd": "24.99"
+        "annual_usd": "17.99"
       },
       "free": {
-        "fr": "5 sons d'ambiance, 9 histoires audio, routines du soir, 4 techniques de respiration, enregistrement du sommeil, chronotype, phase de lune",
-        "en": "5 ambient sounds, 9 audio stories, bedtime routines, 4 breathing techniques, sleep logging, chronotype, moon phase",
-        "es": "5 sonidos ambientales, 9 historias de audio, rutinas nocturnas, 4 técnicas de respiración, registro del sueño, cronotipo, fase lunar"
+        "fr": "Planning, plage de sommeil, réveils, volet, 5 sons avec minuterie, sieste, une histoire, respirations, pancarte « Je dors ». Une publicité au lancement",
+        "en": "Schedule, sleep window, alarms, the blind, 5 sounds with a timer, naps, one story, breathing, “I'm asleep” sign. One ad at launch",
+        "es": "Turnos, hora de dormir, alarmas, persiana, 5 sonidos con temporizador, siesta, un cuento, respiración, cartel «Estoy durmiendo». Un anuncio al abrir"
       },
       "premium": {
-        "fr": "Les 12 sons et les 18 histoires, mixeur, réveil programmable, statistiques et dette de sommeil, détection des ronflements, journal de rêves, plan jet-lag et horaires décalés, sans publicité",
-        "en": "All 12 sounds and 18 stories, mixer, scheduled alarm, sleep statistics and sleep debt, snore detection, dream journal, jet-lag and shift planner, no ads",
-        "es": "Los 12 sonidos y las 18 historias, mezclador, alarma programable, estadísticas y deuda de sueño, detección de ronquidos, diario de sueños, plan de jet lag y turnos, sin anuncios"
+        "fr": "12 sons et mixeur, toutes les histoires, bilan par poste, bruits de la nuit, journal de rêves, décalage des heures pas à pas, widgets et Apple Watch, sans publicité",
+        "en": "12 sounds and mixer, all stories, report by shift, night noises, dream journal, moving your hours step by step, widgets and Apple Watch, no ads",
+        "es": "12 sonidos y mezclador, todos los cuentos, resumen por turno, ruidos de la noche, diario de sueños, cambio de horario paso a paso, widgets y Apple Watch, sin anuncios"
       },
-      "updated": "2026-12-21"
+      "extra": {
+        "fr": "7 jours d'essai sur l'abonnement annuel. Aussi en paiement unique : accès à vie 39,99 €, enlever la publicité 2,99 €. LunaRest n'est pas un dispositif médical et ne donne aucun conseil médical.",
+        "en": "7-day free trial on the annual plan. Also as one-time purchases: lifetime access $34.99, remove ads $2.99. LunaRest is not a medical device and gives no medical advice.",
+        "es": "7 días de prueba en la suscripción anual. También en pago único: acceso de por vida 39,99 €, quitar anuncios 2,99 €. LunaRest no es un producto sanitario ni da consejos médicos."
+      },
+      "updated": "2026-12-22"
     },
     {
       "slug": "inhale",
