@@ -1,8 +1,12 @@
 {
   "_meta": {
     "updated": "2026-12-03",
-    "note": "Les 8 jeux du studio. Leurs pages FR/EN/ES sont écrites à la main (pas dérivées par build_lang_pages.py). Ce fichier alimente le catalogue (build_apps_page.py) et les images de partage (build_og.py). IDs App Store vérifiés par l'API iTunes lookup le 2026-12-03."
+    "note": "Les 8 jeux du studio. Leurs pages FR/EN/ES sont écrites à la main (pas dérivées par build_lang_pages.py). Ce fichier alimente le catalogue (build_apps_page.py) et les images de partage (build_og.py). « other_apps » : apps hors jeux dont la page est aussi écrite à la main (Furwell). IDs App Store vérifiés par l'API iTunes lookup le 2026-12-03."
   },
+  "other_apps": [
+    {"slug": "furwell", "name": "Furwell", "appstore_id": "6845508942", "live": "2026-12-21",
+     "palette": ["#FFF8F1", "#D2602A", "#2A2522"]}
+  ],
   "games": [
     {"slug": "zenblox", "name": "Zenblox", "appstore_id": "6840384708", "live": "2026-11-30",
      "palette": ["#0E0E2C", "#5EE6B8", "#F6F4FF"]},

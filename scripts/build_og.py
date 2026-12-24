@@ -22,6 +22,13 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 APPS = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"]
 GAMES = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["games"]
 LANGS = ("fr", "en", "es")
+
+
+def icon(slug):
+    big = SITE / "assets" / slug / "icon.png"
+    return big if big.exists() else SITE / "assets" / slug / "icon-192.png"
+
+
 OUT = SITE / "assets/og"
 
 # fond, couleur principale, texte : reprises des thèmes de style.css
@@ -33,15 +40,16 @@ PALETTE = {
     "mantrame": ("#FDFAF5", "#7C9B7C", "#2D3A2D"), "lunarest": ("#0D4344", "#FF9D5C", "#FFF8EF"),
     "inhale": ("#F4F7FC", "#6B8FB8", "#1B2A3F"), "budgetbrief": ("#FFD23F", "#2A1A3E", "#2A1A3E"),
 }
-PALETTE.update({g["slug"]: tuple(g["palette"]) for g in GAMES})
+OTHERS = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["other_apps"]
+PALETTE.update({g["slug"]: tuple(g["palette"]) for g in OTHERS + GAMES})
 
 # Image de partage du studio (accueil, catalogue, À propos, guides, pages légales…).
 # Refaite le 2026-12-03 : l'ancienne assets/og-studio.png datait de juin (fond sombre,
 # police système, 10 apps listées) et ne suivait plus la charte claire du site.
 STUDIO = {
-    "fr": ("Des apps simples.", "Tes données restent chez toi.", "12 apps · 8 jeux · gratuites sur l'App Store"),
-    "en": ("Simple apps.", "Your data stays with you.", "12 apps · 8 games · free on the App Store"),
-    "es": ("Apps sencillas.", "Tus datos se quedan contigo.", "12 apps · 8 juegos · gratis en la App Store"),
+    "fr": ("Des apps simples.", "Tes données restent chez toi.", "13 apps · 8 jeux · gratuites sur l'App Store"),
+    "en": ("Simple apps.", "Your data stays with you.", "13 apps · 8 games · free on the App Store"),
+    "es": ("Apps sencillas.", "Tus datos se quedan contigo.", "13 apps · 8 juegos · gratis en la App Store"),
 }
 FOOT = {"fr": "Gratuit sur l'App Store · myideapp.com", "en": "Free on the App Store · myideapp.com",
         "es": "Gratis en la App Store · myideapp.com"}
@@ -68,7 +76,7 @@ def card(app, lang, sub):
   p{{font-size:40px;line-height:1.25;margin:0;font-weight:600;color:{primary}}}
   .foot{{position:absolute;left:96px;bottom:48px;font-size:26px;font-weight:600;opacity:.7}}
 </style></head><body><div class="glow"></div>
-<div class="wrap"><img src="{(SITE / 'assets' / app['slug'] / 'icon.png').as_uri()}">
+<div class="wrap"><img src="{icon(app['slug']).as_uri()}">
 <div><h1>{html.escape(app['name'])}</h1><p>{html.escape(sub)}</p></div></div>
 <div class="foot">{html.escape(FOOT[lang])}</div></body></html>"""
 
@@ -76,7 +84,7 @@ def card(app, lang, sub):
 def studio_card(lang):
     l1, l2, foot = STUDIO[lang]
     logo = (SITE / "assets/favicon.svg").read_text(encoding="utf-8")
-    icons = "".join(f'<img src="{(SITE / "assets" / a["slug"] / "icon.png").as_uri()}">' for a in APPS + GAMES)
+    icons = "".join(f'<img src="{icon(a["slug"]).as_uri()}">' for a in APPS + OTHERS + GAMES)
     return f"""<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="{(SITE / 'css/fonts.css').as_uri()}">
 <style>
@@ -92,8 +100,8 @@ def studio_card(lang):
   .foot{{position:absolute;left:80px;bottom:64px;font-size:26px;font-weight:700;color:#5B5670}}
   .url{{position:absolute;left:80px;bottom:28px;font-size:22px;font-weight:600;color:#8A86A0}}
   .grid{{position:absolute;right:72px;top:50%;transform:translateY(-50%) rotate(-6deg);display:grid;
-        grid-template-columns:repeat(4,104px);gap:22px}}
-  .grid img{{width:104px;height:104px;border-radius:24px;box-shadow:0 10px 26px rgba(31,27,46,.18);background:#fff}}
+        grid-template-columns:repeat(5,84px);gap:20px}}
+  .grid img{{width:84px;height:84px;border-radius:19px;box-shadow:0 10px 26px rgba(31,27,46,.18);background:#fff}}
 </style></head><body><div class="glow"></div>
 <div class="left"><div class="brand">{logo}<span>MyIdeApp</span></div>
 <h1>{html.escape(l1)}<br><span>{html.escape(l2)}</span></h1></div>
@@ -117,7 +125,7 @@ def game_subtitles():
     """Sous-titre des jeux : le slogan de leur page (FR, /en/, /es/), écrite à la main."""
     import re
     out = {}
-    for g in GAMES:
+    for g in OTHERS + GAMES:
         for lang in LANGS:
             f = SITE / ("" if lang == "fr" else lang) / g["slug"] / "index.html"
             m = re.search(r'app-hero__tagline">([^<]*)<', f.read_text(encoding="utf-8"))
@@ -132,7 +140,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         for lang in LANGS:
             shoot(studio_card(lang), f"studio-{lang}", tmp)
-        for g in GAMES:
+        for g in OTHERS + GAMES:
             for lang in LANGS:
                 shoot(card(g, lang, GS[(g["slug"], lang)]), f"{g['slug']}-{lang}", tmp)
         for app in APPS:

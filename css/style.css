@@ -2272,3 +2272,11 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 .app-card--nebularaid .app-card__subtitle { color: #57F0FF; }
 .app-card--nebularaid .app-card__cta { background: rgba(87,240,255,0.14); border: 1px solid rgba(87,240,255,0.35); color: #57F0FF; }
 .app-card--nebularaid:hover .app-card__cta { background: #57F0FF; color: #05021A; border-color: #57F0FF; }
+
+/* Furwell (terre cuite) */
+.app-card--furwell { background: linear-gradient(145deg, #4A1E0A 0%, #A8461A 55%, #6E2C10 100%); }
+.app-card--furwell::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(227,162,59,0.28) 0%, transparent 62%); pointer-events: none; }
+.app-card--furwell .app-card__chip { background: rgba(255,222,180,0.18); color: #FFDDB4; }
+.app-card--furwell .app-card__subtitle { color: #FFDDB4; }
+.app-card--furwell .app-card__cta { background: rgba(255,222,180,0.14); border: 1px solid rgba(255,222,180,0.4); color: #FFDDB4; }
+.app-card--furwell:hover .app-card__cta { background: #FFDDB4; color: #4A1E0A; border-color: #FFDDB4; }

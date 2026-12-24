@@ -24,6 +24,7 @@ SITE = Path(__file__).resolve().parent.parent
 APPS = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"]
 APPS_BY = {a["slug"]: a for a in APPS}
 GAMES = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["games"]
+OTHERS = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["other_apps"]
 GUIDES = json.loads((SITE / "data/guides.json").read_text(encoding="utf-8"))["guides"]
 LANGS = ("fr", "en", "es")
 e = html.escape
@@ -36,16 +37,16 @@ T = {
     "sub": {"fr": "Cycle, course, hydratation, budget, Bourse, recettes, sommeil, jeux… Une app, une chose bien faite. Sans compte obligatoire.",
             "en": "Cycle, running, hydration, budget, stocks, recipes, sleep, games… One app, one thing done well. No account required.",
             "es": "Ciclo, correr, hidratación, presupuesto, bolsa, recetas, sueño, juegos… Una app, una cosa bien hecha. Sin cuenta obligatoria."},
-    "cta_apps": {"fr": "Voir les 20 apps", "en": "See the 20 apps", "es": "Ver las 20 apps"},
+    "cta_apps": {"fr": "Voir les 21 apps", "en": "See the 21 apps", "es": "Ver las 21 apps"},
     "cta_guides": {"fr": "Comparer avec Strava, Flo…", "en": "Compare with Strava, Flo…", "es": "Comparar con Strava, Flo…"},
-    "stats": {"fr": [("20", "apps iPhone"), ("9", "langues"), ("0", "compte obligatoire"), ("0 €", "pour télécharger")],
-              "en": [("20", "iPhone apps"), ("9", "languages"), ("0", "account required"), ("$0", "to download")],
-              "es": [("20", "apps para iPhone"), ("9", "idiomas"), ("0", "cuentas obligatorias"), ("0 €", "para descargar")]},
+    "stats": {"fr": [("21", "apps iPhone"), ("9", "langues"), ("0", "compte obligatoire"), ("0 €", "pour télécharger")],
+              "en": [("21", "iPhone apps"), ("9", "languages"), ("0", "account required"), ("$0", "to download")],
+              "es": [("21", "apps para iPhone"), ("9", "idiomas"), ("0", "cuentas obligatorias"), ("0 €", "para descargar")]},
     # Titres de section bicolores (première partie au dégradé du studio), façon wearebluefoxes.com
     "about_more": {"fr": "En savoir plus sur le studio", "en": "More about the studio", "es": "Más sobre el estudio"},
     "door_apps": {"fr": ["Nos", "apps"], "en": ["Our", "apps"], "es": ["Nuestras", "apps"]},
-    "door_apps_text": {"fr": "20 apps, de la santé intime à la Bourse, jusqu'aux jeux. Une app, un usage.", "en": "20 apps, from sexual health to the stock market to games. One app, one job.",
-                       "es": "20 apps, de la salud íntima a la bolsa y los juegos. Una app, un uso."},
+    "door_apps_text": {"fr": "21 apps, de la santé intime à la Bourse, jusqu'aux jeux. Une app, un usage.", "en": "21 apps, from sexual health to the stock market to games. One app, one job.",
+                       "es": "21 apps, de la salud íntima a la bolsa y los juegos. Una app, un uso."},
     "door_apps_cta": {"fr": "Voir le catalogue", "en": "See the catalog", "es": "Ver el catálogo"},
     "door_guides": {"fr": ["Les", "guides"], "en": ["The", "guides"], "es": ["Las", "guías"]},
     "door_guides_text": {"fr": "Nos comparatifs honnêtes face à Strava, Flo, MyFitnessPal…", "en": "Our honest comparisons with Strava, Flo, MyFitnessPal…",
@@ -73,7 +74,7 @@ def hero():
     icons = "\n".join(
         f'          <a class="hero-apps__item" href="{a["slug"]}/" data-app-link="{a["slug"]}" title="{e(a["name"])}">'
         f'<img src="assets/{a["slug"]}/icon-192.png" alt="{e(a["name"])}" width="56" height="56">'
-        f'<span>{e(a["name"])}</span></a>' for a in APPS + GAMES)
+        f'<span>{e(a["name"])}</span></a>' for a in APPS + OTHERS + GAMES)
 
     def r(l):
         return f"""        <div class="hero2__text" data-lang-block="{l}" lang="{l}">

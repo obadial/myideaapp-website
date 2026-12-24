@@ -178,9 +178,11 @@ def main():
         print(f"ok {site_dir}: {len(features)} features")
 
     # Les 4 jeux (2026-12-03) : pages écrites à la main, slogan et sous-titre lus sur /en/<jeu>/.
-    games = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["games"]
-    llms += ["## Games", ""]
-    for g in games:
+    data = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))
+    others = data["other_apps"]
+    for i, g in enumerate(others + data["games"]):
+        if i == len(others):
+            llms += ["## Games", ""]
         src = (SITE / "en" / g["slug"] / "index.html").read_text(encoding="utf-8")
         tag = re.search(r'app-hero__tagline">([^<]*)<', src).group(1)
         sub = re.search(r'app-hero__subtitle">([^<]*)<', src).group(1)

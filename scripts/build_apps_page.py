@@ -29,16 +29,17 @@ BASE = G.BASE
 LANGS = G.LANGS
 APPS = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"]
 GAMES = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["games"]
-ALL = APPS + GAMES  # 12 apps + 8 jeux (2026-12-06)
+OTHERS = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["other_apps"]
+ALL = APPS + OTHERS + GAMES  # 13 apps + 8 jeux (2026-12-24)
 e = html.escape
 
 TXT = {
-    "title": {"fr": "Nos apps : 12 apps et 8 jeux simples, sans compte obligatoire | MyIdeApp",
-              "en": "Our apps: 12 apps and 8 games, no account required | MyIdeApp",
-              "es": "Nuestras apps: 12 apps y 8 juegos sencillos, sin cuenta obligatoria | MyIdeApp"},
-    "desc": {"fr": "Les 20 apps du studio MyIdeApp : cycle, course, hydratation, budget, Bourse, recettes, sommeil, respiration… et 8 jeux. Tes données restent sur ton téléphone.",
-             "en": "MyIdeApp's 20 apps: period tracking, running, hydration, budgeting, stocks, recipes, sleep, breathing… and 8 games. Your data stays on your phone.",
-             "es": "Las 20 apps de MyIdeApp: ciclo, running, hidratación, presupuesto, bolsa, recetas, sueño, respiración… y 8 juegos. Tus datos se quedan en tu teléfono."},
+    "title": {"fr": "Nos apps : 13 apps et 8 jeux simples, sans compte obligatoire | MyIdeApp",
+              "en": "Our apps: 13 apps and 8 games, no account required | MyIdeApp",
+              "es": "Nuestras apps: 13 apps y 8 juegos sencillos, sin cuenta obligatoria | MyIdeApp"},
+    "desc": {"fr": "Les 21 apps du studio MyIdeApp : cycle, course, hydratation, budget, Bourse, recettes, sommeil, respiration… et 8 jeux. Tes données restent sur ton téléphone.",
+             "en": "MyIdeApp's 21 apps: period tracking, running, hydration, budgeting, stocks, recipes, sleep, breathing… and 8 games. Your data stays on your phone.",
+             "es": "Las 21 apps de MyIdeApp: ciclo, running, hidratación, presupuesto, bolsa, recetas, sueño, respiración… y 8 juegos. Tus datos se quedan en tu teléfono."},
     "h1": {"fr": ["Nos", "apps"], "en": ["Our", "apps"], "es": ["Nuestras", "apps"]},
     "intro": {"fr": "MyIdeApp conçoit des apps qui font une seule chose, et la font bien : suivre son cycle, courir sans réseau social, boire assez d'eau, tenir son budget, ou se détendre avec un jeu de réflexion… Toutes suivent la même règle : pas de compte obligatoire, et tes données personnelles restent sur ton téléphone. Elles sont gratuites au téléchargement, aujourd'hui sur iPhone.",
               "en": "MyIdeApp builds apps that do one thing and do it well: tracking your cycle, running without a social feed, drinking enough water, sticking to a budget, or unwinding with a puzzle game… They all follow the same rule: no account required, and your personal data stays on your phone. They're free to download, available today on iPhone.",
@@ -70,11 +71,11 @@ GROUPS = [
      {"fr": "Noter ses dépenses sans connecter sa banque, ou s'entraîner à la Bourse avec un portefeuille virtuel, sans argent réel.",
       "en": "Log your spending without connecting your bank, or practice investing with a virtual portfolio and no real money.",
       "es": "Anotar tus gastos sin conectar tu banco, o practicar en bolsa con una cartera virtual, sin dinero real."}),
-    ("life", ["myfoodbook", "chapter"],
+    ("life", ["myfoodbook", "furwell", "chapter"],
      {"fr": ["Cuisine et", "vie perso"], "en": ["Cooking and", "personal life"], "es": ["Cocina y", "vida personal"]},
-     {"fr": "Garder ses recettes au même endroit, même hors ligne, ou tenir un carnet de rencontres privé, protégé par Face ID.",
-      "en": "Keep your recipes in one place, even offline, or keep a private dating journal protected by Face ID.",
-      "es": "Guardar tus recetas en un solo lugar, incluso sin conexión, o llevar un diario de citas privado protegido con Face ID."}),
+     {"fr": "Garder ses recettes au même endroit, même hors ligne, suivre les vaccins de son animal, ou tenir un carnet de rencontres privé, protégé par Face ID.",
+      "en": "Keep your recipes in one place, even offline, track your pet's vaccines, or keep a private dating journal protected by Face ID.",
+      "es": "Guardar tus recetas en un solo lugar, incluso sin conexión, seguir las vacunas de tu mascota, o llevar un diario de citas privado protegido con Face ID."}),
     ("play", ["zenblox", "solune", "philtra", "verbalia", "xenora", "stackwave", "pixelviper", "nebularaid"],
      {"fr": ["Jouer", "en douceur"], "en": ["Play,", "gently"], "es": ["Jugar", "con calma"]},
      {"fr": "Huit jeux : un puzzle de blocs, un solitaire, un tri de potions, des mots croisés en 6 langues, un jeu de stratégie spatiale et trois jeux d’arcade rétro. Gratuits, sans compte, jouables hors ligne.",
@@ -213,7 +214,7 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(lang), encoding="utf-8")
     sitemap()
-    print("Ce qu'on fait : 3 pages (catalogue des 12 apps et 8 jeux), sitemap à jour")
+    print("Ce qu'on fait : 3 pages (catalogue des 13 apps et 8 jeux), sitemap à jour")
 
 
 if __name__ == "__main__":

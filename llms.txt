@@ -92,11 +92,11 @@ Birth control pill, STI tests. Nova is your private health notebook: birth contr
 - Data: stored on device only, no account required. iOS 15.0+. 9 languages.
 - Privacy policy: https://myideapp.com/nova/privacy.html
 
-### MantraMe - Affirmations
-Daily Self-Love Routine. MantraMe delivers one powerful affirmation every day to help you build a positive mindset, boost self-confidence, and cultivate inner peace.
+### MantraMe: Daily Affirmations
+Kind, funny & positive quotes. One little word for you, every day. It waits in its envelope: open it, keep it, or send it to someone who needs it. No account.
 - Page: https://myideapp.com/en/mantrame/ (also in French: https://myideapp.com/mantrame/, Spanish: https://myideapp.com/es/mantrame/)
 - App Store: https://apps.apple.com/app/id6775309231
-- Key features: Features; Daily affirmation, beautifully presented; 5 themed categories; Works offline; Completely private; Mantrame pro
+- Key features: Three tones; Gentle comforts you; Cheeky makes you laugh; Cuddle says it in three words; Send it; For every moment; Your box; Write your own
 - Price: free to download; optional Premium $1.99/month or $8.99/year (France €1.99/€9.99)
 - Free: 2 categories (Self-Love, Calm), one affirmation a day, favorites, daily reminder, offline
 - Premium adds: All 5 categories (Self-Love, Confidence, Calm, Gratitude, Strength), streak tracking, no ads
@@ -135,6 +135,13 @@ Spending tracker, no bank. How much can I spend today? Budgetino answers every m
 - Premium adds: Unlimited bills, goals and receipt photos, your own categories with limits, full history, PDF and CSV export, add from Apple Watch, month widget, Apple Pay payments logged via Shortcuts, no ads
 - Data: stored on device only, no account required. iOS 16.0+. 9 languages.
 - Privacy policy: https://myideapp.com/budgetbrief/privacy.html
+
+### Furwell
+Your pet’s health record. Dog · cat · rabbit · care reminders.
+- Page: https://myideapp.com/en/furwell/ (also in French: https://myideapp.com/furwell/, Spanish: https://myideapp.com/es/furwell/)
+- App Store: https://apps.apple.com/app/id6845508942
+- Price: free to download; optional in-app purchases.
+- Privacy policy: https://myideapp.com/furwell/privacy.html
 
 ## Games
 
