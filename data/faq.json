@@ -390,33 +390,57 @@
           "es": "¿Cómo funciona MantraMe?"
         },
         "a": {
-          "fr": "Une affirmation par jour, en plein écran, choisie parmi 5 thèmes : Amour de soi, Confiance, Calme, Gratitude et Force.",
-          "en": "One full-screen affirmation a day, from 5 themes: Self-love, Confidence, Calm, Gratitude and Strength.",
-          "es": "Una afirmación al día, a pantalla completa, de 5 temas: Amor propio, Confianza, Calma, Gratitud y Fuerza."
+          "fr": "Chaque jour, un petit mot t'attend dans son enveloppe. Tu l'ouvres, tu le gardes ou tu l'envoies. Tu choisis le ton : Doux console, Cash fait rire, Câlin réconforte.",
+          "en": "Every day, a little word waits for you in its envelope. You open it, keep it or send it. You choose the tone: Gentle comforts, Cheeky makes you laugh, Cuddle gives you a hug.",
+          "es": "Cada día, un mensajito te espera en su sobre. Lo abres, lo guardas o lo envías. Tú eliges el tono: Dulce consuela, Directo hace reír, Mimoso te abraza."
         }
       },
       {
         "q": {
-          "fr": "MantraMe est-elle disponible dans ma langue ?",
-          "en": "Is MantraMe available in my language?",
-          "es": "¿MantraMe está disponible en mi idioma?"
+          "fr": "Comment envoyer un mot à quelqu'un ?",
+          "en": "How do I send a word to someone?",
+          "es": "¿Cómo envío un mensaje a alguien?"
         },
         "a": {
-          "fr": "Oui, chaque affirmation est traduite et vérifiée dans neuf langues.",
-          "en": "Yes, every affirmation is translated and checked in nine languages.",
-          "es": "Sí, cada afirmación está traducida y revisada en nueve idiomas."
+          "fr": "Touche « Envoyer à quelqu'un » : le mot part en image, par message, sur WhatsApp ou sur tes réseaux. Tu peux y ajouter un prénom. L'app n'envoie jamais rien toute seule.",
+          "en": "Choose to send it: the word goes as a picture, by message, on WhatsApp or on social media. You can add a first name. The app never sends anything by itself.",
+          "es": "Elige enviarlo: el mensaje sale como imagen, por mensaje, por WhatsApp o en tus redes. Puedes añadir un nombre. La app nunca envía nada por sí sola."
         }
       },
       {
         "q": {
-          "fr": "Puis-je recevoir un rappel quotidien ?",
-          "en": "Can I get a daily reminder?",
-          "es": "¿Puedo recibir un recordatorio diario?"
+          "fr": "MantraMe est-elle gratuite ?",
+          "en": "Is MantraMe free?",
+          "es": "¿MantraMe es gratis?"
         },
         "a": {
-          "fr": "Oui, choisis l'heure de ton rappel matinal pour commencer la journée avec intention.",
-          "en": "Yes, pick the time of your morning reminder to start the day with intention.",
-          "es": "Sí, elige la hora de tu recordatorio matinal para empezar el día con intención."
+          "fr": "Oui. Le mot du jour, trois autres mots par jour, l'envoi, les favoris, trois mots à toi et trois rappels sont gratuits, avec une publicité au lancement. Premium enlève les limites et la publicité.",
+          "en": "Yes. The word of the day, three more words a day, sending, favorites, three words of your own and three reminders are free, with one ad at launch. Premium removes the limits and the ads.",
+          "es": "Sí. El mensaje del día, tres mensajes más al día, enviar, los favoritos, tres mensajes tuyos y tres avisos son gratis, con un anuncio al abrir. Premium quita los límites y los anuncios."
+        }
+      },
+      {
+        "q": {
+          "fr": "Mes mots et mes favoris sont-ils privés ?",
+          "en": "Are my words and favorites private?",
+          "es": "¿Mis mensajes y favoritos son privados?"
+        },
+        "a": {
+          "fr": "Oui. Il n'y a pas de compte, et ce que tu écris ou gardes reste sur ton téléphone. Nous ne le recevons jamais. Tu peux tout effacer dans les réglages.",
+          "en": "Yes. There is no account, and what you write or keep stays on your phone. We never receive it. You can delete everything in the settings.",
+          "es": "Sí. No hay cuenta, y lo que escribes o guardas se queda en tu teléfono. Nunca lo recibimos. Puedes borrarlo todo en los ajustes."
+        }
+      },
+      {
+        "q": {
+          "fr": "J'utilisais MantraMe 1 : que deviennent mes favoris ?",
+          "en": "I was using MantraMe 1: what happens to my favorites?",
+          "es": "Usaba MantraMe 1: ¿qué pasa con mis favoritos?"
+        },
+        "a": {
+          "fr": "Ils sont gardés, avec les mêmes phrases. Le compte n'est plus nécessaire.",
+          "en": "They are kept, with the same phrases. The account is no longer needed.",
+          "es": "Se conservan, con las mismas frases. La cuenta ya no hace falta."
         }
       }
     ],

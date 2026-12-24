@@ -268,15 +268,21 @@
         "annual_usd": "8.99"
       },
       "free": {
-        "fr": "2 catégories (Amour de soi, Calme), une affirmation par jour, favoris, rappel quotidien, hors ligne",
-        "en": "2 categories (Self-Love, Calm), one affirmation a day, favorites, daily reminder, offline",
-        "es": "2 categorías (Amor propio, Calma), una afirmación al día, favoritos, recordatorio diario, sin conexión"
+        "fr": "Le mot du jour dans les trois tons, 3 autres mots par jour, amour de soi et calme sans limite, l'envoi, favoris, boîte, 3 mots à soi, 3 rappels, un petit widget. Une publicité au lancement",
+        "en": "The word of the day in all three tones, 3 more words a day, self-love and calm without limit, sending, favorites, your box, 3 words of your own, 3 reminders, one small widget. One ad at launch",
+        "es": "El mensaje del día en los tres tonos, 3 mensajes más al día, amor propio y calma sin límite, enviar, favoritos, tu caja, 3 mensajes tuyos, 3 avisos, un widget pequeño. Un anuncio al abrir"
       },
       "premium": {
-        "fr": "Les 5 catégories (Amour de soi, Confiance, Calme, Gratitude, Force), suivi de la série, sans publicité",
-        "en": "All 5 categories (Self-Love, Confidence, Calm, Gratitude, Strength), streak tracking, no ads",
-        "es": "Las 5 categorías (Amor propio, Confianza, Calma, Gratitud, Fuerza), seguimiento de racha, sin anuncios"
-      }
+        "fr": "Mots sans limite, toutes les collections et tous les thèmes, tous les papiers et toutes les tenues, tous les widgets, écran verrouillé et Apple Watch, sans publicité",
+        "en": "Unlimited words, every collection and theme, all the papers and outfits, all widgets, Lock Screen and Apple Watch, no ads",
+        "es": "Mensajes sin límite, todas las colecciones y temas, todos los papeles y conjuntos, todos los widgets, pantalla bloqueada y Apple Watch, sin anuncios"
+      },
+      "extra": {
+        "fr": "Aussi en paiement unique : accès à vie 29,99 €, enlever la publicité 2,99 €. MantraMe est là pour égayer ta journée et ne remplace ni un médecin ni un psychologue.",
+        "en": "Also as one-time purchases: lifetime access $24.99, remove ads $2.99. MantraMe is there to brighten your day and does not replace a doctor or a psychologist.",
+        "es": "También en pago único: acceso de por vida 29,99 €, quitar anuncios 2,99 €. MantraMe está para alegrarte el día y no sustituye a un médico ni a un psicólogo."
+      },
+      "updated": "2026-12-25"
     },
     {
       "slug": "lunarest",

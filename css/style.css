@@ -176,32 +176,32 @@ ul { list-style: none; }
   --secondary: #B3E5FC;
 }
 [data-theme="mantrame"] {
-  --bg: #FDFAF5;
-  --bg2: #EDF3ED;
+  --bg: #FFFDF5;
+  --bg2: #FFEAF1;
   --surface: #FFFFFF;
-  --surface2: #F2F7F2;
-  --border: rgba(124,155,124,0.14);
-  --text: #2D3A2D;
-  --text2: #5C7A5C;
-  --text3: #9AB09A;
-  --primary: #7C9B7C;
-  --primary-dark: #4A7C59;
-  --secondary: #C8DFC8;
-  --accent: #C4956A;
-  --accent-light: #EDD9C0;
-  --hero-grad: linear-gradient(135deg, #FDFAF5 0%, #EDF3ED 50%, #D8E8D8 100%);
+  --surface2: #FFF4F8;
+  --border: rgba(20,58,43,0.12);
+  --text: #143A2B;
+  --text2: #3F6153;
+  --text3: #7A9488;
+  --primary: #C93A16;
+  --primary-dark: #A92E0F;
+  --secondary: #FFC7DC;
+  --accent: #FFD84D;
+  --accent-light: #FFECA6;
+  --hero-grad: linear-gradient(135deg, #FFFDF5 0%, #FFEAF1 55%, #FFC7DC 100%);
 }
 
 [data-theme="legal-mantrame"] {
-  --bg: #FDFAF5;
-  --bg2: #EDF3ED;
+  --bg: #FFFDF5;
+  --bg2: #FFEAF1;
   --surface: #FFFFFF;
-  --border: rgba(124,155,124,0.14);
-  --text: #2D3A2D;
-  --text2: #5C7A5C;
-  --text3: #9AB09A;
-  --primary: #7C9B7C;
-  --secondary: #C8DFC8;
+  --border: rgba(20,58,43,0.12);
+  --text: #143A2B;
+  --text2: #3F6153;
+  --text3: #7A9488;
+  --primary: #C93A16;
+  --secondary: #FFC7DC;
 }
 [data-theme="legal-rhythm"] {
   --bg: #FDFAF8;
@@ -974,12 +974,12 @@ body {
   pointer-events: none;
 }
 .app-card--mantrame {
-  background: linear-gradient(145deg, #0C1210 0%, #121A15 50%, #0C1210 100%);
+  background: linear-gradient(145deg, #0F2D21 0%, #143A2B 50%, #0F2D21 100%);
 }
 .app-card--mantrame::before {
   content: '';
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse at top left, rgba(124,155,124,0.20) 0%, transparent 60%);
+  background: radial-gradient(ellipse at top left, rgba(255,199,220,0.22) 0%, transparent 60%);
   pointer-events: none;
 }
 .app-card--stockwatch {
@@ -1025,7 +1025,7 @@ body {
 .app-card--nova .app-card__chip { background: rgba(255,143,117,0.2); color: #FFB39F; }
 .app-card--chapter .app-card__chip { background: rgba(255,95,69,0.2); color: #FFB3A5; }
 .app-card--budgetbrief .app-card__chip { background: rgba(255,210,63,0.2); color: #FFD23F; }
-.app-card--mantrame .app-card__chip { background: rgba(124,155,124,0.22); color: #A8C4A8; }
+.app-card--mantrame .app-card__chip { background: rgba(255,199,220,0.2); color: #FFC7DC; }
 .app-card--stockwatch .app-card__chip { background: rgba(22,163,74,0.22); color: #4ADE80; }
 .app-card--myfoodbook .app-card__chip { background: rgba(233,196,106,0.2); color: #E9C46A; }
 .app-card__name {
@@ -1045,7 +1045,7 @@ body {
 .app-card--nova .app-card__subtitle { color: #FF8F75; }
 .app-card--chapter .app-card__subtitle { color: #FF5F45; }
 .app-card--budgetbrief .app-card__subtitle { color: #FFD23F; }
-.app-card--mantrame .app-card__subtitle { color: #A8C4A8; }
+.app-card--mantrame .app-card__subtitle { color: #FFC7DC; }
 .app-card--stockwatch .app-card__subtitle { color: #4ADE80; }
 .app-card--myfoodbook .app-card__subtitle { color: #E9C46A; }
 .app-card__description {
@@ -1135,13 +1135,13 @@ body {
   border-color: #FF5F45;
 }
 .app-card--mantrame .app-card__cta {
-  background: rgba(124,155,124,0.15);
-  border: 1px solid rgba(124,155,124,0.35);
-  color: #A8C4A8;
+  background: rgba(255,199,220,0.15);
+  border: 1px solid rgba(255,199,220,0.35);
+  color: #FFC7DC;
 }
 .app-card--mantrame:hover .app-card__cta {
-  background: #7C9B7C; color: #0C1210;
-  border-color: #7C9B7C;
+  background: #FF5B35; color: #143A2B;
+  border-color: #FF5B35;
 }
 .app-card--stockwatch .app-card__cta {
   background: rgba(22,163,74,0.15);
@@ -1884,7 +1884,7 @@ a.navbar__logo { text-decoration: none; }
 [data-theme="hydrome"] .logo-text,
 [data-theme="legal-hydrome"] .logo-text { background: none; -webkit-text-fill-color: currentColor; color: #0288D1; }
 [data-theme="mantrame"] .logo-text,
-[data-theme="legal-mantrame"] .logo-text { background: none; -webkit-text-fill-color: currentColor; color: #5C7A5C; }
+[data-theme="legal-mantrame"] .logo-text { background: none; -webkit-text-fill-color: currentColor; color: #143A2B; }
 
 /* ══ Pages d'app par langue (2026-10-12) ══ */
 a.lang-btn { display: inline-block; text-decoration: none; }

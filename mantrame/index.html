@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6775309231">
-  <title>MantraMe — Affirmations positives quotidiennes | MyIdeApp</title>
-  <meta name="description" data-i18n-content="meta_mantrame_desc" content="MantraMe t'offre une affirmation puissante par jour en 5 thèmes : Amour de soi, Confiance, Calme, Gratitude et Force. Minimaliste, offline, privacy-first.">
+  <title>MantraMe — Une affirmation positive chaque jour | MyIdeApp</title>
+  <meta name="description" data-i18n-content="meta_mantrame_desc" content="MantraMe : un petit mot pour toi, chaque jour, dans son enveloppe. Doux, cash ou câlin. Garde-le ou envoie-le à quelqu&#x27;un. Sans compte.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="MantraMe — Daily Affirmations">
-  <meta property="og:description" data-i18n-content="meta_mantrame_desc" content="One affirmation a day to guide your mindset. Privacy-first, no account required.">
+  <meta property="og:title" content="MantraMe — Une affirmation positive chaque jour">
+  <meta property="og:description" data-i18n-content="meta_mantrame_desc" content="MantraMe : un petit mot pour toi, chaque jour, dans son enveloppe. Doux, cash ou câlin. Garde-le ou envoie-le à quelqu&#x27;un. Sans compte.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://myideapp.com/mantrame/">
   <meta property="og:image" content="https://myideapp.com/assets/og/mantrame-fr.jpg">
@@ -26,28 +26,28 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="../css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="../css/style.css?v=cc326f9e">
+  <link rel="stylesheet" href="../css/style.css?v=e5b4936b">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <style>
     .store-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 12px 24px;
-      background: #7C9B7C;
-      color: #FFFFFF;
+      background: #FF5B35;
+      color: #143A2B;
       border-radius: 12px;
       font-size: 0.9375rem; font-weight: 700;
       text-decoration: none;
       transition: all 0.22s;
-      box-shadow: 0 4px 20px rgba(124,155,124,0.35);
+      box-shadow: 0 4px 20px rgba(255,91,53,0.35);
       width: fit-content;
       align-self: flex-start;
     }
-    .store-badge:hover { background: #4A7C59; color: #fff; transform: translateY(-2px); }
+    .store-badge:hover { background: #FF7857; color: #143A2B; transform: translateY(-2px); }
     .store-badge svg { width: 20px; height: 20px; }
     .store-badge--soon {
-      background: rgba(124,155,124,0.12);
-      color: #5C7A5C;
-      border: 1.5px solid rgba(124,155,124,0.3);
+      background: rgba(255,91,53,0.12);
+      color: #3F6153;
+      border: 1.5px solid rgba(255,91,53,0.3);
       cursor: default;
       box-shadow: none;
     }
@@ -59,45 +59,16 @@
       padding: 5px 14px;
       border-radius: 100px;
       font-size: 0.8125rem; font-weight: 600;
-      background: rgba(124,155,124,0.1);
-      border: 1px solid rgba(124,155,124,0.2);
-      color: #4A7C59;
+      background: rgba(255,91,53,0.1);
+      border: 1px solid rgba(255,91,53,0.2);
+      color: #143A2B;
     }
 
-    /* Affirmation card visual */
-    .mantra-visual {
-      position: relative;
-      width: 300px; height: 320px;
-      flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .mantra-card {
-      width: 100%;
-      background: linear-gradient(160deg, #FFFFFF 0%, #F2F7F2 100%);
-      border: 1px solid rgba(124,155,124,0.18);
-      border-radius: 28px;
-      box-shadow: 0 18px 50px rgba(74,124,89,0.14);
-      padding: 2.5rem 2rem;
-      text-align: center;
-      display: flex; flex-direction: column; align-items: center; gap: 1.25rem;
-    }
-    .mantra-card__chip {
-      font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.12em; color: #C4956A;
-    }
-    .mantra-card__quote {
-      font-family: 'Lora', Georgia, serif;
-      font-size: 1.5rem; font-style: italic; line-height: 1.5;
-      color: #2D3A2D; letter-spacing: -0.01em;
-    }
-    .mantra-card__dots { display: flex; gap: 7px; margin-top: 0.25rem; }
-    .mantra-card__dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(124,155,124,0.3); }
-    .mantra-card__dot--active { background: #7C9B7C; }
 
     .hero__eyebrow {
       display: flex; align-items: center; gap: 10px;
       font-size: 0.9375rem; font-weight: 700;
-      color: #7C9B7C; margin-bottom: 1rem;
+      color: #C93A16; margin-bottom: 1rem;
     }
     .hero__app-icon {
       width: 44px; height: 44px;
@@ -105,8 +76,8 @@
       object-fit: cover;
       flex-shrink: 0;
     }
-    .hero__title { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 900; color: #2D3A2D; letter-spacing: -0.04em; line-height: 1.1; margin: 0 0 1rem; }
-    .hero__subtitle { font-size: 1.0625rem; color: #5C7A5C; line-height: 1.65; margin: 0 0 1.5rem; max-width: 520px; }
+    .hero__title { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 900; color: #143A2B; letter-spacing: -0.04em; line-height: 1.1; margin: 0 0 1rem; }
+    .hero__subtitle { font-size: 1.0625rem; color: #3F6153; line-height: 1.65; margin: 0 0 1.5rem; max-width: 520px; }
     .hero__inner { display: flex; align-items: center; gap: 4rem; padding: 5rem 0 4rem; flex-wrap: wrap; }
     .hero__content { flex: 1; min-width: 280px; }
     .hero__visual { flex-shrink: 0; }
@@ -118,7 +89,7 @@
   "name": "MantraMe",
   "operatingSystem": "iOS",
   "applicationCategory": "LifestyleApplication",
-  "description": "MantraMe t'offre une affirmation puissante par jour en 5 thèmes : Amour de soi, Confiance, Calme, Gratitude et Force. Minimaliste, offline, privacy-first.",
+  "description": "MantraMe : un petit mot pour toi, chaque jour, dans son enveloppe. Doux, cash ou câlin. Garde-le ou envoie-le à quelqu'un. Sans compte.",
   "url": "https://myideapp.com/mantrame/",
   "offers": [
     {
@@ -196,7 +167,7 @@
     "Three tones",
     "Gentle comforts you",
     "Cheeky makes you laugh",
-    "Cuddle says it in three words",
+    "Cuddle gives you a hug",
     "Send it",
     "For every moment",
     "Your box",
@@ -289,16 +260,16 @@
             <img src="../assets/mantrame/icon-192.png" alt="MantraMe icon" class="hero__app-icon">
             <span>MantraMe</span>
           </div>
-          <h1 class="hero__title" data-i18n="mantrame_tagline">Une affirmation par jour.</h1>
-          <p class="hero__subtitle" data-i18n="mantrame_description">Commence chaque journée avec intention. MantraMe t'offre une affirmation puissante par jour, à travers cinq thèmes — Amour de soi, Confiance, Calme, Gratitude et Force. Minimaliste, hors ligne, privacy-first. Tes données restent sur ton appareil.</p>
+          <h1 class="hero__title" data-i18n="mantrame_tagline">Un petit mot pour toi, chaque jour.</h1>
+          <p class="hero__subtitle" data-i18n="mantrame_description">Il t'attend dans son enveloppe : ouvre-le, garde-le, ou envoie-le à quelqu'un qui en a besoin. Tu choisis le ton : doux, cash ou câlin. Sans compte.</p>
 
           <div class="feature-chips">
-            <span class="feature-chip">🌿 <span data-i18n="mantrame_hchip1">5 thèmes</span></span>
-            <span class="feature-chip">⭐ <span data-i18n="mantrame_hchip2">Favoris</span></span>
-            <span class="feature-chip">🔔 <span data-i18n="mantrame_hchip3">Rappel quotidien</span></span>
-            <span class="feature-chip">🔥 <span data-i18n="mantrame_hchip4">Série</span></span>
+            <span class="feature-chip">💬 <span data-i18n="mantrame_hchip1">Trois tons</span></span>
+            <span class="feature-chip">💌 <span data-i18n="mantrame_hchip2">À envoyer</span></span>
+            <span class="feature-chip">🔔 <span data-i18n="mantrame_hchip3">Rappels</span></span>
+            <span class="feature-chip">⌚ <span data-i18n="mantrame_hchip4">Widgets et Apple Watch</span></span>
             <span class="feature-chip">🌍 <span data-i18n="mantrame_hchip5">9 langues</span></span>
-            <span class="feature-chip">🔒 <span data-i18n="mantrame_hchip6">Hors-ligne</span></span>
+            <span class="feature-chip">🔒 <span data-i18n="mantrame_hchip6">Sans compte</span></span>
           </div>
 
           <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
@@ -334,40 +305,43 @@
         <h2 class="facts__title">MantraMe en bref</h2>
         <dl class="facts__list">
           <dt>Prix</dt><dd>Téléchargement gratuit. Premium optionnel : 1,99 €/mois ou 9,99 €/an (États-Unis : $1.99/mois ou $8.99/an).</dd>
-          <dt>Inclus gratuitement</dt><dd>2 catégories (Amour de soi, Calme), une affirmation par jour, favoris, rappel quotidien, hors ligne</dd>
-          <dt>Premium ajoute</dt><dd>Les 5 catégories (Amour de soi, Confiance, Calme, Gratitude, Force), suivi de la série, sans publicité</dd>
+          <dt>Inclus gratuitement</dt><dd>Le mot du jour dans les trois tons, 3 autres mots par jour, amour de soi et calme sans limite, l&#x27;envoi, favoris, boîte, 3 mots à soi, 3 rappels, un petit widget. Une publicité au lancement</dd>
+          <dt>Premium ajoute</dt><dd>Mots sans limite, toutes les collections et tous les thèmes, tous les papiers et toutes les tenues, tous les widgets, écran verrouillé et Apple Watch, sans publicité</dd>
           <dt>Données</dt><dd>Stockées uniquement sur ton appareil. Aucun compte obligatoire, aucune revente de données.</dd>
           <dt>Publicité</dt><dd>Publicités plein écran occasionnelles dans la version gratuite, aucune en Premium.</dd>
           <dt>Langues</dt><dd>9 : anglais, français, allemand, espagnol, italien, portugais (PT et BR), hindi, arabe</dd>
           <dt>Plateformes</dt><dd>iPhone (iOS 16.0+). Android : bientôt.</dd>
         </dl>
-        <p class="facts__date">Informations vérifiées le 11 octobre 2026.</p>
+        <p class="facts__note">Aussi en paiement unique : accès à vie 29,99 €, enlever la publicité 2,99 €. MantraMe est là pour égayer ta journée et ne remplace ni un médecin ni un psychologue.</p>
+        <p class="facts__date">Informations vérifiées le 25 décembre 2026.</p>
       </div>
       <div class="facts" data-lang-block="en" lang="en">
         <h2 class="facts__title">MantraMe at a glance</h2>
         <dl class="facts__list">
           <dt>Price</dt><dd>Free to download. Optional Premium: $1.99/month or $8.99/year (France: €1.99/month or €9.99/year).</dd>
-          <dt>Free features</dt><dd>2 categories (Self-Love, Calm), one affirmation a day, favorites, daily reminder, offline</dd>
-          <dt>Premium adds</dt><dd>All 5 categories (Self-Love, Confidence, Calm, Gratitude, Strength), streak tracking, no ads</dd>
+          <dt>Free features</dt><dd>The word of the day in all three tones, 3 more words a day, self-love and calm without limit, sending, favorites, your box, 3 words of your own, 3 reminders, one small widget. One ad at launch</dd>
+          <dt>Premium adds</dt><dd>Unlimited words, every collection and theme, all the papers and outfits, all widgets, Lock Screen and Apple Watch, no ads</dd>
           <dt>Data</dt><dd>Stored only on your device. No account required, data never sold.</dd>
           <dt>Ads</dt><dd>Occasional full-screen ads in the free version, none with Premium.</dd>
           <dt>Languages</dt><dd>9: English, French, German, Spanish, Italian, Portuguese (PT and BR), Hindi, Arabic</dd>
           <dt>Platforms</dt><dd>iPhone (iOS 16.0+). Android: coming soon.</dd>
         </dl>
-        <p class="facts__date">Information checked on October 11, 2026.</p>
+        <p class="facts__note">Also as one-time purchases: lifetime access $24.99, remove ads $2.99. MantraMe is there to brighten your day and does not replace a doctor or a psychologist.</p>
+        <p class="facts__date">Information checked on December 25, 2026.</p>
       </div>
       <div class="facts" data-lang-block="es" lang="es">
         <h2 class="facts__title">MantraMe en resumen</h2>
         <dl class="facts__list">
           <dt>Precio</dt><dd>Descarga gratuita. Premium opcional: 1,99 €/mes o 9,99 €/año (Estados Unidos: 1.99 $/mes o 8.99 $/año).</dd>
-          <dt>Incluido gratis</dt><dd>2 categorías (Amor propio, Calma), una afirmación al día, favoritos, recordatorio diario, sin conexión</dd>
-          <dt>Premium añade</dt><dd>Las 5 categorías (Amor propio, Confianza, Calma, Gratitud, Fuerza), seguimiento de racha, sin anuncios</dd>
+          <dt>Incluido gratis</dt><dd>El mensaje del día en los tres tonos, 3 mensajes más al día, amor propio y calma sin límite, enviar, favoritos, tu caja, 3 mensajes tuyos, 3 avisos, un widget pequeño. Un anuncio al abrir</dd>
+          <dt>Premium añade</dt><dd>Mensajes sin límite, todas las colecciones y temas, todos los papeles y conjuntos, todos los widgets, pantalla bloqueada y Apple Watch, sin anuncios</dd>
           <dt>Datos</dt><dd>Guardados solo en tu dispositivo. Sin cuenta obligatoria y sin venta de datos.</dd>
           <dt>Publicidad</dt><dd>Anuncios a pantalla completa ocasionales en la versión gratuita, ninguno con Premium.</dd>
           <dt>Idiomas</dt><dd>9: inglés, francés, alemán, español, italiano, portugués (PT y BR), hindi, árabe</dd>
           <dt>Plataformas</dt><dd>iPhone (iOS 16.0+). Android: próximamente.</dd>
         </dl>
-        <p class="facts__date">Información verificada el 11 de octubre de 2026.</p>
+        <p class="facts__note">También en pago único: acceso de por vida 29,99 €, quitar anuncios 2,99 €. MantraMe está para alegrarte el día y no sustituye a un médico ni a un psicólogo.</p>
+        <p class="facts__date">Información verificada el 25 de diciembre de 2026.</p>
       </div>
     </div>
   </section>
@@ -376,38 +350,38 @@
   <!-- FEATURES -->
   <section class="section">
     <div class="container">
-      <h2 class="section-title fade-up" data-i18n="mantrame_features_title">Doux. Intime. Quotidien.</h2>
+      <h2 class="section-title fade-up" data-i18n="mantrame_features_title">Ouvre, souris, envoie.</h2>
 
       <div class="features-grid">
         <div class="feature-card fade-up">
-          <div class="feature-card__icon">🌅</div>
-          <h3 class="feature-card__title" data-i18n="mantrame_f1_title">Une affirmation par jour</h3>
-          <p class="feature-card__desc" data-i18n="mantrame_f1_desc">Une seule phrase, plein écran, choisie pour la journée. Pas de surcharge, juste l'essentiel.</p>
+          <div class="feature-card__icon">💬</div>
+          <h3 class="feature-card__title" data-i18n="mantrame_f1_title">Trois tons</h3>
+          <p class="feature-card__desc" data-i18n="mantrame_f1_desc">Doux te console, Cash te fait rire, Câlin te réconforte. Tu choisis, et le mot du jour change avec toi.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">🌿</div>
-          <h3 class="feature-card__title" data-i18n="mantrame_f2_title">5 thèmes</h3>
-          <p class="feature-card__desc" data-i18n="mantrame_f2_desc">Amour de soi, Confiance, Calme, Gratitude et Force. Des centaines d'affirmations puisées dans la sagesse intemporelle.</p>
+          <div class="feature-card__icon">💌</div>
+          <h3 class="feature-card__title" data-i18n="mantrame_f2_title">Envoie-le</h3>
+          <p class="feature-card__desc" data-i18n="mantrame_f2_desc">Un mot qui ressemble à ton amie ? Il part en image, par message, sur WhatsApp ou sur tes réseaux. C'est toujours toi qui appuies sur Envoyer.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🔒</div>
-          <h3 class="feature-card__title" data-i18n="mantrame_f3_title">100% privé</h3>
-          <p class="feature-card__desc" data-i18n="mantrame_f3_desc">Tes favoris et préférences restent sur ton appareil. Aucun compte requis.</p>
+          <div class="feature-card__icon">☕</div>
+          <h3 class="feature-card__title" data-i18n="mantrame_f3_title">Pour chaque moment</h3>
+          <p class="feature-card__desc" data-i18n="mantrame_f3_desc">Lundi matin, après une rupture, nuit blanche, boulot. Et des centaines de phrases sur l'amour de soi, la confiance, le calme, la gratitude et la force.</p>
         </div>
         <div class="feature-card fade-up">
-          <div class="feature-card__icon">⭐</div>
-          <h3 class="feature-card__title" data-i18n="mantrame_f4_title">Favoris &amp; historique</h3>
-          <p class="feature-card__desc" data-i18n="mantrame_f4_desc">Sauvegarde les affirmations qui te touchent et revisite tes journées passées.</p>
+          <div class="feature-card__icon">📬</div>
+          <h3 class="feature-card__title" data-i18n="mantrame_f4_title">Ta boîte</h3>
+          <p class="feature-card__desc" data-i18n="mantrame_f4_desc">Chaque mot ouvert reste dans ton calendrier, et tes favoris ne sont jamais loin.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-1">
-          <div class="feature-card__icon">🌍</div>
-          <h3 class="feature-card__title" data-i18n="mantrame_f5_title">9 langues</h3>
-          <p class="feature-card__desc" data-i18n="mantrame_f5_desc">Chaque affirmation est traduite et vérifiée dans neuf langues, avec soin.</p>
+          <div class="feature-card__icon">✏️</div>
+          <h3 class="feature-card__title" data-i18n="mantrame_f5_title">Écris les tiens</h3>
+          <p class="feature-card__desc" data-i18n="mantrame_f5_desc">Tes mots, sur le papier que tu aimes, prêts à envoyer. Ils restent sur ton téléphone.</p>
         </div>
         <div class="feature-card fade-up fade-up-delay-2">
-          <div class="feature-card__icon">🔔</div>
-          <h3 class="feature-card__title" data-i18n="mantrame_f6_title">Rappel quotidien</h3>
-          <p class="feature-card__desc" data-i18n="mantrame_f6_desc">Choisis l'heure de ton rappel matinal et commence la journée avec intention.</p>
+          <div class="feature-card__icon">⌚</div>
+          <h3 class="feature-card__title" data-i18n="mantrame_f6_title">Rappels, widgets et montre</h3>
+          <p class="feature-card__desc" data-i18n="mantrame_f6_desc">Jusqu'à trois rappels par jour et un petit widget, gratuits. Avec Premium : tous les widgets, l'écran verrouillé et l'Apple Watch.</p>
         </div>
       </div>
     </div>
@@ -447,15 +421,23 @@
       <div class="faq" style="max-width:760px;margin:2rem auto 0;">
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Comment fonctionne MantraMe ?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Une affirmation par jour, en plein écran, choisie parmi 5 thèmes : Amour de soi, Confiance, Calme, Gratitude et Force.</p>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Chaque jour, un petit mot t'attend dans son enveloppe. Tu l'ouvres, tu le gardes ou tu l'envoies. Tu choisis le ton : Doux console, Cash fait rire, Câlin réconforte.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">MantraMe est-elle disponible dans ma langue ?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Oui, chaque affirmation est traduite et vérifiée dans neuf langues.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Comment envoyer un mot à quelqu'un ?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Touche « Envoyer à quelqu'un » : le mot part en image, par message, sur WhatsApp ou sur tes réseaux. Tu peux y ajouter un prénom. L'app n'envoie jamais rien toute seule.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Puis-je recevoir un rappel quotidien ?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Oui, choisis l'heure de ton rappel matinal pour commencer la journée avec intention.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">MantraMe est-elle gratuite ?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Oui. Le mot du jour, trois autres mots par jour, l'envoi, les favoris, trois mots à toi et trois rappels sont gratuits, avec une publicité au lancement. Premium enlève les limites et la publicité.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Mes mots et mes favoris sont-ils privés ?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Oui. Il n'y a pas de compte, et ce que tu écris ou gardes reste sur ton téléphone. Nous ne le recevons jamais. Tu peux tout effacer dans les réglages.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">J'utilisais MantraMe 1 : que deviennent mes favoris ?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Ils sont gardés, avec les mêmes phrases. Le compte n'est plus nécessaire.</p>
         </details>
       </div>
       </div>
@@ -464,15 +446,23 @@
       <div class="faq" style="max-width:760px;margin:2rem auto 0;">
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">How does MantraMe work?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">One full-screen affirmation a day, from 5 themes: Self-love, Confidence, Calm, Gratitude and Strength.</p>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Every day, a little word waits for you in its envelope. You open it, keep it or send it. You choose the tone: Gentle comforts, Cheeky makes you laugh, Cuddle gives you a hug.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Is MantraMe available in my language?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, every affirmation is translated and checked in nine languages.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">How do I send a word to someone?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Choose to send it: the word goes as a picture, by message, on WhatsApp or on social media. You can add a first name. The app never sends anything by itself.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Can I get a daily reminder?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes, pick the time of your morning reminder to start the day with intention.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Is MantraMe free?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes. The word of the day, three more words a day, sending, favorites, three words of your own and three reminders are free, with one ad at launch. Premium removes the limits and the ads.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Are my words and favorites private?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Yes. There is no account, and what you write or keep stays on your phone. We never receive it. You can delete everything in the settings.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">I was using MantraMe 1: what happens to my favorites?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">They are kept, with the same phrases. The account is no longer needed.</p>
         </details>
       </div>
       </div>
@@ -481,15 +471,23 @@
       <div class="faq" style="max-width:760px;margin:2rem auto 0;">
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Cómo funciona MantraMe?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Una afirmación al día, a pantalla completa, de 5 temas: Amor propio, Confianza, Calma, Gratitud y Fuerza.</p>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Cada día, un mensajito te espera en su sobre. Lo abres, lo guardas o lo envías. Tú eliges el tono: Dulce consuela, Directo hace reír, Mimoso te abraza.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿MantraMe está disponible en mi idioma?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Sí, cada afirmación está traducida y revisada en nueve idiomas.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Cómo envío un mensaje a alguien?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Elige enviarlo: el mensaje sale como imagen, por mensaje, por WhatsApp o en tus redes. Puedes añadir un nombre. La app nunca envía nada por sí sola.</p>
         </details>
         <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
-          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Puedo recibir un recordatorio diario?</summary>
-          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Sí, elige la hora de tu recordatorio matinal para empezar el día con intención.</p>
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿MantraMe es gratis?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Sí. El mensaje del día, tres mensajes más al día, enviar, los favoritos, tres mensajes tuyos y tres avisos son gratis, con un anuncio al abrir. Premium quita los límites y los anuncios.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">¿Mis mensajes y favoritos son privados?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Sí. No hay cuenta, y lo que escribes o guardas se queda en tu teléfono. Nunca lo recibimos. Puedes borrarlo todo en los ajustes.</p>
+        </details>
+        <details class="faq-item" style="border-bottom:1px solid rgba(128,128,128,0.18);padding:1.15rem 0;">
+          <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;">Usaba MantraMe 1: ¿qué pasa con mis favoritos?</summary>
+          <p style="margin:.85rem 0 0;opacity:.82;line-height:1.65;">Se conservan, con las mismas frases. La cuenta ya no hace falta.</p>
         </details>
       </div>
       </div>
@@ -507,23 +505,39 @@
       "name": "Comment fonctionne MantraMe ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Une affirmation par jour, en plein écran, choisie parmi 5 thèmes : Amour de soi, Confiance, Calme, Gratitude et Force."
+        "text": "Chaque jour, un petit mot t'attend dans son enveloppe. Tu l'ouvres, tu le gardes ou tu l'envoies. Tu choisis le ton : Doux console, Cash fait rire, Câlin réconforte."
       }
     },
     {
       "@type": "Question",
-      "name": "MantraMe est-elle disponible dans ma langue ?",
+      "name": "Comment envoyer un mot à quelqu'un ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, chaque affirmation est traduite et vérifiée dans neuf langues."
+        "text": "Touche « Envoyer à quelqu'un » : le mot part en image, par message, sur WhatsApp ou sur tes réseaux. Tu peux y ajouter un prénom. L'app n'envoie jamais rien toute seule."
       }
     },
     {
       "@type": "Question",
-      "name": "Puis-je recevoir un rappel quotidien ?",
+      "name": "MantraMe est-elle gratuite ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, choisis l'heure de ton rappel matinal pour commencer la journée avec intention."
+        "text": "Oui. Le mot du jour, trois autres mots par jour, l'envoi, les favoris, trois mots à toi et trois rappels sont gratuits, avec une publicité au lancement. Premium enlève les limites et la publicité."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mes mots et mes favoris sont-ils privés ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Il n'y a pas de compte, et ce que tu écris ou gardes reste sur ton téléphone. Nous ne le recevons jamais. Tu peux tout effacer dans les réglages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "J'utilisais MantraMe 1 : que deviennent mes favoris ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ils sont gardés, avec les mêmes phrases. Le compte n'est plus nécessaire."
       }
     }
   ]
@@ -597,7 +611,7 @@
     </div>
   </footer>
 
-  <script src="../js/i18n.js?v=ffb93d00"></script>
+  <script src="../js/i18n.js?v=fc7ccfeb"></script>
   <script src="../js/main.js?v=b0ea66a4"></script>
 </body>
 </html>
