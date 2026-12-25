@@ -83,7 +83,10 @@ def handmade():
             root = "/" if l == "fr" else f"/{l}/"
             chips = "\n".join(f'        <a href="{root}{a["slug"]}/"><img src="/assets/{a["slug"]}/icon-192.png" alt="" loading="lazy">{html.escape(a["name"])}</a>'
                               for a in (GAMES + OTHERS + APPS if app in GAMES else APPS + GAMES) if a["slug"] != app["slug"])
-            b = (f'{START}\n  <section class="app-crosslinks">\n    <div class="container">\n      <h2 class="app-crosslinks__title">{LABEL["others"][l]}</h2>\n'
+            guide = next((g for g in GUIDES if g["app"] == app["slug"]), None)
+            link = (f'      <a class="app-crosslinks__guide" href="/guides/{l}/{guide["slug"][l]}/">{html.escape(LABEL["guide"][l].format(app=app["name"]))} →</a>\n'
+                    if guide else "")
+            b = (f'{START}\n  <section class="app-crosslinks">\n    <div class="container">\n{link}      <h2 class="app-crosslinks__title">{LABEL["others"][l]}</h2>\n'
                  f'      <div class="app-crosslinks__list">\n{chips}\n      </div>\n    </div>\n  </section>\n  {END}')
             if START in page:
                 page = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: b, page, flags=re.S)

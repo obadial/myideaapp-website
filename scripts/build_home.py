@@ -147,7 +147,7 @@ def doors():
     path = SITE / "data/instagram.json"
     data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"accounts": {}}
     last = IG.latest_per_account(data, 1)
-    icons = "".join(f'<img src="assets/{a["slug"]}/icon-192.png" alt="" width="44" height="44" loading="lazy">' for a in APPS[:4] + GAMES[:5])
+    icons = "".join(f'<img src="assets/{a["slug"]}/icon-192.png" alt="" width="44" height="44" loading="lazy">' for a in APPS[:4] + GAMES[:4])
 
     def r(l):
         guides = "".join(f'<span>{e(g["title"][l])}</span>' for g in GUIDES[:2])

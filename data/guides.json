@@ -1,358 +1,2673 @@
 {
-  "_meta": {
-    "checked": "2026-10-11",
-    "rule": "Chaque fait sur un concurrent doit être couvert par une source officielle listée dans `sources`. Pas de prix de concurrent (variables selon le pays) : on décrit le modèle (gratuit, abonnement, achat unique)."
+ "_meta": {
+  "checked": "2026-10-11",
+  "rule": "Chaque fait sur un concurrent doit être couvert par une source officielle listée dans `sources`. Pas de prix de concurrent (variables selon le pays) : on décrit le modèle (gratuit, abonnement, achat unique)."
+ },
+ "hub": {
+  "desc": {
+   "fr": "Des comparatifs honnêtes entre nos apps et les plus connues : prix, compte obligatoire, données. Et quand une autre app te conviendra mieux.",
+   "en": "Honest comparisons between our apps and the best-known ones: price, account, where your data goes. And when another app suits you better.",
+   "es": "Comparativas honestas entre nuestras apps y las más conocidas: precio, cuenta, datos. Y cuándo otra app te conviene más."
   },
-  "hub": {
-    "desc": {"fr": "Des comparatifs honnêtes entre nos apps et les plus connues : prix, compte obligatoire, données. Et quand une autre app te conviendra mieux.", "en": "Honest comparisons between our apps and the best-known ones: price, account, where your data goes. And when another app suits you better.", "es": "Comparativas honestas entre nuestras apps y las más conocidas: precio, cuenta, datos. Y cuándo otra app te conviene más."},
-    "title": {"fr": "Guides : bien choisir son app", "en": "Guides: choosing the right app", "es": "Guías: elegir bien tu app"},
-    "intro": {
-      "fr": "Des comparatifs honnêtes entre nos apps et les plus connues de leur catégorie : prix, compte obligatoire, où vont tes données. Quand une autre app te conviendra mieux, on le dit.",
-      "en": "Honest comparisons between our apps and the best-known ones in each category: price, whether an account is required, where your data goes. When another app suits you better, we say so.",
-      "es": "Comparativas honestas entre nuestras apps y las más conocidas de cada categoría: precio, si hace falta cuenta y adónde van tus datos. Cuando otra app te conviene más, lo decimos."
+  "title": {
+   "fr": "Guides : bien choisir son app",
+   "en": "Guides: choosing the right app",
+   "es": "Guías: elegir bien tu app"
+  },
+  "intro": {
+   "fr": "Des comparatifs honnêtes entre nos apps et les plus connues de leur catégorie : prix, compte obligatoire, où vont tes données. Quand une autre app te conviendra mieux, on le dit.",
+   "en": "Honest comparisons between our apps and the best-known ones in each category: price, whether an account is required, where your data goes. When another app suits you better, we say so.",
+   "es": "Comparativas honestas entre nuestras apps y las más conocidas de cada categoría: precio, si hace falta cuenta y adónde van tus datos. Cuando otra app te conviene más, lo decimos."
+  }
+ },
+ "ui": {
+  "short_answer": {
+   "fr": "La réponse courte",
+   "en": "The short answer",
+   "es": "La respuesta corta"
+  },
+  "comparison": {
+   "fr": "Comparatif",
+   "en": "Comparison",
+   "es": "Comparativa"
+  },
+  "why": {
+   "fr": "Pourquoi choisir {app}",
+   "en": "Why choose {app}",
+   "es": "Por qué elegir {app}"
+  },
+  "when_other": {
+   "fr": "Quand choisir une autre app",
+   "en": "When another app is a better fit",
+   "es": "Cuándo elegir otra app"
+  },
+  "faq": {
+   "fr": "Questions fréquentes",
+   "en": "Frequently asked questions",
+   "es": "Preguntas frecuentes"
+  },
+  "sources": {
+   "fr": "Sources",
+   "en": "Sources",
+   "es": "Fuentes"
+  },
+  "checked": {
+   "fr": "Informations vérifiées le {d}. Les offres des autres apps peuvent évoluer : vérifie leur fiche avant de t'abonner.",
+   "en": "Information checked on {d}. Other apps' offers may change: check their store listing before subscribing.",
+   "es": "Información verificada el {d}. Las ofertas de otras apps pueden cambiar: revisa su ficha antes de suscribirte."
+  },
+  "cta": {
+   "fr": "Télécharger {app} sur l'App Store",
+   "en": "Get {app} on the App Store",
+   "es": "Descargar {app} en la App Store"
+  },
+  "more": {
+   "fr": "Tout savoir sur {app}",
+   "en": "All about {app}",
+   "es": "Todo sobre {app}"
+  },
+  "criterion": {
+   "fr": "Critère",
+   "en": "Criterion",
+   "es": "Criterio"
+  },
+  "guides": {
+   "fr": "Guides",
+   "en": "Guides",
+   "es": "Guías"
+  },
+  "home": {
+   "fr": "Accueil",
+   "en": "Home",
+   "es": "Inicio"
+  },
+  "other_langs": {
+   "fr": "Lire en",
+   "en": "Read in",
+   "es": "Leer en"
+  },
+  "by": {
+   "fr": "Par le studio MyIdeApp, éditeur de {app}. Comparatif rédigé à partir des pages officielles de chaque app.",
+   "en": "By MyIdeApp, the studio behind {app}. Comparison based on each app's official pages.",
+   "es": "Por MyIdeApp, el estudio que crea {app}. Comparativa basada en las páginas oficiales de cada app."
+  }
+ },
+ "guides": [
+  {
+   "id": "running",
+   "app": "runfree",
+   "slug": {
+    "fr": "app-course-sans-reseau-social",
+    "en": "running-app-without-social-network",
+    "es": "app-correr-sin-red-social"
+   },
+   "title": {
+    "fr": "App de course sans réseau social : RunFree, Strava ou Nike Run Club ?",
+    "en": "A running app without the social network: RunFree, Strava or Nike Run Club?",
+    "es": "App para correr sin red social: ¿RunFree, Strava o Nike Run Club?"
+   },
+   "seo_title": {
+    "fr": "RunFree vs Strava vs Nike Run Club : courir sans réseau",
+    "en": "RunFree vs Strava vs Nike Run Club: no social feed",
+    "es": "RunFree vs Strava vs Nike Run Club: correr sin red social"
+   },
+   "description": {
+    "fr": "Comparatif honnête pour suivre ses courses au GPS sans fil d'actualité ni classement : prix, compte obligatoire, données.",
+    "en": "An honest comparison for tracking runs with GPS without a feed or leaderboards: price, account, data.",
+    "es": "Comparativa honesta para registrar tus carreras con GPS sin muro ni clasificaciones: precio, cuenta, datos."
+   },
+   "answer": {
+    "fr": "Si tu veux suivre tes courses au GPS sans fil d'actualité, sans abonnés ni classements, RunFree garde tout sur ton iPhone et ne demande aucun compte. Strava est le bon choix si la dimension sociale te motive (abonnés, kudos, segments). Nike Run Club est gratuit et propose des séances guidées, mais il faut un compte Nike.",
+    "en": "If you want GPS run tracking with no feed, followers or leaderboards, RunFree keeps everything on your iPhone and needs no account. Strava is the right pick if the social side motivates you (followers, kudos, segments). Nike Run Club is free and offers guided runs, but requires a Nike account.",
+    "es": "Si quieres registrar tus carreras con GPS sin muro, seguidores ni clasificaciones, RunFree lo guarda todo en tu iPhone y no pide cuenta. Strava es la mejor opción si te motiva lo social (seguidores, kudos, segmentos). Nike Run Club es gratis y ofrece carreras guiadas, pero necesita una cuenta Nike."
+   },
+   "competitors": [
+    "Strava",
+    "Nike Run Club"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit, abonnement payant pour les fonctions avancées",
+       "en": "Free, paid subscription for advanced features",
+       "es": "Gratis, suscripción de pago para funciones avanzadas"
+      },
+      {
+       "fr": "Gratuit",
+       "en": "Free",
+       "es": "Gratis"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Compte obligatoire",
+      "en": "Account required",
+      "es": "Cuenta obligatoria"
+     },
+     "ours": {
+      "fr": "Non",
+      "en": "No",
+      "es": "No"
+     },
+     "them": [
+      {
+       "fr": "Oui",
+       "en": "Yes",
+       "es": "Sí"
+      },
+      {
+       "fr": "Oui (compte membre Nike)",
+       "en": "Yes (Nike member account)",
+       "es": "Sí (cuenta de miembro Nike)"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Où vont tes courses",
+      "en": "Where your runs go",
+      "es": "Adónde van tus carreras"
+     },
+     "ours": {
+      "fr": "Uniquement sur ton iPhone",
+      "en": "Only on your iPhone",
+      "es": "Solo en tu iPhone"
+     },
+     "them": [
+      {
+       "fr": "Sur ton profil Strava, visibles par tous, tes abonnés ou toi seul selon tes réglages",
+       "en": "On your Strava profile, visible to everyone, your followers or only you depending on your settings",
+       "es": "En tu perfil de Strava, visibles para todos, tus seguidores o solo tú según tu configuración"
+      },
+      {
+       "fr": "Sur ton compte Nike",
+       "en": "On your Nike account",
+       "es": "En tu cuenta Nike"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Dimension sociale",
+      "en": "Social features",
+      "es": "Parte social"
+     },
+     "ours": {
+      "fr": "Aucune : ni fil, ni abonnés, ni classement",
+      "en": "None: no feed, followers or leaderboards",
+      "es": "Ninguna: sin muro, seguidores ni clasificaciones"
+     },
+     "them": [
+      {
+       "fr": "Centrale : abonnés, kudos, clubs, segments et classements",
+       "en": "Core: followers, kudos, clubs, segments and leaderboards",
+       "es": "Central: seguidores, kudos, clubes, segmentos y clasificaciones"
+      },
+      {
+       "fr": "Communauté et défis Nike",
+       "en": "Nike community and challenges",
+       "es": "Comunidad y retos de Nike"
+      }
+     ]
     }
-  },
-  "ui": {
-    "short_answer": {"fr": "La réponse courte", "en": "The short answer", "es": "La respuesta corta"},
-    "comparison": {"fr": "Comparatif", "en": "Comparison", "es": "Comparativa"},
-    "why": {"fr": "Pourquoi choisir {app}", "en": "Why choose {app}", "es": "Por qué elegir {app}"},
-    "when_other": {"fr": "Quand choisir une autre app", "en": "When another app is a better fit", "es": "Cuándo elegir otra app"},
-    "faq": {"fr": "Questions fréquentes", "en": "Frequently asked questions", "es": "Preguntas frecuentes"},
-    "sources": {"fr": "Sources", "en": "Sources", "es": "Fuentes"},
-    "checked": {"fr": "Informations vérifiées le {d}. Les offres des autres apps peuvent évoluer : vérifie leur fiche avant de t'abonner.", "en": "Information checked on {d}. Other apps' offers may change: check their store listing before subscribing.", "es": "Información verificada el {d}. Las ofertas de otras apps pueden cambiar: revisa su ficha antes de suscribirte."},
-    "cta": {"fr": "Télécharger {app} sur l'App Store", "en": "Get {app} on the App Store", "es": "Descargar {app} en la App Store"},
-    "more": {"fr": "Tout savoir sur {app}", "en": "All about {app}", "es": "Todo sobre {app}"},
-    "criterion": {"fr": "Critère", "en": "Criterion", "es": "Criterio"},
-    "guides": {"fr": "Guides", "en": "Guides", "es": "Guías"},
-    "home": {"fr": "Accueil", "en": "Home", "es": "Inicio"},
-    "other_langs": {"fr": "Lire en", "en": "Read in", "es": "Leer en"},
-    "by": {"fr": "Par le studio MyIdeApp, éditeur de {app}. Comparatif rédigé à partir des pages officielles de chaque app.", "en": "By MyIdeApp, the studio behind {app}. Comparison based on each app's official pages.", "es": "Por MyIdeApp, el estudio que crea {app}. Comparativa basada en las páginas oficiales de cada app."}
-  },
-  "guides": [
+   ],
+   "why": {
+    "fr": [
+     "Aucun compte à créer : tu ouvres l'app et tu cours.",
+     "Tes parcours ne quittent jamais ton téléphone, il n'y a donc rien à rendre privé.",
+     "Gratuit pour le suivi GPS, les annonces vocales, l'historique et un plan 5 km de 8 semaines.",
+     "Premium (3,99 €/mois ou 19,99 €/an) pour les plans jusqu'au marathon, le plan sur mesure et les temps au kilomètre."
+    ],
+    "en": [
+     "No account to create: open the app and run.",
+     "Your routes never leave your phone, so there is nothing to make private.",
+     "Free for GPS tracking, voice announcements, history and an 8-week 5k plan.",
+     "Premium ($3.99/month or $17.99/year) adds plans up to the marathon, a custom plan builder and per-kilometre splits."
+    ],
+    "es": [
+     "Sin cuenta: abres la app y corres.",
+     "Tus recorridos nunca salen de tu teléfono, así que no hay nada que ocultar.",
+     "Gratis para el GPS, los avisos de voz, el historial y un plan de 5 km de 8 semanas.",
+     "Premium (3,99 €/mes o 19,99 €/año) añade planes hasta el maratón, plan a medida y tiempos por kilómetro."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis Strava si la communauté te pousse à sortir courir : suivre tes amis, comparer tes temps sur des segments et rejoindre des clubs, c'est précisément ce que RunFree ne fait pas. Choisis Nike Run Club si tu veux des séances guidées gratuites et que créer un compte Nike ne te dérange pas.",
+    "en": "Pick Strava if the community is what gets you out the door: following friends, comparing segment times and joining clubs is exactly what RunFree does not do. Pick Nike Run Club if you want free guided runs and don't mind creating a Nike account.",
+    "es": "Elige Strava si la comunidad es lo que te hace salir a correr: seguir a amigos, comparar tiempos en segmentos y unirte a clubes es justo lo que RunFree no hace. Elige Nike Run Club si quieres carreras guiadas gratis y no te importa crear una cuenta Nike."
+   },
+   "faq": [
     {
-      "id": "running", "app": "runfree",
-      "slug": {"fr": "app-course-sans-reseau-social", "en": "running-app-without-social-network", "es": "app-correr-sin-red-social"},
-      "title": {"fr": "App de course sans réseau social : RunFree, Strava ou Nike Run Club ?", "en": "A running app without the social network: RunFree, Strava or Nike Run Club?", "es": "App para correr sin red social: ¿RunFree, Strava o Nike Run Club?"},
-      "seo_title": {"fr": "RunFree vs Strava vs Nike Run Club : courir sans réseau", "en": "RunFree vs Strava vs Nike Run Club: no social feed", "es": "RunFree vs Strava vs Nike Run Club: correr sin red social"},
-      "description": {"fr": "Comparatif honnête pour suivre ses courses au GPS sans fil d'actualité ni classement : prix, compte obligatoire, données.", "en": "An honest comparison for tracking runs with GPS without a feed or leaderboards: price, account, data.", "es": "Comparativa honesta para registrar tus carreras con GPS sin muro ni clasificaciones: precio, cuenta, datos."},
-      "answer": {
-        "fr": "Si tu veux suivre tes courses au GPS sans fil d'actualité, sans abonnés ni classements, RunFree garde tout sur ton iPhone et ne demande aucun compte. Strava est le bon choix si la dimension sociale te motive (abonnés, kudos, segments). Nike Run Club est gratuit et propose des séances guidées, mais il faut un compte Nike.",
-        "en": "If you want GPS run tracking with no feed, followers or leaderboards, RunFree keeps everything on your iPhone and needs no account. Strava is the right pick if the social side motivates you (followers, kudos, segments). Nike Run Club is free and offers guided runs, but requires a Nike account.",
-        "es": "Si quieres registrar tus carreras con GPS sin muro, seguidores ni clasificaciones, RunFree lo guarda todo en tu iPhone y no pide cuenta. Strava es la mejor opción si te motiva lo social (seguidores, kudos, segmentos). Nike Run Club es gratis y ofrece carreras guiadas, pero necesita una cuenta Nike."
-      },
-      "competitors": ["Strava", "Nike Run Club"],
-      "rows": [
-        {"label": {"fr": "Prix", "en": "Price", "es": "Precio"},
-         "ours": "__PRICE__",
-         "them": [
-           {"fr": "Gratuit, abonnement payant pour les fonctions avancées", "en": "Free, paid subscription for advanced features", "es": "Gratis, suscripción de pago para funciones avanzadas"},
-           {"fr": "Gratuit", "en": "Free", "es": "Gratis"}]},
-        {"label": {"fr": "Compte obligatoire", "en": "Account required", "es": "Cuenta obligatoria"},
-         "ours": {"fr": "Non", "en": "No", "es": "No"},
-         "them": [
-           {"fr": "Oui", "en": "Yes", "es": "Sí"},
-           {"fr": "Oui (compte membre Nike)", "en": "Yes (Nike member account)", "es": "Sí (cuenta de miembro Nike)"}]},
-        {"label": {"fr": "Où vont tes courses", "en": "Where your runs go", "es": "Adónde van tus carreras"},
-         "ours": {"fr": "Uniquement sur ton iPhone", "en": "Only on your iPhone", "es": "Solo en tu iPhone"},
-         "them": [
-           {"fr": "Sur ton profil Strava, visibles par tous, tes abonnés ou toi seul selon tes réglages", "en": "On your Strava profile, visible to everyone, your followers or only you depending on your settings", "es": "En tu perfil de Strava, visibles para todos, tus seguidores o solo tú según tu configuración"},
-           {"fr": "Sur ton compte Nike", "en": "On your Nike account", "es": "En tu cuenta Nike"}]},
-        {"label": {"fr": "Dimension sociale", "en": "Social features", "es": "Parte social"},
-         "ours": {"fr": "Aucune : ni fil, ni abonnés, ni classement", "en": "None: no feed, followers or leaderboards", "es": "Ninguna: sin muro, seguidores ni clasificaciones"},
-         "them": [
-           {"fr": "Centrale : abonnés, kudos, clubs, segments et classements", "en": "Core: followers, kudos, clubs, segments and leaderboards", "es": "Central: seguidores, kudos, clubes, segmentos y clasificaciones"},
-           {"fr": "Communauté et défis Nike", "en": "Nike community and challenges", "es": "Comunidad y retos de Nike"}]}
-      ],
-      "why": {
-        "fr": ["Aucun compte à créer : tu ouvres l'app et tu cours.", "Tes parcours ne quittent jamais ton téléphone, il n'y a donc rien à rendre privé.", "Gratuit pour le suivi GPS, les annonces vocales, l'historique et un plan 5 km de 8 semaines.", "Premium (3,99 €/mois ou 19,99 €/an) pour les plans jusqu'au marathon, le plan sur mesure et les temps au kilomètre."],
-        "en": ["No account to create: open the app and run.", "Your routes never leave your phone, so there is nothing to make private.", "Free for GPS tracking, voice announcements, history and an 8-week 5k plan.", "Premium ($3.99/month or $17.99/year) adds plans up to the marathon, a custom plan builder and per-kilometre splits."],
-        "es": ["Sin cuenta: abres la app y corres.", "Tus recorridos nunca salen de tu teléfono, así que no hay nada que ocultar.", "Gratis para el GPS, los avisos de voz, el historial y un plan de 5 km de 8 semanas.", "Premium (3,99 €/mes o 19,99 €/año) añade planes hasta el maratón, plan a medida y tiempos por kilómetro."]
-      },
-      "when_other": {
-        "fr": "Choisis Strava si la communauté te pousse à sortir courir : suivre tes amis, comparer tes temps sur des segments et rejoindre des clubs, c'est précisément ce que RunFree ne fait pas. Choisis Nike Run Club si tu veux des séances guidées gratuites et que créer un compte Nike ne te dérange pas.",
-        "en": "Pick Strava if the community is what gets you out the door: following friends, comparing segment times and joining clubs is exactly what RunFree does not do. Pick Nike Run Club if you want free guided runs and don't mind creating a Nike account.",
-        "es": "Elige Strava si la comunidad es lo que te hace salir a correr: seguir a amigos, comparar tiempos en segmentos y unirte a clubes es justo lo que RunFree no hace. Elige Nike Run Club si quieres carreras guiadas gratis y no te importa crear una cuenta Nike."
-      },
-      "faq": [
-        {"q": {"fr": "RunFree fonctionne-t-elle sans internet ?", "en": "Does RunFree work without internet?", "es": "¿Funciona RunFree sin internet?"},
-         "a": {"fr": "Oui. Le GPS, l'historique et les plans d'entraînement fonctionnent entièrement hors ligne.", "en": "Yes. GPS, history and training plans work fully offline.", "es": "Sí. El GPS, el historial y los planes funcionan totalmente sin conexión."}},
-        {"q": {"fr": "Peut-on utiliser RunFree sans créer de compte ?", "en": "Can I use RunFree without an account?", "es": "¿Se puede usar RunFree sin cuenta?"},
-         "a": {"fr": "Oui, aucun compte n'est nécessaire pour commencer à courir.", "en": "Yes, no account is needed to start running.", "es": "Sí, no hace falta ninguna cuenta para empezar a correr."}},
-        {"q": {"fr": "RunFree est-elle disponible sur Android ?", "en": "Is RunFree available on Android?", "es": "¿Está RunFree en Android?"},
-         "a": {"fr": "Pas encore : RunFree est disponible sur iPhone, la version Android arrive bientôt.", "en": "Not yet: RunFree is on iPhone, the Android version is coming soon.", "es": "Todavía no: RunFree está en iPhone y la versión Android llegará pronto."}}
-      ],
-      "sources": [
-        {"label": "Strava — Activity privacy controls", "url": "https://support.strava.com/hc/en-us/articles/216919377"},
-        {"label": "Nike — Free running and training apps (Nike membership)", "url": "https://www.nike.com/membership/free-running-training-apps"}
-      ]
+     "q": {
+      "fr": "RunFree fonctionne-t-elle sans internet ?",
+      "en": "Does RunFree work without internet?",
+      "es": "¿Funciona RunFree sin internet?"
+     },
+     "a": {
+      "fr": "Oui. Le GPS, l'historique et les plans d'entraînement fonctionnent entièrement hors ligne.",
+      "en": "Yes. GPS, history and training plans work fully offline.",
+      "es": "Sí. El GPS, el historial y los planes funcionan totalmente sin conexión."
+     }
     },
     {
-      "id": "period", "app": "rhythm",
-      "slug": {"fr": "suivre-son-cycle-sans-partager-ses-donnees", "en": "track-your-period-without-sharing-data", "es": "seguir-tu-ciclo-sin-compartir-datos"},
-      "title": {"fr": "Suivre son cycle sans partager ses données : Rhythm, Flo ou Clue ?", "en": "Track your period without sharing your data: Rhythm, Flo or Clue?", "es": "Seguir tu ciclo sin compartir tus datos: ¿Rhythm, Flo o Clue?"},
-      "seo_title": {"fr": "Rhythm vs Flo vs Clue : suivre son cycle en privé", "en": "Rhythm vs Flo vs Clue: track your period privately", "es": "Rhythm vs Flo vs Clue: seguir tu ciclo en privado"},
-      "description": {"fr": "Où vont tes données de cycle selon l'app : comparatif factuel de Rhythm, Flo et Clue (compte, stockage, prix).", "en": "Where your cycle data goes in each app: a factual comparison of Rhythm, Flo and Clue (account, storage, price).", "es": "Adónde van tus datos del ciclo en cada app: comparativa de Rhythm, Flo y Clue (cuenta, almacenamiento, precio)."},
-      "answer": {
-        "fr": "Rhythm stocke ton cycle uniquement sur ton téléphone, sans compte : aucune donnée ne part sur un serveur. Flo envoie tes données sur ses serveurs, mais propose un mode anonyme gratuit qui empêche de les relier à ton identité. Clue les stocke sur des serveurs situés dans l'Union européenne si tu crées un compte, sinon elles restent sur l'appareil sans sauvegarde.",
-        "en": "Rhythm stores your cycle only on your phone, with no account: no data goes to a server. Flo sends your data to its servers but offers a free anonymous mode that prevents linking it to your identity. Clue stores it on EU-based servers if you create an account; otherwise it stays on the device without backup.",
-        "es": "Rhythm guarda tu ciclo solo en tu teléfono, sin cuenta: ningún dato va a un servidor. Flo envía tus datos a sus servidores, pero ofrece un modo anónimo gratuito que impide vincularlos a tu identidad. Clue los guarda en servidores de la Unión Europea si creas una cuenta; si no, se quedan en el dispositivo sin copia de seguridad."
-      },
-      "competitors": ["Flo", "Clue"],
-      "rows": [
-        {"label": {"fr": "Prix", "en": "Price", "es": "Precio"},
-         "ours": "__PRICE__",
-         "them": [
-           {"fr": "Gratuit, abonnement Premium", "en": "Free, Premium subscription", "es": "Gratis, suscripción Premium"},
-           {"fr": "Gratuit, abonnement Clue Plus", "en": "Free, Clue Plus subscription", "es": "Gratis, suscripción Clue Plus"}]},
-        {"label": {"fr": "Compte", "en": "Account", "es": "Cuenta"},
-         "ours": {"fr": "Aucun compte nécessaire", "en": "No account needed", "es": "Sin cuenta"},
-         "them": [
-           {"fr": "Mode anonyme possible, sans nom ni e-mail", "en": "Anonymous mode available, no name or email", "es": "Modo anónimo disponible, sin nombre ni correo"},
-           {"fr": "Facultatif", "en": "Optional", "es": "Opcional"}]},
-        {"label": {"fr": "Où sont stockées tes données", "en": "Where your data is stored", "es": "Dónde se guardan tus datos"},
-         "ours": {"fr": "Uniquement sur ton téléphone", "en": "Only on your phone", "es": "Solo en tu teléfono"},
-         "them": [
-           {"fr": "Sur les serveurs de Flo (non reliées à ton identité en mode anonyme)", "en": "On Flo's servers (not linked to your identity in anonymous mode)", "es": "En los servidores de Flo (no vinculados a tu identidad en modo anónimo)"},
-           {"fr": "Serveurs dans l'UE avec un compte, sinon sur l'appareil", "en": "EU-based servers with an account, otherwise on the device", "es": "Servidores en la UE con cuenta; si no, en el dispositivo"}]},
-        {"label": {"fr": "Si tu changes de téléphone", "en": "If you change phones", "es": "Si cambias de teléfono"},
-         "ours": {"fr": "Tes données suivent la sauvegarde de ton iPhone", "en": "Your data follows your iPhone backup", "es": "Tus datos siguen la copia de seguridad de tu iPhone"},
-         "them": [
-           {"fr": "Récupérables avec un compte, perdues en mode anonyme", "en": "Recoverable with an account, lost in anonymous mode", "es": "Recuperables con cuenta, se pierden en modo anónimo"},
-           {"fr": "Récupérables avec un compte, perdues sans compte", "en": "Recoverable with an account, lost without one", "es": "Recuperables con cuenta, se pierden sin ella"}]}
-      ],
-      "why": {
-        "fr": ["Rien ne quitte ton téléphone : pas de serveur, pas de compte, rien à pirater ni à réclamer.", "Prédiction des règles et de l'ovulation, 4 phases du cycle, symptômes, humeur, rappels de pilule : gratuit.", "Widget, export vers ton calendrier, synchronisation avec Apple Santé.", "Premium (3,99 €/mois ou 29,99 €/an) pour les analyses par phase et l'export PDF pour ton médecin."],
-        "en": ["Nothing leaves your phone: no server, no account, nothing to hack or request.", "Period and ovulation predictions, 4 cycle phases, symptoms, mood, pill reminders: free.", "Widget, calendar export, Apple Health sync.", "Premium ($3.99/month or $24.99/year) adds insights by phase and a PDF export for your doctor."],
-        "es": ["Nada sale de tu teléfono: sin servidor, sin cuenta, nada que hackear ni reclamar.", "Predicción de regla y ovulación, 4 fases, síntomas, ánimo, recordatorios de la píldora: gratis.", "Widget, exportación al calendario, sincronización con Apple Salud.", "Premium (3,99 €/mes o 29,99 €/año) añade análisis por fase y exportación PDF para tu médico."]
-      },
-      "when_other": {
-        "fr": "Flo et Clue ont des années de contenus santé et une très large communauté. Si tu veux retrouver ton historique sur un nouvel appareil sans dépendre de la sauvegarde de ton iPhone, un compte Clue (serveurs européens) est une solution solide. Si tu veux les contenus de Flo sans être identifiable, active son mode anonyme.",
-        "en": "Flo and Clue have years of health content and a very large community. If you want your history on a new device without relying on your iPhone backup, a Clue account (EU servers) is a solid option. If you want Flo's content without being identifiable, turn on its anonymous mode.",
-        "es": "Flo y Clue tienen años de contenido de salud y una comunidad muy grande. Si quieres recuperar tu historial en otro dispositivo sin depender de la copia del iPhone, una cuenta de Clue (servidores europeos) es una buena opción. Si quieres el contenido de Flo sin ser identificable, activa su modo anónimo."
-      },
-      "faq": [
-        {"q": {"fr": "Rhythm envoie-t-elle mes données de cycle quelque part ?", "en": "Does Rhythm send my cycle data anywhere?", "es": "¿Envía Rhythm mis datos del ciclo a algún sitio?"},
-         "a": {"fr": "Non. Tout est stocké sur ton appareil ; tu peux utiliser Rhythm sans créer de compte.", "en": "No. Everything is stored on your device; you can use Rhythm without an account.", "es": "No. Todo se guarda en tu dispositivo; puedes usar Rhythm sin cuenta."}},
-        {"q": {"fr": "Rhythm prédit-elle l'ovulation ?", "en": "Does Rhythm predict ovulation?", "es": "¿Predice Rhythm la ovulación?"},
-         "a": {"fr": "Oui, à partir de tes propres données : prochaines règles, fenêtre d'ovulation et les 4 phases du cycle. Ce n'est pas un moyen de contraception.", "en": "Yes, from your own data: next period, ovulation window and the 4 cycle phases. It is not a method of contraception.", "es": "Sí, a partir de tus propios datos: próxima regla, ventana de ovulación y las 4 fases. No es un método anticonceptivo."}},
-        {"q": {"fr": "Combien coûte Rhythm ?", "en": "How much does Rhythm cost?", "es": "¿Cuánto cuesta Rhythm?"},
-         "a": {"fr": "Le téléchargement et le suivi sont gratuits. Premium coûte 3,99 €/mois ou 29,99 €/an en France.", "en": "Download and tracking are free. Premium costs $3.99/month or $24.99/year in the US.", "es": "La descarga y el seguimiento son gratis. Premium cuesta 3,99 €/mes o 29,99 €/año en Europa."}}
-      ],
-      "sources": [
-        {"label": "Flo — Anonymous Mode", "url": "https://flo.health/anonymous-mode"},
-        {"label": "Clue — Create a Clue account (data storage)", "url": "https://helloclue.com/articles/about-clue/want-personalized-insights-about-your-cycle-create-clue-account"}
-      ]
+     "q": {
+      "fr": "Peut-on utiliser RunFree sans créer de compte ?",
+      "en": "Can I use RunFree without an account?",
+      "es": "¿Se puede usar RunFree sin cuenta?"
+     },
+     "a": {
+      "fr": "Oui, aucun compte n'est nécessaire pour commencer à courir.",
+      "en": "Yes, no account is needed to start running.",
+      "es": "Sí, no hace falta ninguna cuenta para empezar a correr."
+     }
     },
     {
-      "id": "recipes", "app": "myfoodbook",
-      "slug": {"fr": "app-recettes-hors-ligne", "en": "offline-recipe-app", "es": "app-recetas-sin-conexion"},
-      "title": {"fr": "Quelle app pour garder ses recettes hors ligne ? MyFoodBook, Paprika ou Notes", "en": "Which app to keep your recipes offline? MyFoodBook, Paprika or Apple Notes", "es": "¿Qué app para guardar tus recetas sin conexión? MyFoodBook, Paprika o Notas"},
-      "seo_title": {"fr": "MyFoodBook vs Paprika vs Notes : recettes hors ligne", "en": "MyFoodBook vs Paprika vs Notes: offline recipes", "es": "MyFoodBook vs Paprika vs Notas: recetas sin conexión"},
-      "description": {"fr": "Carnet de recettes sur iPhone sans connexion : comparatif de MyFoodBook, Paprika et Notes (prix, compte, fonctions).", "en": "An offline recipe book on iPhone: MyFoodBook vs Paprika vs Apple Notes (price, account, features).", "es": "Recetario sin conexión en iPhone: MyFoodBook, Paprika y Notas (precio, cuenta, funciones)."},
-      "answer": {
-        "fr": "MyFoodBook est un carnet de recettes gratuit et sans compte : tu écris tes recettes ou tu les importes avec leur lien, et elles restent disponibles hors ligne. Paprika, en achat unique, va plus loin si tu veux planifier tes repas ou synchroniser plusieurs appareils. Notes d'Apple suffit si tu veux juste noter quelques recettes en texte libre.",
-        "en": "MyFoodBook is a free recipe keeper with no account: write your recipes or import them from their link, and they stay available offline. Paprika, a one-time purchase, goes further if you want to plan meals or sync several devices. Apple Notes is enough if you just jot down a few recipes as free text.",
-        "es": "MyFoodBook es un recetario gratuito y sin cuenta: escribes tus recetas o las importas con su enlace, y quedan disponibles sin conexión. Paprika, de pago único, va más allá si quieres planificar comidas o sincronizar varios dispositivos. Notas de Apple basta si solo apuntas algunas recetas en texto libre."
-      },
-      "competitors": ["Paprika", "Apple Notes"],
-      "competitor_names": {"Apple Notes": {"fr": "Notes (Apple)", "en": "Apple Notes", "es": "Notas (Apple)"}},
-      "rows": [
-        {"label": {"fr": "Prix", "en": "Price", "es": "Precio"},
-         "ours": {"fr": "Gratuit ; Premium ou packs de recettes en option", "en": "Free; optional Premium or recipe packs", "es": "Gratis; Premium o packs de recetas opcionales"},
-         "them": [
-           {"fr": "Achat unique, à payer sur chaque plateforme", "en": "One-time purchase, paid separately per platform", "es": "Pago único, por cada plataforma"},
-           {"fr": "Gratuit, inclus dans iOS", "en": "Free, built into iOS", "es": "Gratis, incluido en iOS"}]},
-        {"label": {"fr": "Compte", "en": "Account", "es": "Cuenta"},
-         "ours": {"fr": "Aucun", "en": "None", "es": "Ninguna"},
-         "them": [
-           {"fr": "Facultatif (synchronisation Paprika Cloud gratuite)", "en": "Optional (free Paprika Cloud Sync)", "es": "Opcional (sincronización Paprika Cloud gratuita)"},
-           {"fr": "Compte Apple pour synchroniser via iCloud", "en": "Apple Account to sync via iCloud", "es": "Cuenta de Apple para sincronizar por iCloud"}]},
-        {"label": {"fr": "Fonctions recettes", "en": "Recipe features", "es": "Funciones de recetas"},
-         "ours": {"fr": "Import par lien, liste de courses, mode cuisine, portions ajustables, tags, favoris, recherche", "en": "Import from a link, shopping list, cooking mode, adjustable servings, tags, favorites, search", "es": "Importación con enlace, lista de la compra, modo cocina, raciones ajustables, etiquetas, favoritos, búsqueda"},
-         "them": [
-           {"fr": "Import depuis le web, listes de courses, planning des repas", "en": "Web import, grocery lists, meal planning", "es": "Importación web, listas de la compra, planificación de comidas"},
-           {"fr": "Texte libre, sans structure de recette", "en": "Free text, no recipe structure", "es": "Texto libre, sin estructura de receta"}]}
-      ],
-      "why": {
-        "fr": ["Gratuit : ton carnet, l'import par lien, la liste de courses et le mode cuisine.", "Tes recettes restent sur ton iPhone, même sans connexion en cuisine.", "Photos de tes plats prises depuis l'app, tags libres (végétarien, dessert, rapide…).", "Le Premium optionnel retire la publicité et débloque toutes les recettes des cuisines du monde."],
-        "en": ["Free: your cookbook, link import, shopping list and cooking mode.", "Your recipes stay on your iPhone, even with no signal in the kitchen.", "Photos of your dishes taken in the app, free-form tags (vegan, dessert, quick…).", "The optional Premium removes ads and unlocks every world cuisine recipe."],
-        "es": ["Gratis: tu recetario, la importación con enlace, la lista de la compra y el modo cocina.", "Tus recetas se quedan en tu iPhone, incluso sin cobertura en la cocina.", "Fotos de tus platos desde la app, etiquetas libres (vegano, postre, rápido…).", "El Premium opcional quita los anuncios y desbloquea todas las recetas del mundo."]
-      },
-      "when_other": {
-        "fr": "MyFoodBook ne fait pas de planning des repas et ne synchronise pas tes recettes entre plusieurs appareils. Si c'est ce que tu cherches, Paprika est le meilleur choix, en achat unique, sans abonnement. Si tu n'as que quelques recettes, Notes fait l'affaire sans rien installer.",
-        "en": "MyFoodBook has no meal planner and doesn't sync your recipes across devices. If that is what you need, Paprika is the better choice, as a one-time purchase with no subscription. If you only have a handful of recipes, Apple Notes does the job with nothing to install.",
-        "es": "MyFoodBook no planifica comidas ni sincroniza tus recetas entre dispositivos. Si es lo que buscas, Paprika es la mejor opción, con pago único y sin suscripción. Si solo tienes unas pocas recetas, Notas basta sin instalar nada."
-      },
-      "faq": [
-        {"q": {"fr": "MyFoodBook est-elle vraiment gratuite ?", "en": "Is MyFoodBook really free?", "es": "¿Es MyFoodBook gratis de verdad?"},
-         "a": {"fr": "Oui. Tout ce qui sert à gérer tes recettes est gratuit ; l'app est financée par la publicité. Seules les recettes supplémentaires des cuisines du monde sont payantes.", "en": "Yes. Everything you need to manage your recipes is free; the app is supported by ads. Only the extra world cuisine recipes are paid.", "es": "Sí. Todo lo necesario para gestionar tus recetas es gratis; la app se financia con anuncios. Solo las recetas extra del mundo son de pago."}},
-        {"q": {"fr": "Mes recettes sont-elles sauvegardées en ligne ?", "en": "Are my recipes backed up online?", "es": "¿Se guardan mis recetas en línea?"},
-         "a": {"fr": "Non, elles restent sur ton appareil et suivent la sauvegarde de ton iPhone.", "en": "No, they stay on your device and follow your iPhone backup.", "es": "No, se quedan en tu dispositivo y siguen la copia de seguridad del iPhone."}}
-      ],
-      "sources": [
-        {"label": "Paprika Recipe Manager — official site", "url": "https://www.paprikaapp.com/"},
-        {"label": "Apple — Use Notes on iPhone", "url": "https://support.apple.com/guide/iphone/iph9c5b3d6c/ios"}
-      ]
-    },
-    {
-      "id": "water", "app": "hydrome",
-      "slug": {"fr": "app-rappel-boire-eau-sans-compte", "en": "water-reminder-app-no-account", "es": "app-recordatorio-beber-agua-sin-cuenta"},
-      "title": {"fr": "Une app pour penser à boire de l'eau, sans compte : HydroMe, WaterMinder ou Plant Nanny ?", "en": "A water reminder app with no account: HydroMe, WaterMinder or Plant Nanny?", "es": "Una app para acordarte de beber agua, sin cuenta: ¿HydroMe, WaterMinder o Plant Nanny?"},
-      "seo_title": {"fr": "HydroMe vs WaterMinder vs Plant Nanny : boire de l'eau", "en": "HydroMe vs WaterMinder vs Plant Nanny: water reminder", "es": "HydroMe vs WaterMinder vs Plant Nanny: beber agua"},
-      "description": {"fr": "Trois façons de suivre son hydratation sur iPhone : minimaliste, détaillée ou ludique. Prix et approche comparés.", "en": "Three ways to track hydration on iPhone: minimalist, detailed or playful. Price and approach compared.", "es": "Tres formas de controlar tu hidratación en iPhone: minimalista, detallada o lúdica. Precio y enfoque comparados."},
-      "answer": {
-        "fr": "HydroMe reste la plus simple : un geste pour noter une boisson, une plante qui pousse et fleurit à l'objectif, des rappels qui s'arrêtent tout seuls, gratuitement et sans compte. WaterMinder convient si tu veux un suivi très détaillé avec Apple Watch. Plant Nanny pousse le jeu plus loin, avec des missions et des récompenses.",
-        "en": "HydroMe is the simplest: one tap to log a drink, a plant that grows and blooms at your goal, reminders that stop by themselves, for free and with no account. WaterMinder suits you if you want very detailed tracking with Apple Watch. Plant Nanny takes the game further, with missions and rewards.",
-        "es": "HydroMe es la más sencilla: un toque para anotar una bebida, una planta que crece y florece al llegar al objetivo, recordatorios que paran solos, gratis y sin cuenta. WaterMinder te conviene si quieres un seguimiento muy detallado con Apple Watch. Plant Nanny lleva el juego más lejos, con misiones y recompensas."
-      },
-      "competitors": ["WaterMinder", "Plant Nanny"],
-      "rows": [
-        {"label": {"fr": "Prix", "en": "Price", "es": "Precio"},
-         "ours": "__PRICE__",
-         "them": [
-           {"fr": "Gratuit, abonnement ou achat à vie", "en": "Free, subscription or lifetime purchase", "es": "Gratis, suscripción o compra de por vida"},
-           {"fr": "Gratuit, abonnement et achats intégrés", "en": "Free, subscription and in-app purchases", "es": "Gratis, suscripción y compras dentro de la app"}]},
-        {"label": {"fr": "Approche", "en": "Approach", "es": "Enfoque"},
-         "ours": {"fr": "Simple : une plante, un objectif, une série", "en": "Simple: one plant, one goal, one streak", "es": "Sencilla: una planta, un objetivo, una racha"},
-         "them": [
-           {"fr": "Détaillée : objectif selon ton poids, Apple Watch, Apple Santé", "en": "Detailed: goal based on your weight, Apple Watch, Apple Health", "es": "Detallada: objetivo según tu peso, Apple Watch, Apple Salud"},
-           {"fr": "Ludique : une plante virtuelle grandit quand tu bois", "en": "Playful: a virtual plant grows as you drink", "es": "Lúdica: una planta virtual crece cuando bebes"}]},
-        {"label": {"fr": "Particularité", "en": "Stand-out feature", "es": "Particularidad"},
-         "ours": {"fr": "Coefficient d'hydratation par boisson (le café compte moins que l'eau)", "en": "Hydration coefficient per drink (coffee counts less than water)", "es": "Coeficiente de hidratación por bebida (el café cuenta menos que el agua)"},
-         "them": [
-           {"fr": "Application Apple Watch", "en": "Apple Watch app", "es": "App para Apple Watch"},
-           {"fr": "Missions et récompenses", "en": "Missions and rewards", "es": "Misiones y recompensas"}]}
-      ],
-      "why": {
-        "fr": ["Aucun compte, aucune donnée envoyée : tout reste sur ton iPhone.", "Gratuit : plante et jardin, objectif choisi ou calculé, 6 types de boissons, 7 derniers jours, 3 rappels, défi de 7 jours.", "Le café et le thé ne comptent pas comme de l'eau : chaque boisson a son coefficient.", "Unités en ml ou en oz, 9 langues."],
-        "en": ["No account, no data sent: everything stays on your iPhone.", "Free: plant and garden, a goal you pick or have calculated, 6 drink types, last 7 days, 3 reminders, 7-day challenge.", "Coffee and tea don't count as water: each drink has its own coefficient.", "ml or oz units, 9 languages."],
-        "es": ["Sin cuenta ni datos enviados: todo se queda en tu iPhone.", "Gratis: planta y jardín, objetivo elegido o calculado, 6 tipos de bebida, últimos 7 días, 3 recordatorios, reto de 7 días.", "El café y el té no cuentan como agua: cada bebida tiene su coeficiente.", "Unidades en ml u oz, 9 idiomas."]
-      },
-      "when_other": {
-        "fr": "Si tu veux suivre ton hydratation depuis ta montre, WaterMinder a une application Apple Watch, ce que HydroMe n'a pas. Si tu cherches surtout un jeu, avec des missions et des récompenses à collectionner, Plant Nanny va plus loin.",
-        "en": "If you want to track hydration from your watch, WaterMinder has an Apple Watch app, which HydroMe doesn't. If you mostly want a game, with missions and rewards to collect, Plant Nanny goes further.",
-        "es": "Si quieres controlar tu hidratación desde el reloj, WaterMinder tiene app para Apple Watch y HydroMe no. Si buscas sobre todo un juego, con misiones y recompensas, Plant Nanny va más lejos."
-      },
-      "faq": [
-        {"q": {"fr": "HydroMe nécessite-t-elle un compte ?", "en": "Does HydroMe require an account?", "es": "¿Necesita HydroMe una cuenta?"},
-         "a": {"fr": "Non, et aucune donnée ne quitte ton téléphone.", "en": "No, and no data leaves your phone.", "es": "No, y ningún dato sale de tu teléfono."}},
-        {"q": {"fr": "Combien de verres d'eau faut-il boire par jour ?", "en": "How much water should I drink a day?", "es": "¿Cuánta agua hay que beber al día?"},
-         "a": {"fr": "Cela dépend de ton poids, de ton activité et du climat. HydroMe peut estimer un objectif à partir de ces éléments, ou te laisser le fixer ; demande conseil à un professionnel de santé en cas de doute.", "en": "It depends on your weight, activity and climate. HydroMe can estimate a goal from these, or let you set your own; ask a health professional if in doubt.", "es": "Depende de tu peso, tu actividad y el clima. HydroMe puede estimar un objetivo con estos datos o dejar que lo fijes tú; consulta a un profesional de la salud si tienes dudas."}}
-      ],
-      "sources": [
-        {"label": "WaterMinder — App Store listing", "url": "https://apps.apple.com/us/app/id653031147"},
-        {"label": "Plant Nanny — App Store listing", "url": "https://apps.apple.com/us/app/id1424178757"}
-      ]
-    },
-    {
-      "id": "stocks", "app": "stockwatch",
-      "slug": {"fr": "s-entrainer-bourse-sans-argent-reel", "en": "practice-investing-without-real-money", "es": "practicar-bolsa-sin-dinero-real"},
-      "title": {"fr": "Bourse fictive : StockWatch, Investopedia ou un compte démo ?", "en": "Investopedia simulator alternative: StockWatch, Investopedia or a broker demo?", "es": "Practicar en bolsa sin dinero real: ¿StockWatch, Investopedia o una cuenta demo?"},
-      "seo_title": {"fr": "Bourse fictive : s'entraîner sans argent réel", "en": "Investopedia stock simulator app: an alternative", "es": "Alternativa al simulador de Investopedia en iPhone"},
-      "description": {"fr": "Portefeuille virtuel sur iPhone, simulateur web ou compte démo de courtier : lequel choisir pour apprendre à investir ?", "en": "Looking for an Investopedia stock simulator app? Compare it with StockWatch, a virtual portfolio on iPhone with no account, and with a broker demo.", "es": "Cartera virtual en iPhone, simulador web o cuenta demo de bróker: ¿cuál elegir para aprender a invertir?"},
-      "answer": {
-        "fr": "StockWatch est une app iPhone pédagogique : tu crées un portefeuille fictif avec tes propres achats, tu suis les cours en direct et tu compares ta performance au S&P 500, sans compte et sans jamais te connecter à une banque. Le simulateur d'Investopedia, gratuit sur le web, te donne 100 000 $ fictifs et permet de jouer entre amis. Un compte démo de courtier reproduit son interface réelle, mais suppose de s'inscrire chez lui.",
-        "en": "StockWatch is an educational iPhone app: you build a virtual portfolio with your own trades, follow live prices and compare your performance with the S&P 500, with no account and never connected to a bank. Investopedia's free web simulator gives you $100,000 in virtual cash and lets you play with friends. A broker demo account mirrors its real interface but means signing up with that broker.",
-        "es": "StockWatch es una app educativa para iPhone: creas una cartera ficticia con tus propias compras, sigues las cotizaciones en directo y comparas tu rentabilidad con el S&P 500, sin cuenta y sin conectarte nunca a un banco. El simulador web gratuito de Investopedia te da 100 000 $ ficticios y permite jugar con amigos. Una cuenta demo de bróker reproduce su interfaz real, pero exige registrarte con él."
-      },
-      "competitors": ["Investopedia Simulator", "Broker demo"],
-      "competitor_names": {"Broker demo": {"fr": "Compte démo d'un courtier", "en": "Broker demo account", "es": "Cuenta demo de un bróker"}},
-      "rows": [
-        {"label": {"fr": "Prix", "en": "Price", "es": "Precio"},
-         "ours": "__PRICE__",
-         "them": [
-           {"fr": "Gratuit", "en": "Free", "es": "Gratis"},
-           {"fr": "Généralement gratuit", "en": "Usually free", "es": "Normalmente gratis"}]},
-        {"label": {"fr": "Compte", "en": "Account", "es": "Cuenta"},
-         "ours": {"fr": "Non obligatoire", "en": "Not required", "es": "No obligatoria"},
-         "them": [
-           {"fr": "Compte Investopedia obligatoire", "en": "Investopedia account required", "es": "Cuenta de Investopedia obligatoria"},
-           {"fr": "Inscription chez le courtier", "en": "Sign-up with the broker", "es": "Registro con el bróker"}]},
-        {"label": {"fr": "Format", "en": "Format", "es": "Formato"},
-         "ours": {"fr": "App iPhone", "en": "iPhone app", "es": "App para iPhone"},
-         "them": [
-           {"fr": "Site web", "en": "Website", "es": "Sitio web"},
-           {"fr": "App ou site du courtier", "en": "Broker's app or website", "es": "App o web del bróker"}]},
-        {"label": {"fr": "Pour apprendre", "en": "Learning tools", "es": "Para aprender"},
-         "ours": {"fr": "Leçon du jour, défi du mois, calendrier des résultats, comparaison au S&P 500, simulateur DCA, lexique", "en": "Daily lesson, monthly challenge, earnings calendar, S&P 500 comparison, DCA simulator, glossary", "es": "Lección del día, reto del mes, calendario de resultados, comparación con el S&P 500, simulador DCA, glosario"},
-         "them": [
-           {"fr": "100 000 $ fictifs, jeux entre amis ou en classe, articles", "en": "$100,000 virtual cash, games with friends or classes, articles", "es": "100 000 $ ficticios, juegos con amigos o en clase, artículos"},
-           {"fr": "Interface identique au compte réel", "en": "Same interface as the real account", "es": "Misma interfaz que la cuenta real"}]}
-      ],
-      "why": {
-        "fr": ["Aucun lien avec une banque ou un courtier : impossible de passer un vrai ordre par erreur.", "Ton portefeuille, ta liste de suivi et tes alertes restent sur ton iPhone.", "Gratuit : 10 actions suivies, 1 portefeuille, 3 alertes, calendrier (5 actions), leçon du jour, défi du mois, simulateur DCA.", "Premium (3,99 €/mois ou 24,99 €/an) pour l'illimité et plusieurs portefeuilles."],
-        "en": ["No link to a bank or broker: you can't place a real order by mistake.", "Your portfolio, watchlist and alerts stay on your iPhone.", "Free: 10 tracked stocks, 1 portfolio, 3 alerts, calendar (5 stocks), daily lesson, monthly challenge, DCA simulator.", "Premium ($3.99/month or $24.99/year) unlocks unlimited use and multiple portfolios."],
-        "es": ["Sin vínculo con un banco o bróker: imposible lanzar una orden real por error.", "Tu cartera, tu lista y tus alertas se quedan en tu iPhone.", "Gratis: 10 acciones, 1 cartera, 3 alertas, calendario (5 acciones), lección del día, reto del mes, simulador DCA.", "Premium (3,99 €/mes o 24,99 €/año) para uso ilimitado y varias carteras."]
-      },
-      "when_other": {
-        "fr": "Pour un concours en classe ou entre amis avec un capital de départ identique, le simulateur d'Investopedia est fait pour ça. Si tu as déjà choisi ton courtier et veux apprendre son interface avant d'investir pour de vrai, son compte démo est le plus réaliste. StockWatch ne donne aucun conseil financier et ne remplace pas un professionnel.",
-        "en": "For a class or friends competition with the same starting capital, Investopedia's simulator is built for it. If you've already chosen a broker and want to learn its interface before investing for real, its demo account is the most realistic. StockWatch gives no financial advice and doesn't replace a professional.",
-        "es": "Para un concurso en clase o entre amigos con el mismo capital inicial, el simulador de Investopedia está hecho para eso. Si ya elegiste bróker y quieres aprender su interfaz antes de invertir de verdad, su cuenta demo es lo más realista. StockWatch no da asesoramiento financiero ni sustituye a un profesional."
-      },
-      "faq": [
-        {"q": {"fr": "StockWatch passe-t-elle de vrais ordres ?", "en": "Does StockWatch place real trades?", "es": "¿Hace StockWatch operaciones reales?"},
-         "a": {"fr": "Non. C'est un outil pédagogique, jamais connecté à une banque ou à un courtier.", "en": "No. It is an educational tool, never connected to a bank or broker.", "es": "No. Es una herramienta educativa, nunca conectada a un banco o bróker."}},
-        {"q": {"fr": "Les cours sont-ils en temps réel ?", "en": "Are prices real-time?", "es": "¿Las cotizaciones son en tiempo real?"},
-         "a": {"fr": "StockWatch affiche les cours en direct issus de sources publiques ; un léger différé est possible selon la place de cotation.", "en": "StockWatch shows live prices from public sources; a slight delay is possible depending on the exchange.", "es": "StockWatch muestra cotizaciones en directo de fuentes públicas; puede haber un ligero retraso según la bolsa."}}
-      ],
-      "sources": [
-        {"label": "Investopedia — Stock Simulator", "url": "https://www.investopedia.com/simulator/"}
-      ]
-    },
-    {
-      "id": "food", "app": "enjoymeal",
-      "slug": {"fr": "suivi-alimentaire-sans-regime", "en": "food-tracker-without-dieting", "es": "seguimiento-alimentario-sin-dieta"},
-      "title": {"fr": "Suivi alimentaire sans régime ni culpabilité : EnjoyMeal, MyFitnessPal ou Yazio ?", "en": "Food tracking without dieting or guilt: EnjoyMeal, MyFitnessPal or Yazio?", "es": "Seguimiento alimentario sin dieta ni culpa: ¿EnjoyMeal, MyFitnessPal o Yazio?"},
-      "seo_title": {"fr": "EnjoyMeal vs MyFitnessPal vs Yazio : manger sans régime", "en": "EnjoyMeal vs MyFitnessPal vs Yazio: no-diet food log", "es": "EnjoyMeal vs MyFitnessPal vs Yazio: comer sin dieta"},
-      "description": {"fr": "Journal alimentaire bienveillant ou compteur de calories ? Comparatif d'EnjoyMeal, MyFitnessPal et Yazio : prix, scan de codes-barres, approche.", "en": "A kind food diary or a calorie counter? EnjoyMeal vs MyFitnessPal vs Yazio: price, barcode scanning, approach.", "es": "¿Diario amable o contador de calorías? EnjoyMeal, MyFitnessPal y Yazio: precio, escáner de códigos, enfoque."},
-      "answer": {
-        "fr": "EnjoyMeal suit tes repas, tes calories et tes macros avec des objectifs doux et sans régime drastique, et le scan de codes-barres y est gratuit. MyFitnessPal et Yazio sont des compteurs de calories très complets, avec d'immenses bases d'aliments, mais leur scan de codes-barres est réservé aux abonnés.",
-        "en": "EnjoyMeal tracks your meals, calories and macros with gentle goals and no crash diets, and barcode scanning is free. MyFitnessPal and Yazio are very complete calorie counters with huge food databases, but their barcode scanner is for subscribers only.",
-        "es": "EnjoyMeal registra tus comidas, calorías y macros con objetivos suaves y sin dietas drásticas, y el escáner de códigos de barras es gratis. MyFitnessPal y Yazio son contadores de calorías muy completos, con enormes bases de alimentos, pero su escáner es solo para suscriptores."
-      },
-      "competitors": ["MyFitnessPal", "Yazio"],
-      "rows": [
-        {"label": {"fr": "Prix", "en": "Price", "es": "Precio"},
-         "ours": "__PRICE__",
-         "them": [
-           {"fr": "Gratuit, abonnements Premium et Premium+", "en": "Free, Premium and Premium+ subscriptions", "es": "Gratis, suscripciones Premium y Premium+"},
-           {"fr": "Gratuit, abonnement PRO", "en": "Free, PRO subscription", "es": "Gratis, suscripción PRO"}]},
-        {"label": {"fr": "Scan de codes-barres", "en": "Barcode scanning", "es": "Escáner de códigos"},
-         "ours": {"fr": "Gratuit (base Open Food Facts)", "en": "Free (Open Food Facts database)", "es": "Gratis (base Open Food Facts)"},
-         "them": [
-           {"fr": "Réservé aux abonnés", "en": "Subscribers only", "es": "Solo suscriptores"},
-           {"fr": "Réservé à PRO", "en": "PRO only", "es": "Solo PRO"}]},
-        {"label": {"fr": "Approche", "en": "Approach", "es": "Enfoque"},
-         "ours": {"fr": "Anti-régime : objectifs réalistes, pas de restriction", "en": "Anti-diet: realistic goals, no restriction", "es": "Antidieta: objetivos realistas, sin restricción"},
-         "them": [
-           {"fr": "Comptage des calories et des macros", "en": "Calorie and macro counting", "es": "Conteo de calorías y macros"},
-           {"fr": "Comptage des calories, jeûne intermittent", "en": "Calorie counting, intermittent fasting", "es": "Conteo de calorías, ayuno intermitente"}]},
-        {"label": {"fr": "Reconnaissance des repas par photo", "en": "Meal photo recognition", "es": "Reconocimiento por foto"},
-         "ours": {"fr": "Premium, avec ta propre clé d'IA", "en": "Premium, with your own AI key", "es": "Premium, con tu propia clave de IA"},
-         "them": [
-           {"fr": "—", "en": "—", "es": "—"},
-           {"fr": "Réservée à PRO", "en": "PRO only", "es": "Solo PRO"}]}
-      ],
-      "why": {
-        "fr": ["Gratuit : journal des repas, scan de codes-barres, calories et macros, objectifs personnalisés, rappels.", "Objectifs calculés avec l'équation de Mifflin-St Jeor, à un rythme doux, sans régime drastique.", "Un coach sportif inclus : séances cardio, renforcement et mobilité.", "Premium (4,99 €/mois ou 29,99 €/an) pour la photo IA, le suivi du poids et l'export PDF."],
-        "en": ["Free: meal diary, barcode scanning, calories and macros, personalised goals, reminders.", "Goals computed with the Mifflin-St Jeor equation, at a gentle pace, no crash diets.", "A built-in sport coach: cardio, strength and mobility sessions.", "Premium ($3.99/month or $24.99/year) adds AI photo logging, weight tracking and PDF export."],
-        "es": ["Gratis: diario de comidas, escáner, calorías y macros, objetivos personalizados, recordatorios.", "Objetivos calculados con la ecuación de Mifflin-St Jeor, a un ritmo suave, sin dietas drásticas.", "Coach deportivo incluido: cardio, fuerza y movilidad.", "Premium (4,99 €/mes o 29,99 €/año) añade la foto con IA, el seguimiento del peso y el PDF."]
-      },
-      "when_other": {
-        "fr": "Si tu suis un programme sportif précis et veux connecter de nombreuses applications de fitness, MyFitnessPal a l'écosystème le plus large. Si tu pratiques le jeûne intermittent, Yazio intègre un minuteur dédié. EnjoyMeal est un outil d'information et ne remplace pas l'avis d'un professionnel de santé.",
-        "en": "If you follow a precise training program and want to connect many fitness apps, MyFitnessPal has the largest ecosystem. If you practice intermittent fasting, Yazio has a built-in timer. EnjoyMeal is an informational tool and doesn't replace advice from a health professional.",
-        "es": "Si sigues un programa deportivo preciso y quieres conectar muchas apps de fitness, MyFitnessPal tiene el ecosistema más amplio. Si practicas el ayuno intermitente, Yazio integra un temporizador. EnjoyMeal es una herramienta informativa y no sustituye el consejo de un profesional de la salud."
-      },
-      "faq": [
-        {"q": {"fr": "EnjoyMeal compte-t-elle les calories ?", "en": "Does EnjoyMeal count calories?", "es": "¿Cuenta EnjoyMeal las calorías?"},
-         "a": {"fr": "Oui, avec un anneau de calories et le suivi des macros, mais avec des objectifs réalistes plutôt que restrictifs.", "en": "Yes, with a calorie ring and macro tracking, but with realistic rather than restrictive goals.", "es": "Sí, con un anillo de calorías y seguimiento de macros, pero con objetivos realistas en lugar de restrictivos."}},
-        {"q": {"fr": "D'où viennent les données des aliments ?", "en": "Where does the food data come from?", "es": "¿De dónde vienen los datos de los alimentos?"},
-         "a": {"fr": "De la base ouverte Open Food Facts, sous licence ODbL.", "en": "From the open Open Food Facts database, under the ODbL license.", "es": "De la base abierta Open Food Facts, con licencia ODbL."}}
-      ],
-      "sources": [
-        {"label": "MyFitnessPal — Premium", "url": "https://www.myfitnesspal.com/premium"},
-        {"label": "Yazio — App Store listing", "url": "https://apps.apple.com/us/app/id946099227"}
-      ]
+     "q": {
+      "fr": "RunFree est-elle disponible sur Android ?",
+      "en": "Is RunFree available on Android?",
+      "es": "¿Está RunFree en Android?"
+     },
+     "a": {
+      "fr": "Pas encore : RunFree est disponible sur iPhone, la version Android arrive bientôt.",
+      "en": "Not yet: RunFree is on iPhone, the Android version is coming soon.",
+      "es": "Todavía no: RunFree está en iPhone y la versión Android llegará pronto."
+     }
     }
-  ]
+   ],
+   "sources": [
+    {
+     "label": "Strava — Activity privacy controls",
+     "url": "https://support.strava.com/hc/en-us/articles/216919377"
+    },
+    {
+     "label": "Nike — Free running and training apps (Nike membership)",
+     "url": "https://www.nike.com/membership/free-running-training-apps"
+    }
+   ]
+  },
+  {
+   "id": "period",
+   "app": "rhythm",
+   "slug": {
+    "fr": "suivre-son-cycle-sans-partager-ses-donnees",
+    "en": "track-your-period-without-sharing-data",
+    "es": "seguir-tu-ciclo-sin-compartir-datos"
+   },
+   "title": {
+    "fr": "Suivre son cycle sans partager ses données : Rhythm, Flo ou Clue ?",
+    "en": "Track your period without sharing your data: Rhythm, Flo or Clue?",
+    "es": "Seguir tu ciclo sin compartir tus datos: ¿Rhythm, Flo o Clue?"
+   },
+   "seo_title": {
+    "fr": "Rhythm vs Flo vs Clue : suivre son cycle en privé",
+    "en": "Rhythm vs Flo vs Clue: track your period privately",
+    "es": "Rhythm vs Flo vs Clue: seguir tu ciclo en privado"
+   },
+   "description": {
+    "fr": "Où vont tes données de cycle selon l'app : comparatif factuel de Rhythm, Flo et Clue (compte, stockage, prix).",
+    "en": "Where your cycle data goes in each app: a factual comparison of Rhythm, Flo and Clue (account, storage, price).",
+    "es": "Adónde van tus datos del ciclo en cada app: comparativa de Rhythm, Flo y Clue (cuenta, almacenamiento, precio)."
+   },
+   "answer": {
+    "fr": "Rhythm stocke ton cycle uniquement sur ton téléphone, sans compte : aucune donnée ne part sur un serveur. Flo envoie tes données sur ses serveurs, mais propose un mode anonyme gratuit qui empêche de les relier à ton identité. Clue les stocke sur des serveurs situés dans l'Union européenne si tu crées un compte, sinon elles restent sur l'appareil sans sauvegarde.",
+    "en": "Rhythm stores your cycle only on your phone, with no account: no data goes to a server. Flo sends your data to its servers but offers a free anonymous mode that prevents linking it to your identity. Clue stores it on EU-based servers if you create an account; otherwise it stays on the device without backup.",
+    "es": "Rhythm guarda tu ciclo solo en tu teléfono, sin cuenta: ningún dato va a un servidor. Flo envía tus datos a sus servidores, pero ofrece un modo anónimo gratuito que impide vincularlos a tu identidad. Clue los guarda en servidores de la Unión Europea si creas una cuenta; si no, se quedan en el dispositivo sin copia de seguridad."
+   },
+   "competitors": [
+    "Flo",
+    "Clue"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit, abonnement Premium",
+       "en": "Free, Premium subscription",
+       "es": "Gratis, suscripción Premium"
+      },
+      {
+       "fr": "Gratuit, abonnement Clue Plus",
+       "en": "Free, Clue Plus subscription",
+       "es": "Gratis, suscripción Clue Plus"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Compte",
+      "en": "Account",
+      "es": "Cuenta"
+     },
+     "ours": {
+      "fr": "Aucun compte nécessaire",
+      "en": "No account needed",
+      "es": "Sin cuenta"
+     },
+     "them": [
+      {
+       "fr": "Mode anonyme possible, sans nom ni e-mail",
+       "en": "Anonymous mode available, no name or email",
+       "es": "Modo anónimo disponible, sin nombre ni correo"
+      },
+      {
+       "fr": "Facultatif",
+       "en": "Optional",
+       "es": "Opcional"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Où sont stockées tes données",
+      "en": "Where your data is stored",
+      "es": "Dónde se guardan tus datos"
+     },
+     "ours": {
+      "fr": "Uniquement sur ton téléphone",
+      "en": "Only on your phone",
+      "es": "Solo en tu teléfono"
+     },
+     "them": [
+      {
+       "fr": "Sur les serveurs de Flo (non reliées à ton identité en mode anonyme)",
+       "en": "On Flo's servers (not linked to your identity in anonymous mode)",
+       "es": "En los servidores de Flo (no vinculados a tu identidad en modo anónimo)"
+      },
+      {
+       "fr": "Serveurs dans l'UE avec un compte, sinon sur l'appareil",
+       "en": "EU-based servers with an account, otherwise on the device",
+       "es": "Servidores en la UE con cuenta; si no, en el dispositivo"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Si tu changes de téléphone",
+      "en": "If you change phones",
+      "es": "Si cambias de teléfono"
+     },
+     "ours": {
+      "fr": "Tes données suivent la sauvegarde de ton iPhone",
+      "en": "Your data follows your iPhone backup",
+      "es": "Tus datos siguen la copia de seguridad de tu iPhone"
+     },
+     "them": [
+      {
+       "fr": "Récupérables avec un compte, perdues en mode anonyme",
+       "en": "Recoverable with an account, lost in anonymous mode",
+       "es": "Recuperables con cuenta, se pierden en modo anónimo"
+      },
+      {
+       "fr": "Récupérables avec un compte, perdues sans compte",
+       "en": "Recoverable with an account, lost without one",
+       "es": "Recuperables con cuenta, se pierden sin ella"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Rien ne quitte ton téléphone : pas de serveur, pas de compte, rien à pirater ni à réclamer.",
+     "Prédiction des règles et de l'ovulation, 4 phases du cycle, symptômes, humeur, rappels de pilule : gratuit.",
+     "Widget, export vers ton calendrier, synchronisation avec Apple Santé.",
+     "Premium (3,99 €/mois ou 29,99 €/an) pour les analyses par phase et l'export PDF pour ton médecin."
+    ],
+    "en": [
+     "Nothing leaves your phone: no server, no account, nothing to hack or request.",
+     "Period and ovulation predictions, 4 cycle phases, symptoms, mood, pill reminders: free.",
+     "Widget, calendar export, Apple Health sync.",
+     "Premium ($3.99/month or $24.99/year) adds insights by phase and a PDF export for your doctor."
+    ],
+    "es": [
+     "Nada sale de tu teléfono: sin servidor, sin cuenta, nada que hackear ni reclamar.",
+     "Predicción de regla y ovulación, 4 fases, síntomas, ánimo, recordatorios de la píldora: gratis.",
+     "Widget, exportación al calendario, sincronización con Apple Salud.",
+     "Premium (3,99 €/mes o 29,99 €/año) añade análisis por fase y exportación PDF para tu médico."
+    ]
+   },
+   "when_other": {
+    "fr": "Flo et Clue ont des années de contenus santé et une très large communauté. Si tu veux retrouver ton historique sur un nouvel appareil sans dépendre de la sauvegarde de ton iPhone, un compte Clue (serveurs européens) est une solution solide. Si tu veux les contenus de Flo sans être identifiable, active son mode anonyme.",
+    "en": "Flo and Clue have years of health content and a very large community. If you want your history on a new device without relying on your iPhone backup, a Clue account (EU servers) is a solid option. If you want Flo's content without being identifiable, turn on its anonymous mode.",
+    "es": "Flo y Clue tienen años de contenido de salud y una comunidad muy grande. Si quieres recuperar tu historial en otro dispositivo sin depender de la copia del iPhone, una cuenta de Clue (servidores europeos) es una buena opción. Si quieres el contenido de Flo sin ser identificable, activa su modo anónimo."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "Rhythm envoie-t-elle mes données de cycle quelque part ?",
+      "en": "Does Rhythm send my cycle data anywhere?",
+      "es": "¿Envía Rhythm mis datos del ciclo a algún sitio?"
+     },
+     "a": {
+      "fr": "Non. Tout est stocké sur ton appareil ; tu peux utiliser Rhythm sans créer de compte.",
+      "en": "No. Everything is stored on your device; you can use Rhythm without an account.",
+      "es": "No. Todo se guarda en tu dispositivo; puedes usar Rhythm sin cuenta."
+     }
+    },
+    {
+     "q": {
+      "fr": "Rhythm prédit-elle l'ovulation ?",
+      "en": "Does Rhythm predict ovulation?",
+      "es": "¿Predice Rhythm la ovulación?"
+     },
+     "a": {
+      "fr": "Oui, à partir de tes propres données : prochaines règles, fenêtre d'ovulation et les 4 phases du cycle. Ce n'est pas un moyen de contraception.",
+      "en": "Yes, from your own data: next period, ovulation window and the 4 cycle phases. It is not a method of contraception.",
+      "es": "Sí, a partir de tus propios datos: próxima regla, ventana de ovulación y las 4 fases. No es un método anticonceptivo."
+     }
+    },
+    {
+     "q": {
+      "fr": "Combien coûte Rhythm ?",
+      "en": "How much does Rhythm cost?",
+      "es": "¿Cuánto cuesta Rhythm?"
+     },
+     "a": {
+      "fr": "Le téléchargement et le suivi sont gratuits. Premium coûte 3,99 €/mois ou 29,99 €/an en France.",
+      "en": "Download and tracking are free. Premium costs $3.99/month or $24.99/year in the US.",
+      "es": "La descarga y el seguimiento son gratis. Premium cuesta 3,99 €/mes o 29,99 €/año en Europa."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "Flo — Anonymous Mode",
+     "url": "https://flo.health/anonymous-mode"
+    },
+    {
+     "label": "Clue — Create a Clue account (data storage)",
+     "url": "https://helloclue.com/articles/about-clue/want-personalized-insights-about-your-cycle-create-clue-account"
+    }
+   ]
+  },
+  {
+   "id": "recipes",
+   "app": "myfoodbook",
+   "slug": {
+    "fr": "app-recettes-hors-ligne",
+    "en": "offline-recipe-app",
+    "es": "app-recetas-sin-conexion"
+   },
+   "title": {
+    "fr": "Quelle app pour garder ses recettes hors ligne ? MyFoodBook, Paprika ou Notes",
+    "en": "Which app to keep your recipes offline? MyFoodBook, Paprika or Apple Notes",
+    "es": "¿Qué app para guardar tus recetas sin conexión? MyFoodBook, Paprika o Notas"
+   },
+   "seo_title": {
+    "fr": "MyFoodBook vs Paprika vs Notes : recettes hors ligne",
+    "en": "MyFoodBook vs Paprika vs Notes: offline recipes",
+    "es": "MyFoodBook vs Paprika vs Notas: recetas sin conexión"
+   },
+   "description": {
+    "fr": "Carnet de recettes sur iPhone sans connexion : comparatif de MyFoodBook, Paprika et Notes (prix, compte, fonctions).",
+    "en": "An offline recipe book on iPhone: MyFoodBook vs Paprika vs Apple Notes (price, account, features).",
+    "es": "Recetario sin conexión en iPhone: MyFoodBook, Paprika y Notas (precio, cuenta, funciones)."
+   },
+   "answer": {
+    "fr": "MyFoodBook est un carnet de recettes gratuit et sans compte : tu écris tes recettes ou tu les importes avec leur lien, et elles restent disponibles hors ligne. Paprika, en achat unique, va plus loin si tu veux planifier tes repas ou synchroniser plusieurs appareils. Notes d'Apple suffit si tu veux juste noter quelques recettes en texte libre.",
+    "en": "MyFoodBook is a free recipe keeper with no account: write your recipes or import them from their link, and they stay available offline. Paprika, a one-time purchase, goes further if you want to plan meals or sync several devices. Apple Notes is enough if you just jot down a few recipes as free text.",
+    "es": "MyFoodBook es un recetario gratuito y sin cuenta: escribes tus recetas o las importas con su enlace, y quedan disponibles sin conexión. Paprika, de pago único, va más allá si quieres planificar comidas o sincronizar varios dispositivos. Notas de Apple basta si solo apuntas algunas recetas en texto libre."
+   },
+   "competitors": [
+    "Paprika",
+    "Apple Notes"
+   ],
+   "competitor_names": {
+    "Apple Notes": {
+     "fr": "Notes (Apple)",
+     "en": "Apple Notes",
+     "es": "Notas (Apple)"
+    }
+   },
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": {
+      "fr": "Gratuit ; Premium ou packs de recettes en option",
+      "en": "Free; optional Premium or recipe packs",
+      "es": "Gratis; Premium o packs de recetas opcionales"
+     },
+     "them": [
+      {
+       "fr": "Achat unique, à payer sur chaque plateforme",
+       "en": "One-time purchase, paid separately per platform",
+       "es": "Pago único, por cada plataforma"
+      },
+      {
+       "fr": "Gratuit, inclus dans iOS",
+       "en": "Free, built into iOS",
+       "es": "Gratis, incluido en iOS"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Compte",
+      "en": "Account",
+      "es": "Cuenta"
+     },
+     "ours": {
+      "fr": "Aucun",
+      "en": "None",
+      "es": "Ninguna"
+     },
+     "them": [
+      {
+       "fr": "Facultatif (synchronisation Paprika Cloud gratuite)",
+       "en": "Optional (free Paprika Cloud Sync)",
+       "es": "Opcional (sincronización Paprika Cloud gratuita)"
+      },
+      {
+       "fr": "Compte Apple pour synchroniser via iCloud",
+       "en": "Apple Account to sync via iCloud",
+       "es": "Cuenta de Apple para sincronizar por iCloud"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Fonctions recettes",
+      "en": "Recipe features",
+      "es": "Funciones de recetas"
+     },
+     "ours": {
+      "fr": "Import par lien, liste de courses, mode cuisine, portions ajustables, tags, favoris, recherche",
+      "en": "Import from a link, shopping list, cooking mode, adjustable servings, tags, favorites, search",
+      "es": "Importación con enlace, lista de la compra, modo cocina, raciones ajustables, etiquetas, favoritos, búsqueda"
+     },
+     "them": [
+      {
+       "fr": "Import depuis le web, listes de courses, planning des repas",
+       "en": "Web import, grocery lists, meal planning",
+       "es": "Importación web, listas de la compra, planificación de comidas"
+      },
+      {
+       "fr": "Texte libre, sans structure de recette",
+       "en": "Free text, no recipe structure",
+       "es": "Texto libre, sin estructura de receta"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Gratuit : ton carnet, l'import par lien, la liste de courses et le mode cuisine.",
+     "Tes recettes restent sur ton iPhone, même sans connexion en cuisine.",
+     "Photos de tes plats prises depuis l'app, tags libres (végétarien, dessert, rapide…).",
+     "Le Premium optionnel retire la publicité et débloque toutes les recettes des cuisines du monde."
+    ],
+    "en": [
+     "Free: your cookbook, link import, shopping list and cooking mode.",
+     "Your recipes stay on your iPhone, even with no signal in the kitchen.",
+     "Photos of your dishes taken in the app, free-form tags (vegan, dessert, quick…).",
+     "The optional Premium removes ads and unlocks every world cuisine recipe."
+    ],
+    "es": [
+     "Gratis: tu recetario, la importación con enlace, la lista de la compra y el modo cocina.",
+     "Tus recetas se quedan en tu iPhone, incluso sin cobertura en la cocina.",
+     "Fotos de tus platos desde la app, etiquetas libres (vegano, postre, rápido…).",
+     "El Premium opcional quita los anuncios y desbloquea todas las recetas del mundo."
+    ]
+   },
+   "when_other": {
+    "fr": "MyFoodBook ne fait pas de planning des repas et ne synchronise pas tes recettes entre plusieurs appareils. Si c'est ce que tu cherches, Paprika est le meilleur choix, en achat unique, sans abonnement. Si tu n'as que quelques recettes, Notes fait l'affaire sans rien installer.",
+    "en": "MyFoodBook has no meal planner and doesn't sync your recipes across devices. If that is what you need, Paprika is the better choice, as a one-time purchase with no subscription. If you only have a handful of recipes, Apple Notes does the job with nothing to install.",
+    "es": "MyFoodBook no planifica comidas ni sincroniza tus recetas entre dispositivos. Si es lo que buscas, Paprika es la mejor opción, con pago único y sin suscripción. Si solo tienes unas pocas recetas, Notas basta sin instalar nada."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "MyFoodBook est-elle vraiment gratuite ?",
+      "en": "Is MyFoodBook really free?",
+      "es": "¿Es MyFoodBook gratis de verdad?"
+     },
+     "a": {
+      "fr": "Oui. Tout ce qui sert à gérer tes recettes est gratuit ; l'app est financée par la publicité. Seules les recettes supplémentaires des cuisines du monde sont payantes.",
+      "en": "Yes. Everything you need to manage your recipes is free; the app is supported by ads. Only the extra world cuisine recipes are paid.",
+      "es": "Sí. Todo lo necesario para gestionar tus recetas es gratis; la app se financia con anuncios. Solo las recetas extra del mundo son de pago."
+     }
+    },
+    {
+     "q": {
+      "fr": "Mes recettes sont-elles sauvegardées en ligne ?",
+      "en": "Are my recipes backed up online?",
+      "es": "¿Se guardan mis recetas en línea?"
+     },
+     "a": {
+      "fr": "Non, elles restent sur ton appareil et suivent la sauvegarde de ton iPhone.",
+      "en": "No, they stay on your device and follow your iPhone backup.",
+      "es": "No, se quedan en tu dispositivo y siguen la copia de seguridad del iPhone."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "Paprika Recipe Manager — official site",
+     "url": "https://www.paprikaapp.com/"
+    },
+    {
+     "label": "Apple — Use Notes on iPhone",
+     "url": "https://support.apple.com/guide/iphone/iph9c5b3d6c/ios"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "app": "hydrome",
+   "slug": {
+    "fr": "app-rappel-boire-eau-sans-compte",
+    "en": "water-reminder-app-no-account",
+    "es": "app-recordatorio-beber-agua-sin-cuenta"
+   },
+   "title": {
+    "fr": "Une app pour penser à boire de l'eau, sans compte : HydroMe, WaterMinder ou Plant Nanny ?",
+    "en": "A water reminder app with no account: HydroMe, WaterMinder or Plant Nanny?",
+    "es": "Una app para acordarte de beber agua, sin cuenta: ¿HydroMe, WaterMinder o Plant Nanny?"
+   },
+   "seo_title": {
+    "fr": "HydroMe vs WaterMinder vs Plant Nanny : boire de l'eau",
+    "en": "HydroMe vs WaterMinder vs Plant Nanny: water reminder",
+    "es": "HydroMe vs WaterMinder vs Plant Nanny: beber agua"
+   },
+   "description": {
+    "fr": "Trois façons de suivre son hydratation sur iPhone : minimaliste, détaillée ou ludique. Prix et approche comparés.",
+    "en": "Three ways to track hydration on iPhone: minimalist, detailed or playful. Price and approach compared.",
+    "es": "Tres formas de controlar tu hidratación en iPhone: minimalista, detallada o lúdica. Precio y enfoque comparados."
+   },
+   "answer": {
+    "fr": "HydroMe reste la plus simple : un geste pour noter une boisson, une plante qui pousse et fleurit à l'objectif, des rappels qui s'arrêtent tout seuls, gratuitement et sans compte. WaterMinder convient si tu veux un suivi très détaillé avec Apple Watch. Plant Nanny pousse le jeu plus loin, avec des missions et des récompenses.",
+    "en": "HydroMe is the simplest: one tap to log a drink, a plant that grows and blooms at your goal, reminders that stop by themselves, for free and with no account. WaterMinder suits you if you want very detailed tracking with Apple Watch. Plant Nanny takes the game further, with missions and rewards.",
+    "es": "HydroMe es la más sencilla: un toque para anotar una bebida, una planta que crece y florece al llegar al objetivo, recordatorios que paran solos, gratis y sin cuenta. WaterMinder te conviene si quieres un seguimiento muy detallado con Apple Watch. Plant Nanny lleva el juego más lejos, con misiones y recompensas."
+   },
+   "competitors": [
+    "WaterMinder",
+    "Plant Nanny"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit, abonnement ou achat à vie",
+       "en": "Free, subscription or lifetime purchase",
+       "es": "Gratis, suscripción o compra de por vida"
+      },
+      {
+       "fr": "Gratuit, abonnement et achats intégrés",
+       "en": "Free, subscription and in-app purchases",
+       "es": "Gratis, suscripción y compras dentro de la app"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Approche",
+      "en": "Approach",
+      "es": "Enfoque"
+     },
+     "ours": {
+      "fr": "Simple : une plante, un objectif, une série",
+      "en": "Simple: one plant, one goal, one streak",
+      "es": "Sencilla: una planta, un objetivo, una racha"
+     },
+     "them": [
+      {
+       "fr": "Détaillée : objectif selon ton poids, Apple Watch, Apple Santé",
+       "en": "Detailed: goal based on your weight, Apple Watch, Apple Health",
+       "es": "Detallada: objetivo según tu peso, Apple Watch, Apple Salud"
+      },
+      {
+       "fr": "Ludique : une plante virtuelle grandit quand tu bois",
+       "en": "Playful: a virtual plant grows as you drink",
+       "es": "Lúdica: una planta virtual crece cuando bebes"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Particularité",
+      "en": "Stand-out feature",
+      "es": "Particularidad"
+     },
+     "ours": {
+      "fr": "Coefficient d'hydratation par boisson (le café compte moins que l'eau)",
+      "en": "Hydration coefficient per drink (coffee counts less than water)",
+      "es": "Coeficiente de hidratación por bebida (el café cuenta menos que el agua)"
+     },
+     "them": [
+      {
+       "fr": "Application Apple Watch",
+       "en": "Apple Watch app",
+       "es": "App para Apple Watch"
+      },
+      {
+       "fr": "Missions et récompenses",
+       "en": "Missions and rewards",
+       "es": "Misiones y recompensas"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Aucun compte, aucune donnée envoyée : tout reste sur ton iPhone.",
+     "Gratuit : plante et jardin, objectif choisi ou calculé, 6 types de boissons, 7 derniers jours, 3 rappels, défi de 7 jours.",
+     "Le café et le thé ne comptent pas comme de l'eau : chaque boisson a son coefficient.",
+     "Unités en ml ou en oz, 9 langues."
+    ],
+    "en": [
+     "No account, no data sent: everything stays on your iPhone.",
+     "Free: plant and garden, a goal you pick or have calculated, 6 drink types, last 7 days, 3 reminders, 7-day challenge.",
+     "Coffee and tea don't count as water: each drink has its own coefficient.",
+     "ml or oz units, 9 languages."
+    ],
+    "es": [
+     "Sin cuenta ni datos enviados: todo se queda en tu iPhone.",
+     "Gratis: planta y jardín, objetivo elegido o calculado, 6 tipos de bebida, últimos 7 días, 3 recordatorios, reto de 7 días.",
+     "El café y el té no cuentan como agua: cada bebida tiene su coeficiente.",
+     "Unidades en ml u oz, 9 idiomas."
+    ]
+   },
+   "when_other": {
+    "fr": "Si tu veux suivre ton hydratation depuis ta montre, WaterMinder a une application Apple Watch, ce que HydroMe n'a pas. Si tu cherches surtout un jeu, avec des missions et des récompenses à collectionner, Plant Nanny va plus loin.",
+    "en": "If you want to track hydration from your watch, WaterMinder has an Apple Watch app, which HydroMe doesn't. If you mostly want a game, with missions and rewards to collect, Plant Nanny goes further.",
+    "es": "Si quieres controlar tu hidratación desde el reloj, WaterMinder tiene app para Apple Watch y HydroMe no. Si buscas sobre todo un juego, con misiones y recompensas, Plant Nanny va más lejos."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "HydroMe nécessite-t-elle un compte ?",
+      "en": "Does HydroMe require an account?",
+      "es": "¿Necesita HydroMe una cuenta?"
+     },
+     "a": {
+      "fr": "Non, et aucune donnée ne quitte ton téléphone.",
+      "en": "No, and no data leaves your phone.",
+      "es": "No, y ningún dato sale de tu teléfono."
+     }
+    },
+    {
+     "q": {
+      "fr": "Combien de verres d'eau faut-il boire par jour ?",
+      "en": "How much water should I drink a day?",
+      "es": "¿Cuánta agua hay que beber al día?"
+     },
+     "a": {
+      "fr": "Cela dépend de ton poids, de ton activité et du climat. HydroMe peut estimer un objectif à partir de ces éléments, ou te laisser le fixer ; demande conseil à un professionnel de santé en cas de doute.",
+      "en": "It depends on your weight, activity and climate. HydroMe can estimate a goal from these, or let you set your own; ask a health professional if in doubt.",
+      "es": "Depende de tu peso, tu actividad y el clima. HydroMe puede estimar un objetivo con estos datos o dejar que lo fijes tú; consulta a un profesional de la salud si tienes dudas."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "WaterMinder — App Store listing",
+     "url": "https://apps.apple.com/us/app/id653031147"
+    },
+    {
+     "label": "Plant Nanny — App Store listing",
+     "url": "https://apps.apple.com/us/app/id1424178757"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "app": "stockwatch",
+   "slug": {
+    "fr": "s-entrainer-bourse-sans-argent-reel",
+    "en": "practice-investing-without-real-money",
+    "es": "practicar-bolsa-sin-dinero-real"
+   },
+   "title": {
+    "fr": "Bourse fictive : StockWatch, Investopedia ou un compte démo ?",
+    "en": "Investopedia simulator alternative: StockWatch, Investopedia or a broker demo?",
+    "es": "Practicar en bolsa sin dinero real: ¿StockWatch, Investopedia o una cuenta demo?"
+   },
+   "seo_title": {
+    "fr": "Bourse fictive : s'entraîner sans argent réel",
+    "en": "Investopedia stock simulator app: an alternative",
+    "es": "Alternativa al simulador de Investopedia en iPhone"
+   },
+   "description": {
+    "fr": "Portefeuille virtuel sur iPhone, simulateur web ou compte démo de courtier : lequel choisir pour apprendre à investir ?",
+    "en": "Looking for an Investopedia stock simulator app? Compare it with StockWatch, a virtual portfolio on iPhone with no account, and with a broker demo.",
+    "es": "Cartera virtual en iPhone, simulador web o cuenta demo de bróker: ¿cuál elegir para aprender a invertir?"
+   },
+   "answer": {
+    "fr": "StockWatch est une app iPhone pédagogique : tu crées un portefeuille fictif avec tes propres achats, tu suis les cours en direct et tu compares ta performance au S&P 500, sans compte et sans jamais te connecter à une banque. Le simulateur d'Investopedia, gratuit sur le web, te donne 100 000 $ fictifs et permet de jouer entre amis. Un compte démo de courtier reproduit son interface réelle, mais suppose de s'inscrire chez lui.",
+    "en": "StockWatch is an educational iPhone app: you build a virtual portfolio with your own trades, follow live prices and compare your performance with the S&P 500, with no account and never connected to a bank. Investopedia's free web simulator gives you $100,000 in virtual cash and lets you play with friends. A broker demo account mirrors its real interface but means signing up with that broker.",
+    "es": "StockWatch es una app educativa para iPhone: creas una cartera ficticia con tus propias compras, sigues las cotizaciones en directo y comparas tu rentabilidad con el S&P 500, sin cuenta y sin conectarte nunca a un banco. El simulador web gratuito de Investopedia te da 100 000 $ ficticios y permite jugar con amigos. Una cuenta demo de bróker reproduce su interfaz real, pero exige registrarte con él."
+   },
+   "competitors": [
+    "Investopedia Simulator",
+    "Broker demo"
+   ],
+   "competitor_names": {
+    "Broker demo": {
+     "fr": "Compte démo d'un courtier",
+     "en": "Broker demo account",
+     "es": "Cuenta demo de un bróker"
+    }
+   },
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit",
+       "en": "Free",
+       "es": "Gratis"
+      },
+      {
+       "fr": "Généralement gratuit",
+       "en": "Usually free",
+       "es": "Normalmente gratis"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Compte",
+      "en": "Account",
+      "es": "Cuenta"
+     },
+     "ours": {
+      "fr": "Non obligatoire",
+      "en": "Not required",
+      "es": "No obligatoria"
+     },
+     "them": [
+      {
+       "fr": "Compte Investopedia obligatoire",
+       "en": "Investopedia account required",
+       "es": "Cuenta de Investopedia obligatoria"
+      },
+      {
+       "fr": "Inscription chez le courtier",
+       "en": "Sign-up with the broker",
+       "es": "Registro con el bróker"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Format",
+      "en": "Format",
+      "es": "Formato"
+     },
+     "ours": {
+      "fr": "App iPhone",
+      "en": "iPhone app",
+      "es": "App para iPhone"
+     },
+     "them": [
+      {
+       "fr": "Site web",
+       "en": "Website",
+       "es": "Sitio web"
+      },
+      {
+       "fr": "App ou site du courtier",
+       "en": "Broker's app or website",
+       "es": "App o web del bróker"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Pour apprendre",
+      "en": "Learning tools",
+      "es": "Para aprender"
+     },
+     "ours": {
+      "fr": "Leçon du jour, défi du mois, calendrier des résultats, comparaison au S&P 500, simulateur DCA, lexique",
+      "en": "Daily lesson, monthly challenge, earnings calendar, S&P 500 comparison, DCA simulator, glossary",
+      "es": "Lección del día, reto del mes, calendario de resultados, comparación con el S&P 500, simulador DCA, glosario"
+     },
+     "them": [
+      {
+       "fr": "100 000 $ fictifs, jeux entre amis ou en classe, articles",
+       "en": "$100,000 virtual cash, games with friends or classes, articles",
+       "es": "100 000 $ ficticios, juegos con amigos o en clase, artículos"
+      },
+      {
+       "fr": "Interface identique au compte réel",
+       "en": "Same interface as the real account",
+       "es": "Misma interfaz que la cuenta real"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Aucun lien avec une banque ou un courtier : impossible de passer un vrai ordre par erreur.",
+     "Ton portefeuille, ta liste de suivi et tes alertes restent sur ton iPhone.",
+     "Gratuit : 10 actions suivies, 1 portefeuille, 3 alertes, calendrier (5 actions), leçon du jour, défi du mois, simulateur DCA.",
+     "Premium (3,99 €/mois ou 24,99 €/an) pour l'illimité et plusieurs portefeuilles."
+    ],
+    "en": [
+     "No link to a bank or broker: you can't place a real order by mistake.",
+     "Your portfolio, watchlist and alerts stay on your iPhone.",
+     "Free: 10 tracked stocks, 1 portfolio, 3 alerts, calendar (5 stocks), daily lesson, monthly challenge, DCA simulator.",
+     "Premium ($3.99/month or $24.99/year) unlocks unlimited use and multiple portfolios."
+    ],
+    "es": [
+     "Sin vínculo con un banco o bróker: imposible lanzar una orden real por error.",
+     "Tu cartera, tu lista y tus alertas se quedan en tu iPhone.",
+     "Gratis: 10 acciones, 1 cartera, 3 alertas, calendario (5 acciones), lección del día, reto del mes, simulador DCA.",
+     "Premium (3,99 €/mes o 24,99 €/año) para uso ilimitado y varias carteras."
+    ]
+   },
+   "when_other": {
+    "fr": "Pour un concours en classe ou entre amis avec un capital de départ identique, le simulateur d'Investopedia est fait pour ça. Si tu as déjà choisi ton courtier et veux apprendre son interface avant d'investir pour de vrai, son compte démo est le plus réaliste. StockWatch ne donne aucun conseil financier et ne remplace pas un professionnel.",
+    "en": "For a class or friends competition with the same starting capital, Investopedia's simulator is built for it. If you've already chosen a broker and want to learn its interface before investing for real, its demo account is the most realistic. StockWatch gives no financial advice and doesn't replace a professional.",
+    "es": "Para un concurso en clase o entre amigos con el mismo capital inicial, el simulador de Investopedia está hecho para eso. Si ya elegiste bróker y quieres aprender su interfaz antes de invertir de verdad, su cuenta demo es lo más realista. StockWatch no da asesoramiento financiero ni sustituye a un profesional."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "StockWatch passe-t-elle de vrais ordres ?",
+      "en": "Does StockWatch place real trades?",
+      "es": "¿Hace StockWatch operaciones reales?"
+     },
+     "a": {
+      "fr": "Non. C'est un outil pédagogique, jamais connecté à une banque ou à un courtier.",
+      "en": "No. It is an educational tool, never connected to a bank or broker.",
+      "es": "No. Es una herramienta educativa, nunca conectada a un banco o bróker."
+     }
+    },
+    {
+     "q": {
+      "fr": "Les cours sont-ils en temps réel ?",
+      "en": "Are prices real-time?",
+      "es": "¿Las cotizaciones son en tiempo real?"
+     },
+     "a": {
+      "fr": "StockWatch affiche les cours en direct issus de sources publiques ; un léger différé est possible selon la place de cotation.",
+      "en": "StockWatch shows live prices from public sources; a slight delay is possible depending on the exchange.",
+      "es": "StockWatch muestra cotizaciones en directo de fuentes públicas; puede haber un ligero retraso según la bolsa."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "Investopedia — Stock Simulator",
+     "url": "https://www.investopedia.com/simulator/"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "app": "enjoymeal",
+   "slug": {
+    "fr": "suivi-alimentaire-sans-regime",
+    "en": "food-tracker-without-dieting",
+    "es": "seguimiento-alimentario-sin-dieta"
+   },
+   "title": {
+    "fr": "Suivi alimentaire sans régime ni culpabilité : EnjoyMeal, MyFitnessPal ou Yazio ?",
+    "en": "Food tracking without dieting or guilt: EnjoyMeal, MyFitnessPal or Yazio?",
+    "es": "Seguimiento alimentario sin dieta ni culpa: ¿EnjoyMeal, MyFitnessPal o Yazio?"
+   },
+   "seo_title": {
+    "fr": "EnjoyMeal vs MyFitnessPal vs Yazio : manger sans régime",
+    "en": "EnjoyMeal vs MyFitnessPal vs Yazio: no-diet food log",
+    "es": "EnjoyMeal vs MyFitnessPal vs Yazio: comer sin dieta"
+   },
+   "description": {
+    "fr": "Journal alimentaire bienveillant ou compteur de calories ? Comparatif d'EnjoyMeal, MyFitnessPal et Yazio : prix, scan de codes-barres, approche.",
+    "en": "A kind food diary or a calorie counter? EnjoyMeal vs MyFitnessPal vs Yazio: price, barcode scanning, approach.",
+    "es": "¿Diario amable o contador de calorías? EnjoyMeal, MyFitnessPal y Yazio: precio, escáner de códigos, enfoque."
+   },
+   "answer": {
+    "fr": "EnjoyMeal suit tes repas, tes calories et tes macros avec des objectifs doux et sans régime drastique, et le scan de codes-barres y est gratuit. MyFitnessPal et Yazio sont des compteurs de calories très complets, avec d'immenses bases d'aliments, mais leur scan de codes-barres est réservé aux abonnés.",
+    "en": "EnjoyMeal tracks your meals, calories and macros with gentle goals and no crash diets, and barcode scanning is free. MyFitnessPal and Yazio are very complete calorie counters with huge food databases, but their barcode scanner is for subscribers only.",
+    "es": "EnjoyMeal registra tus comidas, calorías y macros con objetivos suaves y sin dietas drásticas, y el escáner de códigos de barras es gratis. MyFitnessPal y Yazio son contadores de calorías muy completos, con enormes bases de alimentos, pero su escáner es solo para suscriptores."
+   },
+   "competitors": [
+    "MyFitnessPal",
+    "Yazio"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit, abonnements Premium et Premium+",
+       "en": "Free, Premium and Premium+ subscriptions",
+       "es": "Gratis, suscripciones Premium y Premium+"
+      },
+      {
+       "fr": "Gratuit, abonnement PRO",
+       "en": "Free, PRO subscription",
+       "es": "Gratis, suscripción PRO"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Scan de codes-barres",
+      "en": "Barcode scanning",
+      "es": "Escáner de códigos"
+     },
+     "ours": {
+      "fr": "Gratuit (base Open Food Facts)",
+      "en": "Free (Open Food Facts database)",
+      "es": "Gratis (base Open Food Facts)"
+     },
+     "them": [
+      {
+       "fr": "Réservé aux abonnés",
+       "en": "Subscribers only",
+       "es": "Solo suscriptores"
+      },
+      {
+       "fr": "Réservé à PRO",
+       "en": "PRO only",
+       "es": "Solo PRO"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Approche",
+      "en": "Approach",
+      "es": "Enfoque"
+     },
+     "ours": {
+      "fr": "Anti-régime : objectifs réalistes, pas de restriction",
+      "en": "Anti-diet: realistic goals, no restriction",
+      "es": "Antidieta: objetivos realistas, sin restricción"
+     },
+     "them": [
+      {
+       "fr": "Comptage des calories et des macros",
+       "en": "Calorie and macro counting",
+       "es": "Conteo de calorías y macros"
+      },
+      {
+       "fr": "Comptage des calories, jeûne intermittent",
+       "en": "Calorie counting, intermittent fasting",
+       "es": "Conteo de calorías, ayuno intermitente"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Reconnaissance des repas par photo",
+      "en": "Meal photo recognition",
+      "es": "Reconocimiento por foto"
+     },
+     "ours": {
+      "fr": "Premium, avec ta propre clé d'IA",
+      "en": "Premium, with your own AI key",
+      "es": "Premium, con tu propia clave de IA"
+     },
+     "them": [
+      {
+       "fr": "—",
+       "en": "—",
+       "es": "—"
+      },
+      {
+       "fr": "Réservée à PRO",
+       "en": "PRO only",
+       "es": "Solo PRO"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Gratuit : journal des repas, scan de codes-barres, calories et macros, objectifs personnalisés, rappels.",
+     "Objectifs calculés avec l'équation de Mifflin-St Jeor, à un rythme doux, sans régime drastique.",
+     "Un coach sportif inclus : séances cardio, renforcement et mobilité.",
+     "Premium (4,99 €/mois ou 29,99 €/an) pour la photo IA, le suivi du poids et l'export PDF."
+    ],
+    "en": [
+     "Free: meal diary, barcode scanning, calories and macros, personalised goals, reminders.",
+     "Goals computed with the Mifflin-St Jeor equation, at a gentle pace, no crash diets.",
+     "A built-in sport coach: cardio, strength and mobility sessions.",
+     "Premium ($3.99/month or $24.99/year) adds AI photo logging, weight tracking and PDF export."
+    ],
+    "es": [
+     "Gratis: diario de comidas, escáner, calorías y macros, objetivos personalizados, recordatorios.",
+     "Objetivos calculados con la ecuación de Mifflin-St Jeor, a un ritmo suave, sin dietas drásticas.",
+     "Coach deportivo incluido: cardio, fuerza y movilidad.",
+     "Premium (4,99 €/mes o 29,99 €/año) añade la foto con IA, el seguimiento del peso y el PDF."
+    ]
+   },
+   "when_other": {
+    "fr": "Si tu suis un programme sportif précis et veux connecter de nombreuses applications de fitness, MyFitnessPal a l'écosystème le plus large. Si tu pratiques le jeûne intermittent, Yazio intègre un minuteur dédié. EnjoyMeal est un outil d'information et ne remplace pas l'avis d'un professionnel de santé.",
+    "en": "If you follow a precise training program and want to connect many fitness apps, MyFitnessPal has the largest ecosystem. If you practice intermittent fasting, Yazio has a built-in timer. EnjoyMeal is an informational tool and doesn't replace advice from a health professional.",
+    "es": "Si sigues un programa deportivo preciso y quieres conectar muchas apps de fitness, MyFitnessPal tiene el ecosistema más amplio. Si practicas el ayuno intermitente, Yazio integra un temporizador. EnjoyMeal es una herramienta informativa y no sustituye el consejo de un profesional de la salud."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "EnjoyMeal compte-t-elle les calories ?",
+      "en": "Does EnjoyMeal count calories?",
+      "es": "¿Cuenta EnjoyMeal las calorías?"
+     },
+     "a": {
+      "fr": "Oui, avec un anneau de calories et le suivi des macros, mais avec des objectifs réalistes plutôt que restrictifs.",
+      "en": "Yes, with a calorie ring and macro tracking, but with realistic rather than restrictive goals.",
+      "es": "Sí, con un anillo de calorías y seguimiento de macros, pero con objetivos realistas en lugar de restrictivos."
+     }
+    },
+    {
+     "q": {
+      "fr": "D'où viennent les données des aliments ?",
+      "en": "Where does the food data come from?",
+      "es": "¿De dónde vienen los datos de los alimentos?"
+     },
+     "a": {
+      "fr": "De la base ouverte Open Food Facts, sous licence ODbL.",
+      "en": "From the open Open Food Facts database, under the ODbL license.",
+      "es": "De la base abierta Open Food Facts, con licencia ODbL."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "MyFitnessPal — Premium",
+     "url": "https://www.myfitnesspal.com/premium"
+    },
+    {
+     "label": "Yazio — App Store listing",
+     "url": "https://apps.apple.com/us/app/id946099227"
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "app": "budgetbrief",
+   "checked": "2026-12-25",
+   "slug": {
+    "fr": "app-budget-sans-banque",
+    "en": "budget-app-without-linking-bank-account",
+    "es": "app-presupuesto-sin-conectar-banco"
+   },
+   "title": {
+    "fr": "Gérer son budget sans connecter sa banque : Budgetino, YNAB ou Bankin' ?",
+    "en": "A budget app without linking your bank account: Budgetino, YNAB or Bankin'?",
+    "es": "Llevar tu presupuesto sin conectar el banco: ¿Budgetino, YNAB o Bankin'?"
+   },
+   "seo_title": {
+    "fr": "Application budget sans banque : Budgetino, YNAB, Bankin'",
+    "en": "Budget app without linking a bank account: 3 compared",
+    "es": "App de presupuesto sin conectar el banco: comparativa"
+   },
+   "description": {
+    "fr": "Budgetino, YNAB et Bankin' comparés : faut-il connecter sa banque, ce que l'app affiche, où vont tes données et le prix.",
+    "en": "Budgetino, YNAB and Bankin' compared: do you have to link your bank, what each app shows you, where your data goes and the price.",
+    "es": "Budgetino, YNAB y Bankin' comparados: si hay que conectar el banco, qué muestra cada app, dónde van tus datos y el precio."
+   },
+   "answer": {
+    "fr": "Pour gérer ton budget sans donner accès à ta banque, prends Budgetino ou YNAB. Budgetino ne propose aucune connexion bancaire : tu notes tes dépenses et l'app te dit combien tu peux dépenser aujourd'hui. YNAB accepte aussi la saisie à la main, avec une méthode plus complète, par abonnement. Bankin' fait l'inverse : elle réunit tes comptes bancaires et classe tes dépenses toute seule.",
+    "en": "To budget without giving access to your bank, choose Budgetino or YNAB. Budgetino has no bank connection at all: you log what you spend and it tells you how much you can spend today. YNAB also accepts manual entry, with a more complete method, on a subscription. Bankin' does the opposite: it brings your bank accounts together and sorts your spending for you.",
+    "es": "Para llevar tu presupuesto sin dar acceso a tu banco, elige Budgetino o YNAB. Budgetino no tiene conexión bancaria: anotas tus gastos y te dice cuánto puedes gastar hoy. YNAB también acepta la entrada manual, con un método más completo y por suscripción. Bankin' hace lo contrario: reúne tus cuentas bancarias y clasifica tus gastos sola."
+   },
+   "competitors": [
+    "YNAB",
+    "Bankin'"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Essai de 30 jours, puis abonnement",
+       "en": "30-day trial, then a subscription",
+       "es": "Prueba de 30 días y después suscripción"
+      },
+      {
+       "fr": "Gratuit, abonnements Plus et Pro",
+       "en": "Free, Plus and Pro subscriptions",
+       "es": "Gratis, suscripciones Plus y Pro"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Connexion à ta banque",
+      "en": "Bank connection",
+      "es": "Conexión con tu banco"
+     },
+     "ours": {
+      "fr": "Jamais",
+      "en": "Never",
+      "es": "Nunca"
+     },
+     "them": [
+      {
+       "fr": "Facultative : un compte peut rester non relié",
+       "en": "Optional: an account can stay unlinked",
+       "es": "Opcional: una cuenta puede quedar sin vincular"
+      },
+      {
+       "fr": "Au cœur de l'app : plus de 350 établissements européens",
+       "en": "At the heart of the app: 350+ European institutions",
+       "es": "Es la base de la app: más de 350 entidades europeas"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Ce que l'app te montre",
+      "en": "What it shows you",
+      "es": "Qué te muestra"
+     },
+     "ours": {
+      "fr": "Un seul chiffre : ce que tu peux dépenser aujourd'hui",
+      "en": "One number: what you can spend today",
+      "es": "Una sola cifra: lo que puedes gastar hoy"
+     },
+     "them": [
+      {
+       "fr": "Un plan de dépenses par catégorie",
+       "en": "A spending plan by category",
+       "es": "Un plan de gastos por categoría"
+      },
+      {
+       "fr": "Tous tes comptes et tes dépenses classées",
+       "en": "All your accounts and sorted spending",
+       "es": "Todas tus cuentas y tus gastos clasificados"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Où sont tes données",
+      "en": "Where your data is",
+      "es": "Dónde están tus datos"
+     },
+     "ours": {
+      "fr": "Sur ton téléphone, sans compte",
+      "en": "On your phone, no account",
+      "es": "En tu teléfono, sin cuenta"
+     },
+     "them": [
+      {
+       "fr": "Synchronisées entre tes appareils",
+       "en": "Synced between your devices",
+       "es": "Sincronizados entre tus dispositivos"
+      },
+      {
+       "fr": "Sur des serveurs en Europe",
+       "en": "On servers in Europe",
+       "es": "En servidores en Europa"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Un chiffre par jour : ton budget, moins le loyer et les factures, partagé sur les jours qui restent jusqu'à la paie.",
+     "Une dépense se note en deux secondes. Une photo du ticket de caisse marche aussi : le montant est lu sur le téléphone.",
+     "« Je peux l'acheter ? » : tape un prix, l'app te dit ce qu'il te restera par jour.",
+     "Gratuit : dépenses sans limite, 5 factures régulières et 1 objectif d'épargne."
+    ],
+    "en": [
+     "One number a day: your budget, minus rent and bills, spread over the days left until payday.",
+     "Logging an expense takes two seconds. A photo of the receipt works too: the amount is read on your phone.",
+     "“Can I afford it?”: type a price and see what you will have left per day.",
+     "Free: unlimited expenses, 5 recurring bills and 1 savings goal."
+    ],
+    "es": [
+     "Una cifra al día: tu presupuesto, menos el alquiler y las facturas, repartido entre los días que faltan hasta la nómina.",
+     "Anotar un gasto lleva dos segundos. También sirve una foto del tique: el importe se lee en el teléfono.",
+     "«¿Me lo puedo permitir?»: escribe un precio y verás cuánto te quedará al día.",
+     "Gratis: gastos ilimitados, 5 facturas fijas y 1 objetivo de ahorro."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis Bankin' si tu veux voir tous tes comptes au même endroit sans rien saisir. Choisis YNAB si tu gères un budget à plusieurs : un abonnement se partage jusqu'à six personnes. Budgetino te demande de noter tes dépenses et ne se partage pas en temps réel.",
+    "en": "Choose Bankin' if you want every account in one place without typing anything. Choose YNAB if you budget with others: one subscription can be shared by up to six people. Budgetino asks you to log your spending and has no live sharing.",
+    "es": "Elige Bankin' si quieres ver todas tus cuentas en un solo sitio sin escribir nada. Elige YNAB si llevas el presupuesto con otras personas: una suscripción se comparte entre hasta seis. Budgetino te pide anotar tus gastos y no se comparte en tiempo real."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "Peut-on gérer son budget sans connecter sa banque ?",
+      "en": "Can you budget without linking your bank account?",
+      "es": "¿Se puede llevar un presupuesto sin conectar el banco?"
+     },
+     "a": {
+      "fr": "Oui. Budgetino fonctionne seulement avec les montants que tu notes. YNAB permet aussi de créer un compte non relié et de saisir les opérations à la main.",
+      "en": "Yes. Budgetino works only with the amounts you log. YNAB also lets you create an unlinked account and enter transactions by hand.",
+      "es": "Sí. Budgetino funciona solo con los importes que anotas. YNAB también permite crear una cuenta sin vincular y escribir los movimientos a mano."
+     }
+    },
+    {
+     "q": {
+      "fr": "Comment Budgetino calcule-t-elle le chiffre du jour ?",
+      "en": "How does Budgetino work out today's number?",
+      "es": "¿Cómo calcula Budgetino la cifra del día?"
+     },
+     "a": {
+      "fr": "Elle prend ton budget du mois, retire le loyer, les factures et ton épargne, puis partage le reste sur les jours jusqu'à ta paie. Le calcul est écrit sous le chiffre.",
+      "en": "It takes your monthly budget, removes rent, bills and savings, then spreads the rest over the days until payday. The working is written under the number.",
+      "es": "Toma tu presupuesto del mes, resta el alquiler, las facturas y tu ahorro, y reparte el resto entre los días hasta la nómina. El cálculo aparece debajo de la cifra."
+     }
+    },
+    {
+     "q": {
+      "fr": "Budgetino et MyBudgetBrief, c'est la même app ?",
+      "en": "Are Budgetino and MyBudgetBrief the same app?",
+      "es": "¿Budgetino y MyBudgetBrief son la misma app?"
+     },
+     "a": {
+      "fr": "Oui. MyBudgetBrief s'appelle Budgetino depuis la version 2.0, en décembre 2026.",
+      "en": "Yes. MyBudgetBrief has been called Budgetino since version 2.0, in December 2026.",
+      "es": "Sí. MyBudgetBrief se llama Budgetino desde la versión 2.0, de diciembre de 2026."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "YNAB — App Store",
+     "url": "https://apps.apple.com/us/app/ynab-budget-money-planner/id1010865877"
+    },
+    {
+     "label": "YNAB — How to add an account (linked or unlinked)",
+     "url": "https://support.ynab.com/en_us/how-to-add-an-account-ByoxswMJs"
+    },
+    {
+     "label": "Bankin' — App Store",
+     "url": "https://apps.apple.com/us/app/bankin-your-money-manager/id447040033"
+    }
+   ]
+  },
+  {
+   "id": "breathing",
+   "app": "inhale",
+   "checked": "2026-12-25",
+   "slug": {
+    "fr": "app-coherence-cardiaque-respiration",
+    "en": "breathing-app-to-calm-down",
+    "es": "app-respiracion-para-calmarse"
+   },
+   "title": {
+    "fr": "Quelle application de respiration et de cohérence cardiaque ? Inhale, RespiRelax+ ou Breathwrk",
+    "en": "Which breathing app to calm down? Inhale, RespiRelax+ or Breathwrk",
+    "es": "¿Qué app de respiración para calmarte? Inhale, RespiRelax+ o Breathwrk"
+   },
+   "seo_title": {
+    "fr": "Application cohérence cardiaque : Inhale, RespiRelax+",
+    "en": "Free breathing apps compared: Inhale, Breathwrk",
+    "es": "Apps de respiración gratis: Inhale, Breathwrk"
+   },
+   "description": {
+    "fr": "Inhale, RespiRelax+ et Breathwrk comparées : ce qui est gratuit, les techniques, le guidage et ce qu'il y a pour les moments de panique.",
+    "en": "Inhale, RespiRelax+ and Breathwrk compared: what is free, the techniques, the guidance and what they offer when you panic.",
+    "es": "Inhale, RespiRelax+ y Breathwrk comparadas: qué es gratis, las técnicas, la guía y qué ofrecen en un momento de pánico."
+   },
+   "answer": {
+    "fr": "Pour faire seulement de la cohérence cardiaque, RespiRelax+ est gratuite et marche hors ligne. Pour choisir selon le moment (te calmer, dormir, te concentrer), Inhale propose 12 techniques, dont 4 gratuites, et un bouton SOS gratuit qui démarre tout de suite. Breathwrk a le plus grand catalogue, avec des cours, par abonnement.",
+    "en": "For coherent breathing only, RespiRelax+ is free and works offline. To pick by moment (calm down, sleep, focus), Inhale has 12 techniques, 4 of them free, and a free SOS button that starts right away. Breathwrk has the largest catalogue, with classes, on a subscription.",
+    "es": "Solo para la coherencia cardíaca, RespiRelax+ es gratis y funciona sin conexión. Para elegir según el momento (calmarte, dormir, concentrarte), Inhale tiene 12 técnicas, 4 de ellas gratis, y un botón SOS gratuito que empieza al instante. Breathwrk tiene el catálogo más grande, con clases, por suscripción."
+   },
+   "competitors": [
+    "RespiRelax+",
+    "Breathwrk"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit",
+       "en": "Free",
+       "es": "Gratis"
+      },
+      {
+       "fr": "Gratuit, abonnement Pro",
+       "en": "Free, Pro subscription",
+       "es": "Gratis, suscripción Pro"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Exercices",
+      "en": "Exercises",
+      "es": "Ejercicios"
+     },
+     "ours": {
+      "fr": "12 techniques, dont la cohérence cardiaque, la respiration carrée et le 4-7-8",
+      "en": "12 techniques, including coherent breathing, box breathing and 4-7-8",
+      "es": "12 técnicas, entre ellas coherencia cardíaca, respiración cuadrada y 4-7-8"
+     },
+     "them": [
+      {
+       "fr": "Cohérence cardiaque, avec un programme à personnaliser",
+       "en": "Coherent breathing, with a program you can customize",
+       "es": "Coherencia cardíaca, con un programa personalizable"
+      },
+      {
+       "fr": "Des centaines d'exercices et de cours",
+       "en": "Hundreds of exercises and classes",
+       "es": "Cientos de ejercicios y clases"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Guidage",
+      "en": "Guidance",
+      "es": "Guía"
+     },
+     "ours": {
+      "fr": "Image, vibrations, sons ; voix en Premium",
+      "en": "Visual, vibrations, sounds; voice with Premium",
+      "es": "Imagen, vibraciones, sonidos; voz con Premium"
+     },
+     "them": [
+      {
+       "fr": "Image et son",
+       "en": "Visual and sound",
+       "es": "Imagen y sonido"
+      },
+      {
+       "fr": "Image, sons, vibrations et coachs",
+       "en": "Visuals, sounds, vibrations and coaches",
+       "es": "Imagen, sonidos, vibraciones y entrenadores"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "En cas de panique",
+      "en": "When you panic",
+      "es": "En un momento de pánico"
+     },
+     "ours": {
+      "fr": "Bouton SOS gratuit, sans pub ni question",
+      "en": "Free SOS button, no ads, no questions",
+      "es": "Botón SOS gratis, sin anuncios ni preguntas"
+     },
+     "them": [
+      {
+       "fr": "Pas indiqué sur sa fiche",
+       "en": "Not mentioned in its listing",
+       "es": "No se indica en su ficha"
+      },
+      {
+       "fr": "Pas indiqué sur sa fiche",
+       "en": "Not mentioned in its listing",
+       "es": "No se indica en su ficha"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Tu choisis ce dont tu as besoin, l'app propose l'exercice.",
+     "Le SOS démarre tout de suite et reste gratuit.",
+     "Gratuit aussi : 4 techniques jusqu'à 5 minutes, 2 sons, les vibrations et 3 rappels par jour.",
+     "Widgets, app Apple Watch et minutes de pleine conscience dans l'app Santé."
+    ],
+    "en": [
+     "Pick what you need and the app suggests the exercise.",
+     "SOS starts right away and stays free.",
+     "Also free: 4 techniques up to 5 minutes, 2 sounds, vibrations and 3 reminders a day.",
+     "Widgets, an Apple Watch app and mindful minutes in Apple Health."
+    ],
+    "es": [
+     "Eliges lo que necesitas y la app propone el ejercicio.",
+     "El SOS empieza al instante y siempre es gratis.",
+     "También gratis: 4 técnicas de hasta 5 minutos, 2 sonidos, vibraciones y 3 recordatorios al día.",
+     "Widgets, app para Apple Watch y minutos de atención plena en Salud."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis RespiRelax+ si la cohérence cardiaque te suffit : elle est gratuite, et sa fiche App Store indique qu'elle ne collecte aucune donnée. Choisis Breathwrk si tu veux des cours avec des coachs, ou si tu es déjà membre Peloton. Ces apps ne soignent pas : si l'angoisse revient souvent, parles-en à un médecin.",
+    "en": "Choose RespiRelax+ if coherent breathing is all you need: it is free, and its App Store listing says it collects no data. Choose Breathwrk if you want classes with coaches, or if you are already a Peloton member. These apps are not treatment: if anxiety keeps coming back, talk to a doctor.",
+    "es": "Elige RespiRelax+ si te basta con la coherencia cardíaca: es gratis y su ficha indica que no recoge datos. Elige Breathwrk si quieres clases con entrenadores, o si ya eres miembro de Peloton. Estas apps no son un tratamiento: si la ansiedad vuelve a menudo, habla con un médico."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "Quelle est la cadence de la cohérence cardiaque ?",
+      "en": "What pace is coherent breathing?",
+      "es": "¿Qué ritmo tiene la coherencia cardíaca?"
+     },
+     "a": {
+      "fr": "Le plus souvent, six respirations par minute : cinq secondes pour inspirer, cinq pour expirer. Notre exercice en ligne gratuit suit ce rythme.",
+      "en": "Most often six breaths a minute: five seconds in, five seconds out. Our free online exercise follows this pace.",
+      "es": "Lo más habitual son seis respiraciones por minuto: cinco segundos para inspirar y cinco para espirar. Nuestro ejercicio en línea gratuito sigue ese ritmo."
+     }
+    },
+    {
+     "q": {
+      "fr": "Inhale est-elle gratuite ?",
+      "en": "Is Inhale free?",
+      "es": "¿Inhale es gratis?"
+     },
+     "a": {
+      "fr": "Oui pour le SOS, 4 techniques jusqu'à 5 minutes et les 3 premiers jours de chaque parcours. Premium ajoute les 12 techniques sans limite de durée, la voix et tous les sons.",
+      "en": "Yes for SOS, 4 techniques up to 5 minutes and the first 3 days of every path. Premium adds all 12 techniques with no time limit, voice and every sound.",
+      "es": "Sí para el SOS, 4 técnicas de hasta 5 minutos y los 3 primeros días de cada plan. Premium añade las 12 técnicas sin límite de tiempo, la voz y todos los sonidos."
+     }
+    },
+    {
+     "q": {
+      "fr": "Faut-il créer un compte ?",
+      "en": "Do I need an account?",
+      "es": "¿Hace falta una cuenta?"
+     },
+     "a": {
+      "fr": "Non. Inhale s'ouvre et se lance sans inscription.",
+      "en": "No. Inhale opens and starts without signing up.",
+      "es": "No. Inhale se abre y empieza sin registro."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "RespiRelax+ — App Store",
+     "url": "https://apps.apple.com/us/app/respirelax/id515900420"
+    },
+    {
+     "label": "Breathwrk — App Store",
+     "url": "https://apps.apple.com/us/app/breathwrk-breathing-exercises/id1481804500"
+    },
+    {
+     "label": "Breathwrk",
+     "url": "https://www.breathwrk.com"
+    }
+   ]
+  },
+  {
+   "id": "shift",
+   "app": "lunarest",
+   "checked": "2026-12-25",
+   "slug": {
+    "fr": "app-sommeil-travail-de-nuit",
+    "en": "sleep-app-for-shift-workers",
+    "es": "app-dormir-turno-de-noche"
+   },
+   "title": {
+    "fr": "Quelle app de sommeil quand on travaille de nuit ou en 3x8 ? LunaRest, Sleep Cycle ou Timeshifter",
+    "en": "The best sleep app for shift workers: LunaRest, Sleep Cycle or Timeshifter?",
+    "es": "¿Qué app de sueño si trabajas de noche o a turnos? LunaRest, Sleep Cycle o Timeshifter"
+   },
+   "seo_title": {
+    "fr": "App sommeil travail de nuit et 3x8 : comparatif",
+    "en": "Sleep apps for night shift workers compared",
+    "es": "Apps de sueño para turno de noche: comparativa"
+   },
+   "description": {
+    "fr": "LunaRest, Sleep Cycle et Timeshifter Shift Work comparées pour dormir en horaires décalés : planning, réveil, sons, compte et prix.",
+    "en": "LunaRest, Sleep Cycle and Timeshifter Shift Work compared for people on shifts: schedule, alarm, sounds, account and price.",
+    "es": "LunaRest, Sleep Cycle y Timeshifter Shift Work comparadas para quien trabaja a turnos: horario, alarma, sonidos, cuenta y precio."
+   },
+   "answer": {
+    "fr": "Si tes horaires changent, prends une app qui connaît ton planning. LunaRest te demande tes postes une fois, puis propose ta plage de sommeil, règle ton réveil et assombrit l'écran pour dormir en plein jour. Timeshifter Shift Work donne des conseils sur la lumière, la caféine et le sommeil. Sleep Cycle analyse tes nuits, mais sa fiche ne parle pas de planning de travail.",
+    "en": "If your hours change, choose an app that knows your schedule. LunaRest asks for your shifts once, then suggests your sleep window, sets your alarm and darkens the screen so you can sleep in the daytime. Timeshifter Shift Work gives advice on light, caffeine and sleep. Sleep Cycle analyzes your nights, but its listing does not mention work schedules.",
+    "es": "Si tus horarios cambian, elige una app que conozca tus turnos. LunaRest te los pide una vez y luego propone tu hora de dormir, pone la alarma y oscurece la pantalla para dormir de día. Timeshifter Shift Work da consejos sobre luz, cafeína y sueño. Sleep Cycle analiza tus noches, pero su ficha no habla de turnos de trabajo."
+   },
+   "competitors": [
+    "Sleep Cycle",
+    "Timeshifter Shift Work"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit, abonnement Premium",
+       "en": "Free, Premium subscription",
+       "es": "Gratis, suscripción Premium"
+      },
+      {
+       "fr": "Essai de 30 jours, puis abonnement",
+       "en": "30-day trial, then a subscription",
+       "es": "Prueba de 30 días y después suscripción"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Ton planning de travail",
+      "en": "Your work schedule",
+      "es": "Tus turnos"
+     },
+     "ours": {
+      "fr": "Oui : 3x8, 2x12, nuits fixes ou ton propre cycle, qui se répète",
+      "en": "Yes: 3x8, 2x12, fixed nights or your own repeating cycle",
+      "es": "Sí: 3x8, 2x12, noches fijas o tu propio ciclo, que se repite"
+     },
+     "them": [
+      {
+       "fr": "Pas indiqué sur sa fiche",
+       "en": "Not mentioned in its listing",
+       "es": "No se indica en su ficha"
+      },
+      {
+       "fr": "Oui, avec le temps de trajet",
+       "en": "Yes, with commute time",
+       "es": "Sí, con el tiempo de trayecto"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Au moment de dormir",
+      "en": "At bedtime",
+      "es": "Al ir a dormir"
+     },
+     "ours": {
+      "fr": "Écran sombre, sons, histoire et réveil calé sur ton poste",
+      "en": "Dark screen, sounds, story and an alarm set for your shift",
+      "es": "Pantalla oscura, sonidos, cuento y alarma según tu turno"
+     },
+     "them": [
+      {
+       "fr": "Analyse de la nuit, sons et réveil en sommeil léger",
+       "en": "Night analysis, sounds and an alarm in light sleep",
+       "es": "Análisis de la noche, sonidos y alarma en sueño ligero"
+      },
+      {
+       "fr": "Conseils sur l'heure du sommeil, la lumière et la caféine",
+       "en": "Advice on sleep timing, light and caffeine",
+       "es": "Consejos sobre la hora de dormir, la luz y la cafeína"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Compte",
+      "en": "Account",
+      "es": "Cuenta"
+     },
+     "ours": {
+      "fr": "Aucun compte nécessaire",
+      "en": "No account needed",
+      "es": "Sin cuenta"
+     },
+     "them": [
+      {
+       "fr": "Facultatif",
+       "en": "Optional",
+       "es": "Opcional"
+      },
+      {
+       "fr": "Sa fiche indique l'usage d'un nom et d'un e-mail",
+       "en": "Its listing mentions the use of a name and email",
+       "es": "Su ficha indica el uso de un nombre y un correo"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Ton cycle s'entre une fois. Un jour change ? Deux touches, et le réveil suit.",
+     "La plage de sommeil tient compte de tes heures, de ton trajet et de la durée que tu veux dormir.",
+     "Pour le jour : pluie, mer, bruit blanc, et une pancarte « Je dors » à envoyer à tes proches.",
+     "Gratuit : planning, plage de sommeil, réveils, 5 sons et sieste."
+    ],
+    "en": [
+     "Enter your cycle once. One day changes? Two taps, and the alarm follows.",
+     "Your sleep window takes into account your hours, your commute and how long you want to sleep.",
+     "For daytime: rain, sea, white noise, and an “I'm asleep” sign to send to the people around you.",
+     "Free: schedule, sleep window, alarms, 5 sounds and naps."
+    ],
+    "es": [
+     "Tu ciclo se escribe una vez. ¿Cambia un día? Dos toques y la alarma se adapta.",
+     "La hora de dormir tiene en cuenta tu horario, el trayecto y cuánto quieres dormir.",
+     "Para el día: lluvia, mar, ruido blanco y un cartel «Estoy durmiendo» para avisar a los tuyos.",
+     "Gratis: turnos, hora de dormir, alarmas, 5 sonidos y siesta."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis Sleep Cycle si tes horaires sont réguliers et que tu veux surtout des courbes et des statistiques de sommeil. Choisis Timeshifter si tu cherches un programme de conseils sur la lumière et la caféine, et qu'un abonnement te convient. LunaRest n'est pas un dispositif médical : si ton sommeil t'inquiète, parles-en à un médecin.",
+    "en": "Choose Sleep Cycle if your hours are regular and you mainly want sleep charts and statistics. Choose Timeshifter if you want a program of advice on light and caffeine and are fine with a subscription. LunaRest is not a medical device: if your sleep worries you, talk to a doctor.",
+    "es": "Elige Sleep Cycle si tienes un horario regular y quieres sobre todo gráficos y estadísticas de sueño. Elige Timeshifter si buscas un programa de consejos sobre luz y cafeína y te va bien una suscripción. LunaRest no es un producto sanitario: si te preocupa tu sueño, habla con un médico."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "LunaRest gère-t-elle les 3x8 et les 2x12 ?",
+      "en": "Does LunaRest handle rotating and 12-hour shifts?",
+      "es": "¿LunaRest admite turnos 3x8 y 2x12?"
+     },
+     "a": {
+      "fr": "Oui, et aussi 4 jours puis 4 de repos, les nuits fixes ou ton propre cycle. Il se répète tout seul.",
+      "en": "Yes, and also 4 on 4 off, fixed nights or your own cycle. It repeats by itself.",
+      "es": "Sí, y también 4 días y 4 de descanso, noches fijas o tu propio ciclo. Se repite solo."
+     }
+    },
+    {
+     "q": {
+      "fr": "Le réveil sonne-t-il si le téléphone est en silencieux ?",
+      "en": "Does the alarm ring when the phone is on silent?",
+      "es": "¿Suena la alarma con el teléfono en silencio?"
+     },
+     "a": {
+      "fr": "À partir d'iOS 26, oui. Avant iOS 26, c'est une notification : garde le son activé.",
+      "en": "From iOS 26, yes. Before iOS 26 it is a notification, so keep the sound on.",
+      "es": "A partir de iOS 26, sí. Antes de iOS 26 es una notificación: deja el sonido activado."
+     }
+    },
+    {
+     "q": {
+      "fr": "Mes horaires de travail sont-ils envoyés quelque part ?",
+      "en": "Is my work schedule sent anywhere?",
+      "es": "¿Se envían mis turnos a algún sitio?"
+     },
+     "a": {
+      "fr": "Non. Ton planning et tes nuits restent sur ton téléphone, sans compte.",
+      "en": "No. Your schedule and your nights stay on your phone, with no account.",
+      "es": "No. Tus turnos y tus noches se quedan en tu teléfono, sin cuenta."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "Sleep Cycle — App Store",
+     "url": "https://apps.apple.com/us/app/sleep-cycle-tracker-sounds/id320606217"
+    },
+    {
+     "label": "Sleep Cycle — Privacy Policy",
+     "url": "https://sleepcycle.com/privacy-policy"
+    },
+    {
+     "label": "Timeshifter Shift Work — App Store",
+     "url": "https://apps.apple.com/us/app/timeshifter-shift-work/id1594538527"
+    },
+    {
+     "label": "Timeshifter — Shift work app",
+     "url": "https://www.timeshifter.com/shift-work-app"
+    }
+   ]
+  },
+  {
+   "id": "affirmations",
+   "app": "mantrame",
+   "checked": "2026-12-25",
+   "slug": {
+    "fr": "app-affirmations-positives-gratuite",
+    "en": "free-affirmation-app",
+    "es": "app-afirmaciones-positivas-gratis"
+   },
+   "title": {
+    "fr": "Quelle app d'affirmations positives gratuite ? MantraMe, I am ou Motivation",
+    "en": "Which free affirmation app? MantraMe, I am or Motivation",
+    "es": "¿Qué app de afirmaciones positivas gratis? MantraMe, I am o Motivation"
+   },
+   "seo_title": {
+    "fr": "App d'affirmations positives gratuite : comparatif",
+    "en": "Free affirmation apps: MantraMe, I am, Motivation",
+    "es": "Apps de afirmaciones positivas gratis: comparativa"
+   },
+   "description": {
+    "fr": "MantraMe, I am et Motivation comparées : ce que tu lis chaque jour, ce qui est gratuit, l'envoi à un proche et les rappels.",
+    "en": "MantraMe, I am and Motivation compared: what you read each day, what is free, sending to a friend and reminders.",
+    "es": "MantraMe, I am y Motivation comparadas: qué lees cada día, qué es gratis, enviar a alguien y los recordatorios."
+   },
+   "answer": {
+    "fr": "Pour un petit mot par jour, à garder ou à envoyer à quelqu'un, choisis MantraMe : le mot du jour est gratuit dans trois tons (doux, cash ou câlin). Pour te répéter des affirmations plusieurs fois par jour, I am est faite pour ça. Pour des citations classées par thème, Motivation en propose des milliers.",
+    "en": "For one short message a day, to keep or send to someone, choose MantraMe: the word of the day is free in three tones (gentle, blunt or cuddly). To repeat affirmations several times a day, I am is built for that. For quotes sorted by topic, Motivation has thousands.",
+    "es": "Para un mensaje corto al día, para guardar o enviar, elige MantraMe: el mensaje del día es gratis en tres tonos (suave, directo o cariñoso). Para repetirte afirmaciones varias veces al día, I am está hecha para eso. Para citas ordenadas por tema, Motivation tiene miles."
+   },
+   "competitors": [
+    "I am",
+    "Motivation"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit, Premium par mois, par an ou à vie",
+       "en": "Free, Premium monthly, yearly or lifetime",
+       "es": "Gratis, Premium mensual, anual o de por vida"
+      },
+      {
+       "fr": "Gratuit, Premium par mois, par an ou à vie",
+       "en": "Free, Premium monthly, yearly or lifetime",
+       "es": "Gratis, Premium mensual, anual o de por vida"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Ce que tu lis",
+      "en": "What you read",
+      "es": "Qué lees"
+     },
+     "ours": {
+      "fr": "Un mot du jour dans le ton que tu choisis",
+      "en": "A word of the day in the tone you pick",
+      "es": "Un mensaje del día en el tono que eliges"
+     },
+     "them": [
+      {
+       "fr": "Des affirmations à se répéter",
+       "en": "Affirmations to repeat to yourself",
+       "es": "Afirmaciones para repetirte"
+      },
+      {
+       "fr": "Des citations par thème",
+       "en": "Quotes by topic",
+       "es": "Citas por tema"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Envoyer à un proche",
+      "en": "Send to someone",
+      "es": "Enviar a alguien"
+     },
+     "ours": {
+      "fr": "En image, par message ou WhatsApp, gratuit",
+      "en": "As an image, by message or WhatsApp, free",
+      "es": "Como imagen, por mensaje o WhatsApp, gratis"
+     },
+     "them": [
+      {
+       "fr": "Pas indiqué sur sa fiche",
+       "en": "Not mentioned in its listing",
+       "es": "No se indica en su ficha"
+      },
+      {
+       "fr": "Oui, partage de la citation",
+       "en": "Yes, share the quote",
+       "es": "Sí, compartir la cita"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Rappels",
+      "en": "Reminders",
+      "es": "Recordatorios"
+     },
+     "ours": {
+      "fr": "3 par jour, gratuits",
+      "en": "3 a day, free",
+      "es": "3 al día, gratis"
+     },
+     "them": [
+      {
+       "fr": "Tout au long de la journée",
+       "en": "Throughout the day",
+       "es": "A lo largo del día"
+      },
+      {
+       "fr": "Illimités avec Premium",
+       "en": "Unlimited with Premium",
+       "es": "Ilimitados con Premium"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Trois tons : doux te console, cash te fait rire, câlin te réconforte.",
+     "Des mots pour chaque moment : lundi matin, rupture, nuit blanche, pour une amie.",
+     "Tu peux écrire les tiens et les envoyer sur un joli papier.",
+     "Tes mots et tes favoris restent sur ton téléphone, sans compte."
+    ],
+    "en": [
+     "Three tones: gentle comforts you, blunt makes you laugh, cuddly warms you up.",
+     "Words for every moment: Monday morning, a breakup, a sleepless night, for a friend.",
+     "Write your own and send them on pretty paper.",
+     "Your words and favorites stay on your phone, no account."
+    ],
+    "es": [
+     "Tres tonos: suave te consuela, directo te hace reír, cariñoso te reconforta.",
+     "Mensajes para cada momento: lunes por la mañana, una ruptura, una noche en vela, para una amiga.",
+     "Puedes escribir los tuyos y enviarlos en un papel bonito.",
+     "Tus mensajes y favoritos se quedan en tu teléfono, sin cuenta."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis I am si tu veux voir la même idée revenir plusieurs fois par jour. Choisis Motivation si tu préfères des citations de sportifs, de films ou de philosophes. Aucune de ces apps ne remplace un psychologue : si tu vas mal, parles-en à quelqu'un.",
+    "en": "Choose I am if you want the same idea to come back several times a day. Choose Motivation if you prefer quotes from athletes, movies or philosophers. None of these apps replaces a therapist: if you are struggling, talk to someone.",
+    "es": "Elige I am si quieres que la misma idea vuelva varias veces al día. Elige Motivation si prefieres citas de deportistas, películas o filósofos. Ninguna sustituye a un psicólogo: si lo estás pasando mal, habla con alguien."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "Qu'est-ce qui est gratuit dans MantraMe ?",
+      "en": "What is free in MantraMe?",
+      "es": "¿Qué es gratis en MantraMe?"
+     },
+     "a": {
+      "fr": "Le mot du jour dans les trois tons, 3 autres mots par jour, l'envoi, les favoris, 3 mots écrits par toi, 3 rappels et un petit widget. Il y a une pub au lancement.",
+      "en": "The word of the day in all three tones, 3 more words a day, sending, favorites, 3 words of your own, 3 reminders and one small widget. There is one ad at launch.",
+      "es": "El mensaje del día en los tres tonos, 3 mensajes más al día, enviar, favoritos, 3 mensajes tuyos, 3 recordatorios y un widget pequeño. Hay un anuncio al abrir."
+     }
+    },
+    {
+     "q": {
+      "fr": "Peut-on utiliser MantraMe sans abonnement ?",
+      "en": "Can I use MantraMe without a subscription?",
+      "es": "¿Se puede usar MantraMe sin suscripción?"
+     },
+     "a": {
+      "fr": "Oui. Et si tu veux tout débloquer sans t'abonner, il existe un achat unique à vie.",
+      "en": "Yes. And to unlock everything without subscribing, there is a one-time lifetime purchase.",
+      "es": "Sí. Y para desbloquearlo todo sin suscribirte, hay un pago único de por vida."
+     }
+    },
+    {
+     "q": {
+      "fr": "Où trouver des messages à envoyer sans installer d'app ?",
+      "en": "Where can I find messages to send without installing an app?",
+      "es": "¿Dónde encuentro mensajes para enviar sin instalar nada?"
+     },
+     "a": {
+      "fr": "Notre page « Messages de soutien » en propose 32 à copier, gratuitement.",
+      "en": "Our “Encouraging messages” page has 32 you can copy for free.",
+      "es": "Nuestra página de mensajes de ánimo tiene 32 para copiar gratis."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "I am — App Store",
+     "url": "https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917"
+    },
+    {
+     "label": "Motivation — App Store",
+     "url": "https://apps.apple.com/us/app/motivation-daily-quotes/id876080126"
+    }
+   ]
+  },
+  {
+   "id": "intimate",
+   "app": "nova",
+   "checked": "2026-12-25",
+   "slug": {
+    "fr": "app-rappel-pilule-prep-discrete",
+    "en": "discreet-birth-control-prep-reminder-app",
+    "es": "app-recordatorio-pildora-prep-discreta"
+   },
+   "title": {
+    "fr": "Rappel de pilule ou de PrEP discret : Nova, MyTherapy ou Medisafe ?",
+    "en": "A discreet birth control or PrEP reminder: Nova, MyTherapy or Medisafe?",
+    "es": "Recordatorio discreto de la píldora o la PrEP: ¿Nova, MyTherapy o Medisafe?"
+   },
+   "seo_title": {
+    "fr": "Application rappel pilule et PrEP : comparatif",
+    "en": "Birth control and PrEP reminder apps compared",
+    "es": "Apps para recordar la píldora o la PrEP"
+   },
+   "description": {
+    "fr": "Nova, MyTherapy et Medisafe comparées pour la pilule ou la PrEP : discrétion, compte, tests, vaccins, PDF pour le médecin et prix.",
+    "en": "Nova, MyTherapy and Medisafe compared for birth control or PrEP: discretion, account, tests, vaccines, PDF for your doctor and price.",
+    "es": "Nova, MyTherapy y Medisafe comparadas para la píldora o la PrEP: discreción, cuenta, pruebas, vacunas, PDF para el médico y precio."
+   },
+   "answer": {
+    "fr": "Pour un rappel de pilule ou de PrEP que personne ne comprend en voyant ton écran, choisis Nova : la notification dit seulement « C'est l'heure. » et l'app garde aussi tes tests, vaccins et rendez-vous. MyTherapy et Medisafe conviennent mieux si tu prends plusieurs médicaments ou si tu gères ceux de ta famille.",
+    "en": "For a birth control or PrEP reminder nobody understands when they see your screen, choose Nova: the notification only says it is time, and the app also keeps your tests, vaccines and appointments. MyTherapy and Medisafe are a better fit if you take several medicines or manage your family's.",
+    "es": "Para un recordatorio de la píldora o la PrEP que nadie entienda al ver tu pantalla, elige Nova: el aviso solo dice que es la hora, y la app guarda también tus pruebas, vacunas y citas. MyTherapy y Medisafe convienen más si tomas varios medicamentos o gestionas los de tu familia."
+   },
+   "competitors": [
+    "MyTherapy",
+    "Medisafe"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Téléchargement gratuit",
+       "en": "Free to download",
+       "es": "Descarga gratuita"
+      },
+      {
+       "fr": "Gratuit, abonnement Premium",
+       "en": "Free, Premium subscription",
+       "es": "Gratis, suscripción Premium"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Faite pour",
+      "en": "Made for",
+      "es": "Pensada para"
+     },
+     "ours": {
+      "fr": "La santé intime : pilule, PrEP, patch, anneau, tests, vaccins",
+      "en": "Intimate health: pill, PrEP, patch, ring, tests, vaccines",
+      "es": "La salud íntima: píldora, PrEP, parche, anillo, pruebas, vacunas"
+     },
+     "them": [
+      {
+       "fr": "Tous les médicaments, les mesures et les symptômes",
+       "en": "All medicines, measurements and symptoms",
+       "es": "Todos los medicamentos, mediciones y síntomas"
+      },
+      {
+       "fr": "Tous les médicaments, pour toi et ta famille",
+       "en": "All medicines, for you and your family",
+       "es": "Todos los medicamentos, para ti y tu familia"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Compte",
+      "en": "Account",
+      "es": "Cuenta"
+     },
+     "ours": {
+      "fr": "Aucun compte nécessaire",
+      "en": "No account needed",
+      "es": "Sin cuenta"
+     },
+     "them": [
+      {
+       "fr": "Pas obligatoire pour l'usage de base",
+       "en": "Not required for basic use",
+       "es": "No obligatoria para el uso básico"
+      },
+      {
+       "fr": "Mode invité possible : les données restent alors sur l'appareil",
+       "en": "Guest mode available: data then stays on the device",
+       "es": "Modo invitado disponible: los datos se quedan en el dispositivo"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Pour ton médecin",
+      "en": "For your doctor",
+      "es": "Para tu médico"
+     },
+     "ours": {
+      "fr": "PDF (Premium)",
+      "en": "PDF (Premium)",
+      "es": "PDF (Premium)"
+     },
+     "them": [
+      {
+       "fr": "Rapports de santé",
+       "en": "Health reports",
+       "es": "Informes de salud"
+      },
+      {
+       "fr": "Rapport en PDF",
+       "en": "PDF report",
+       "es": "Informe en PDF"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Le rappel ne nomme jamais ton traitement. Tu réponds « Pris » ou « Dans 15 min » sans ouvrir l'app.",
+     "Verrou avec le visage, l'empreinte ou le code, et aperçu masqué quand tu changes d'app.",
+     "Tests, vaccins, ordonnances et rendez-vous au même endroit.",
+     "Gratuit : un traitement, les tests, les vaccins, les rappels et la sauvegarde. Réservée aux 17 ans et plus."
+    ],
+    "en": [
+     "The reminder never names your treatment. Answer “Taken” or “In 15 min” without opening the app.",
+     "Lock with your face, fingerprint or passcode, and a hidden preview when you switch apps.",
+     "Tests, vaccines, prescriptions and appointments in one place.",
+     "Free: one treatment, tests, vaccines, reminders and backup. For people aged 17 and over."
+    ],
+    "es": [
+     "El aviso nunca nombra tu tratamiento. Respondes «Tomada» o «En 15 min» sin abrir la app.",
+     "Bloqueo con la cara, la huella o el código, y vista previa oculta al cambiar de app.",
+     "Pruebas, vacunas, recetas y citas en un solo sitio.",
+     "Gratis: un tratamiento, pruebas, vacunas, avisos y copia de seguridad. Para mayores de 17 años."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis MyTherapy ou Medisafe si tu suis plusieurs médicaments, une tension ou une glycémie, ou si tu aides un proche. Nova est un carnet avec des rappels : elle ne donne pas de conseil médical et ne calcule aucun délai. En cas d'oubli ou de doute, demande à un médecin ou à un pharmacien.",
+    "en": "Choose MyTherapy or Medisafe if you track several medicines, blood pressure or blood sugar, or help a relative. Nova is a notebook with reminders: it gives no medical advice and calculates no time limits. If you miss a dose or have a doubt, ask a doctor or pharmacist.",
+    "es": "Elige MyTherapy o Medisafe si sigues varios medicamentos, la tensión o la glucosa, o si ayudas a un familiar. Nova es un cuaderno con avisos: no da consejos médicos ni calcula plazos. Si olvidas una toma o tienes dudas, pregunta a un médico o farmacéutico."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "Que voit-on sur l'écran quand le rappel arrive ?",
+      "en": "What shows on the screen when the reminder arrives?",
+      "es": "¿Qué se ve en la pantalla cuando llega el aviso?"
+     },
+     "a": {
+      "fr": "Seulement que c'est l'heure. Ni le nom du traitement, ni le mot pilule ou PrEP.",
+      "en": "Only that it is time. Not the name of the treatment, nor the words pill or PrEP.",
+      "es": "Solo que es la hora. Ni el nombre del tratamiento, ni las palabras píldora o PrEP."
+     }
+    },
+    {
+     "q": {
+      "fr": "Nova envoie-t-elle mes données de santé ?",
+      "en": "Does Nova send my health data anywhere?",
+      "es": "¿Nova envía mis datos de salud?"
+     },
+     "a": {
+      "fr": "Tes notes restent sur ton téléphone et nous ne les recevons jamais. Aucun compte n'est nécessaire.",
+      "en": "Your notes stay on your phone and we never receive them. No account is needed.",
+      "es": "Tus notas se quedan en tu teléfono y nunca las recibimos. No hace falta cuenta."
+     }
+    },
+    {
+     "q": {
+      "fr": "Un rappel peut-il ne pas sonner ?",
+      "en": "Can a reminder fail to ring?",
+      "es": "¿Puede fallar un aviso?"
+     },
+     "a": {
+      "fr": "Oui, si le téléphone est éteint ou si les notifications sont coupées. Ne compte pas sur une seule app pour un traitement important.",
+      "en": "Yes, if the phone is off or notifications are turned off. Do not rely on a single app for an important treatment.",
+      "es": "Sí, si el teléfono está apagado o las notificaciones desactivadas. No dependas de una sola app para un tratamiento importante."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "MyTherapy — App Store",
+     "url": "https://apps.apple.com/us/app/pill-reminder-mytherapy/id662170995"
+    },
+    {
+     "label": "MyTherapy — App for HIV therapy",
+     "url": "https://www.mytherapyapp.com/app-for-hiv-and-aids"
+    },
+    {
+     "label": "Medisafe — App Store",
+     "url": "https://apps.apple.com/us/app/medisafe-medication-management/id573916946"
+    },
+    {
+     "label": "Medisafe — Guest mode and accounts",
+     "url": "https://help-center.medisafe.com/en/articles/11703330-how-to-check-if-you-have-a-medisafe-account"
+    }
+   ]
+  },
+  {
+   "id": "dating",
+   "app": "chapter",
+   "checked": "2026-12-25",
+   "slug": {
+    "fr": "app-journal-rencontres-prive",
+    "en": "private-dating-journal-app",
+    "es": "app-diario-de-citas-privado"
+   },
+   "title": {
+    "fr": "Un journal de rencontres privé : Chapter, Day One ou Journal d'Apple ?",
+    "en": "A private dating journal app: Chapter, Day One or Apple Journal?",
+    "es": "Un diario de citas privado: ¿Chapter, Day One o Diario de Apple?"
+   },
+   "seo_title": {
+    "fr": "Journal de rencontres privé : Chapter ou Day One ?",
+    "en": "Dating journal app: Chapter vs Day One vs Journal",
+    "es": "App de diario de citas: Chapter, Day One o Diario"
+   },
+   "description": {
+    "fr": "Où noter ses rendez-vous sans que personne ne les lise ? Chapter, Day One et l'app Journal d'Apple comparées : compte, verrou, rappels, prix.",
+    "en": "Where to write about your dates without anyone reading it: Chapter, Day One and Apple's Journal app compared on account, lock, reminders, price.",
+    "es": "Dónde anotar tus citas sin que nadie las lea: Chapter, Day One y la app Diario de Apple comparadas por cuenta, bloqueo, avisos y precio."
+   },
+   "answer": {
+    "fr": "Pour te souvenir de ce que quelqu'un t'a raconté avant de le revoir, choisis Chapter : une page par personne, à relire juste avant le rendez-vous, et des notes qui restent sur ton téléphone. Pour un journal de toute ta vie, Day One est plus complète. Pour écrire simplement et gratuitement, l'app Journal d'Apple est très bien.",
+    "en": "To remember what someone told you before you see them again, choose Chapter: one page per person, to reread just before the date, with notes that stay on your phone. For a journal of your whole life, Day One is more complete. To write simply and for free, Apple's Journal app does the job well.",
+    "es": "Para recordar lo que alguien te contó antes de volver a verle, elige Chapter: una página por persona, para releer justo antes de la cita, con notas que se quedan en tu teléfono. Para un diario de toda tu vida, Day One es más completa. Para escribir de forma sencilla y gratis, la app Diario de Apple funciona muy bien."
+   },
+   "competitors": [
+    "Day One",
+    "Apple Journal"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": "__PRICE__",
+     "them": [
+      {
+       "fr": "Gratuit, abonnements Silver et Gold",
+       "en": "Free, Silver and Gold subscriptions",
+       "es": "Gratis, suscripciones Silver y Gold"
+      },
+      {
+       "fr": "Gratuit",
+       "en": "Free",
+       "es": "Gratis"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Faite pour",
+      "en": "Made for",
+      "es": "Pensada para"
+     },
+     "ours": {
+      "fr": "Les rencontres : une page par personne",
+      "en": "Dating: one page per person",
+      "es": "Las citas: una página por persona"
+     },
+     "them": [
+      {
+       "fr": "Un journal complet, avec photos et modèles",
+       "en": "A full journal, with photos and templates",
+       "es": "Un diario completo, con fotos y plantillas"
+      },
+      {
+       "fr": "Un journal simple, avec des suggestions",
+       "en": "A simple journal, with suggestions",
+       "es": "Un diario sencillo, con sugerencias"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Où sont tes données",
+      "en": "Where your data is",
+      "es": "Dónde están tus datos"
+     },
+     "ours": {
+      "fr": "Sur ton téléphone, sans compte",
+      "en": "On your phone, no account",
+      "es": "En tu teléfono, sin cuenta"
+     },
+     "them": [
+      {
+       "fr": "Sur l'appareil sans compte, synchronisées avec un compte",
+       "en": "On the device without an account, synced with one",
+       "es": "En el dispositivo sin cuenta, sincronizados con cuenta"
+      },
+      {
+       "fr": "Sur l'appareil et dans iCloud, chiffrées de bout en bout avec un code et l'identification à deux facteurs",
+       "en": "On the device and in iCloud, end-to-end encrypted with a passcode and two-factor authentication",
+       "es": "En el dispositivo y en iCloud, cifrados de extremo a extremo con código y autenticación de dos factores"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Rappels",
+      "en": "Reminders",
+      "es": "Avisos"
+     },
+     "ours": {
+      "fr": "Avant le rendez-vous, sans afficher de prénom",
+      "en": "Before the date, without showing a name",
+      "es": "Antes de la cita, sin mostrar el nombre"
+     },
+     "them": [
+      {
+       "fr": "Pour penser à écrire",
+       "en": "To remember to write",
+       "es": "Para acordarte de escribir"
+      },
+      {
+       "fr": "Pour penser à écrire",
+       "en": "To remember to write",
+       "es": "Para acordarte de escribir"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Avant : ce qu'il faut retenir, ce que tu veux demander, ce que tu as déjà raconté.",
+     "Après : tout se note en 30 secondes. Tu notes ton ressenti, jamais la personne.",
+     "Verrou avec le visage, l'empreinte ou le code, et aperçu masqué.",
+     "Gratuit : 5 chapitres ouverts, notes et rappels sans limite. Réservée aux 17 ans et plus."
+    ],
+    "en": [
+     "Before: what to remember, what you want to ask, what you already told them.",
+     "After: everything is noted in 30 seconds. You record how you feel and never rate the person.",
+     "Lock with your face, fingerprint or passcode, and a hidden preview.",
+     "Free: 5 open chapters, unlimited notes and reminders. For people aged 17 and over."
+    ],
+    "es": [
+     "Antes: lo que hay que recordar, lo que quieres preguntar, lo que ya contaste.",
+     "Después: todo se anota en 30 segundos. Apuntas cómo te sientes y nunca puntúas a la persona.",
+     "Bloqueo con la cara, la huella o el código, y vista previa oculta.",
+     "Gratis: 5 capítulos abiertos, notas y avisos ilimitados. Para mayores de 17 años."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis Day One si tu veux écrire sur tout, avec des photos, et retrouver ton journal sur plusieurs appareils. Choisis Journal d'Apple si tu veux une app déjà conçue pour l'iPhone, sans rien payer. Chapter est faite pour les rencontres et rien d'autre.",
+    "en": "Choose Day One if you want to write about everything, with photos, and find your journal on several devices. Choose Apple Journal if you want Apple's own app and nothing to pay. Chapter is for dating and nothing else.",
+    "es": "Elige Day One si quieres escribir sobre todo, con fotos, y tener tu diario en varios dispositivos. Elige Diario de Apple si quieres la app del propio iPhone, sin pagar nada. Chapter es para las citas y nada más."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "La personne peut-elle savoir que j'ai une page sur elle ?",
+      "en": "Can the person know I have a page about them?",
+      "es": "¿Puede saber la persona que tengo una página sobre ella?"
+     },
+     "a": {
+      "fr": "Non. Rien n'est envoyé ni partagé. Garde quand même ces notes pour toi et évite les noms complets.",
+      "en": "No. Nothing is sent or shared. Still, keep these notes to yourself and avoid full names.",
+      "es": "No. No se envía ni se comparte nada. Aun así, guarda estas notas para ti y evita los nombres completos."
+     }
+    },
+    {
+     "q": {
+      "fr": "Chapter est-elle une app de rencontre ?",
+      "en": "Is Chapter a dating app?",
+      "es": "¿Chapter es una app para ligar?"
+     },
+     "a": {
+      "fr": "Non. Elle ne présente personne : c'est un carnet pour tes propres rendez-vous.",
+      "en": "No. It does not introduce you to anyone: it is a notebook for your own dates.",
+      "es": "No. No te presenta a nadie: es un cuaderno para tus propias citas."
+     }
+    },
+    {
+     "q": {
+      "fr": "Que faire quand une histoire est finie ?",
+      "en": "What happens when a story ends?",
+      "es": "¿Qué pasa cuando una historia termina?"
+     },
+     "a": {
+      "fr": "Tu fermes le chapitre : tu le gardes hors de vue, ou tu l'effaces.",
+      "en": "You close the chapter: keep it out of sight, or delete it.",
+      "es": "Cierras el capítulo: lo guardas fuera de la vista o lo borras."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "Day One — App Store",
+     "url": "https://apps.apple.com/us/app/day-one-daily-journal-diary/id1044867788"
+    },
+    {
+     "label": "Day One — Is my data secure and private?",
+     "url": "https://dayoneapp.com/guides/tips-and-tutorials/is-my-data-secure-and-private/"
+    },
+    {
+     "label": "Apple — Journal, App Store",
+     "url": "https://apps.apple.com/us/app/journal/id6447391597"
+    },
+    {
+     "label": "Apple — Protect your journal entries",
+     "url": "https://support.apple.com/guide/iphone/protect-your-journal-entries-iph9c59b1557/ios"
+    }
+   ],
+   "competitor_names": {
+    "Apple Journal": {
+     "fr": "Journal d'Apple",
+     "en": "Apple Journal",
+     "es": "Diario de Apple"
+    }
+   }
+  },
+  {
+   "id": "pets",
+   "app": "furwell",
+   "checked": "2026-12-25",
+   "slug": {
+    "fr": "app-carnet-de-sante-chien-chat",
+    "en": "pet-health-record-app",
+    "es": "app-cartilla-de-salud-perro-gato"
+   },
+   "title": {
+    "fr": "Carnet de santé du chien et du chat sur iPhone : Furwell, 11pets ou DogNote ?",
+    "en": "A pet health record app for iPhone: Furwell, 11pets or DogNote?",
+    "es": "Cartilla de salud del perro y el gato en el iPhone: ¿Furwell, 11pets o DogNote?"
+   },
+   "seo_title": {
+    "fr": "Application carnet de santé chien et chat : comparatif",
+    "en": "Pet health record apps: Furwell, 11pets, DogNote",
+    "es": "App de cartilla de salud para perro y gato"
+   },
+   "description": {
+    "fr": "Furwell, 11pets et DogNote comparées : vaccins, vermifuges, rappels, partage en famille, compte et prix.",
+    "en": "Furwell, 11pets and DogNote compared: vaccines, deworming, reminders, family sharing, account and price.",
+    "es": "Furwell, 11pets y DogNote comparadas: vacunas, desparasitación, avisos, uso en familia, cuenta y precio."
+   },
+   "answer": {
+    "fr": "Pour garder les vaccins et les vermifuges de ton animal sans créer de compte, choisis Furwell : tu indiques l'espèce et l'âge, elle propose un calendrier de soins et t'envoie les rappels. Si vous êtes plusieurs à vous occuper de l'animal, DogNote est faite pour la famille. 11pets garde les mêmes données sur plusieurs appareils.",
+    "en": "To keep your pet's vaccines and deworming without creating an account, choose Furwell: enter the species and age, and it suggests a care schedule and sends the reminders. If several people look after the pet, DogNote is made for families. 11pets keeps the same data on several devices.",
+    "es": "Para guardar las vacunas y la desparasitación de tu mascota sin crear una cuenta, elige Furwell: indicas la especie y la edad, y propone un calendario de cuidados y envía los avisos. Si varias personas cuidan del animal, DogNote está hecha para la familia. 11pets mantiene los mismos datos en varios dispositivos."
+   },
+   "competitors": [
+    "11pets",
+    "DogNote"
+   ],
+   "rows": [
+    {
+     "label": {
+      "fr": "Prix",
+      "en": "Price",
+      "es": "Precio"
+     },
+     "ours": {
+      "fr": "Gratuit pour un animal, Premium par mois, par an ou à vie",
+      "en": "Free for one pet, Premium monthly, yearly or lifetime",
+      "es": "Gratis para una mascota, Premium mensual, anual o de por vida"
+     },
+     "them": [
+      {
+       "fr": "Gratuit, offre payante par abonnement",
+       "en": "Free, with a paid plan",
+       "es": "Gratis, con plan de pago"
+      },
+      {
+       "fr": "Gratuit, abonnement Premium",
+       "en": "Free, Premium subscription",
+       "es": "Gratis, suscripción Premium"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Vaccins et vermifuges",
+      "en": "Vaccines and deworming",
+      "es": "Vacunas y desparasitación"
+     },
+     "ours": {
+      "fr": "Calendrier proposé selon l'espèce et l'âge, à valider avec le véto",
+      "en": "Schedule suggested by species and age, to confirm with your vet",
+      "es": "Calendario propuesto según especie y edad, a validar con el veterinario"
+     },
+     "them": [
+      {
+       "fr": "Calendrier automatique et rappels",
+       "en": "Automatic schedule and reminders",
+       "es": "Calendario automático y avisos"
+      },
+      {
+       "fr": "Rappels à créer, uniques ou répétés",
+       "en": "Reminders you create, one-time or repeating",
+       "es": "Avisos que creas tú, únicos o repetidos"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "À plusieurs",
+      "en": "Sharing",
+      "es": "En familia"
+     },
+     "ours": {
+      "fr": "Pas de partage en direct ; PDF et fiche pet-sitter en Premium",
+      "en": "No live sharing; PDF and pet-sitter sheet with Premium",
+      "es": "Sin uso compartido en directo; PDF y ficha para el cuidador con Premium"
+     },
+     "them": [
+      {
+       "fr": "Mêmes données sur plusieurs appareils",
+       "en": "Same data on several devices",
+       "es": "Los mismos datos en varios dispositivos"
+      },
+      {
+       "fr": "Groupe familial avec invitations",
+       "en": "Family group with invitations",
+       "es": "Grupo familiar con invitaciones"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Pour le vétérinaire",
+      "en": "For the vet",
+      "es": "Para el veterinario"
+     },
+     "ours": {
+      "fr": "Carnet en PDF (Premium)",
+      "en": "PDF record (Premium)",
+      "es": "Cartilla en PDF (Premium)"
+     },
+     "them": [
+      {
+       "fr": "Partage du dossier",
+       "en": "Record sharing",
+       "es": "Compartir el historial"
+      },
+      {
+       "fr": "Export en PDF",
+       "en": "PDF export",
+       "es": "Exportación en PDF"
+      }
+     ]
+    }
+   ],
+   "why": {
+    "fr": [
+     "Le calendrier se crée tout seul pour un chien, un chat ou un lapin. Tu ajustes les dates.",
+     "Un rappel le jour même, et 3 jours avant pour les soins espacés. Coche « C'est fait », la date suivante est calculée.",
+     "Courbe de poids, notes et coût de chaque soin.",
+     "Sans compte ni serveur : les données restent sur ton téléphone, avec une sauvegarde gratuite."
+    ],
+    "en": [
+     "The schedule builds itself for a dog, cat or rabbit. You adjust the dates.",
+     "A reminder on the day, and 3 days before for less frequent care. Tick “Done” and the next date is worked out.",
+     "Weight chart, notes and cost of each treatment.",
+     "No account, no server: the data stays on your phone, with a free backup."
+    ],
+    "es": [
+     "El calendario se crea solo para un perro, un gato o un conejo. Tú ajustas las fechas.",
+     "Un aviso el mismo día, y 3 días antes para los cuidados espaciados. Marcas «Hecho» y se calcula la fecha siguiente.",
+     "Curva de peso, notas y coste de cada cuidado.",
+     "Sin cuenta ni servidor: los datos se quedan en tu teléfono, con copia de seguridad gratis."
+    ]
+   },
+   "when_other": {
+    "fr": "Choisis DogNote si toute la famille note les sorties et les repas au quotidien. Choisis 11pets si tu veux les mêmes données sur plusieurs appareils. Furwell ne donne pas d'avis vétérinaire et ne remplace pas le carnet officiel ni le passeport de l'animal, que tu dois garder.",
+    "en": "Choose DogNote if the whole family logs walks and meals every day. Choose 11pets if you want the same data on several devices. Furwell gives no veterinary advice and does not replace your pet's official record or passport, which you should keep.",
+    "es": "Elige DogNote si toda la familia anota paseos y comidas cada día. Elige 11pets si quieres los mismos datos en varios dispositivos. Furwell no da consejos veterinarios y no sustituye la cartilla oficial ni el pasaporte de tu mascota, que debes conservar."
+   },
+   "faq": [
+    {
+     "q": {
+      "fr": "Furwell est-elle gratuite ?",
+      "en": "Is Furwell free?",
+      "es": "¿Furwell es gratis?"
+     },
+     "a": {
+      "fr": "Oui pour un animal : carnet complet, calendrier, rappels, poids et sauvegarde, avec de la publicité. Premium ajoute plusieurs animaux, les photos de documents et le PDF.",
+      "en": "Yes for one pet: full record, schedule, reminders, weight and backup, with ads. Premium adds more pets, document photos and the PDF.",
+      "es": "Sí para una mascota: cartilla completa, calendario, avisos, peso y copia de seguridad, con publicidad. Premium añade más mascotas, fotos de documentos y el PDF."
+     }
+    },
+    {
+     "q": {
+      "fr": "Pour quels animaux ?",
+      "en": "Which pets does it cover?",
+      "es": "¿Para qué animales?"
+     },
+     "a": {
+      "fr": "Furwell propose un calendrier de soins pour les chiens, les chats et les lapins.",
+      "en": "Furwell suggests a care schedule for dogs, cats and rabbits.",
+      "es": "Furwell propone un calendario de cuidados para perros, gatos y conejos."
+     }
+    },
+    {
+     "q": {
+      "fr": "Que se passe-t-il si j'arrête Premium ?",
+      "en": "What happens if I stop Premium?",
+      "es": "¿Qué pasa si dejo Premium?"
+     },
+     "a": {
+      "fr": "Ce que tu as saisi reste lisible et exportable gratuitement.",
+      "en": "Everything you entered stays readable and can be exported for free.",
+      "es": "Todo lo que escribiste sigue siendo legible y exportable gratis."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "11pets — App Store",
+     "url": "https://apps.apple.com/us/app/11pets-pet-care/id1232470530"
+    },
+    {
+     "label": "11pets — Features",
+     "url": "https://www.11pets.com/en/feature"
+    },
+    {
+     "label": "DogNote — App Store",
+     "url": "https://apps.apple.com/us/app/dognote-pet-journal-walks/id1527756855"
+    },
+    {
+     "label": "DogNote",
+     "url": "https://dognote.app"
+    }
+   ]
+  }
+ ]
 }

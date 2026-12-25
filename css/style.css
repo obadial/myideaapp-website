@@ -2315,3 +2315,8 @@ h1.hero__title > .app-hero__subtitle { font-size: 1.15rem; color: var(--text2); 
 .instagram-badge { display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4); color: #fff; border-radius: 12px; font-size: 0.9375rem; font-weight: 700; text-decoration: none; transition: all 0.22s; }
 .instagram-badge:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(221,42,123,0.35); filter: brightness(1.05); }
 .instagram-badge svg { width: 20px; height: 20px; }
+
+/* Miniatures Instagram : image entière (4:5), le haut du texte n'est plus coupé */
+.ig-account__grid a { aspect-ratio: 4 / 5; }
+.ig-account__grid img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.door__post > img { object-position: top; }

@@ -38,9 +38,9 @@ MONTHS = G.MONTHS
 TXT = {
     "title": {"fr": "MyIdeApp sur Instagram : les posts de nos apps", "en": "MyIdeApp on Instagram: posts from our apps",
               "es": "MyIdeApp en Instagram: publicaciones de nuestras apps"},
-    "desc": {"fr": "Les derniers posts Instagram des apps MyIdeApp : Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, Budgetino.",
-             "en": "The latest Instagram posts from MyIdeApp's apps: Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, Budgetino.",
-             "es": "Las últimas publicaciones de Instagram de las apps de MyIdeApp: Rhythm, RunFree, HydroMe, Nova, EnjoyMeal, Chapter, Inhale, Budgetino."},
+    "desc": {"fr": "Les derniers posts Instagram des apps MyIdeApp : Rhythm, RunFree, HydroMe, StockWatch, Nova, EnjoyMeal, LunaRest, MantraMe…",
+             "en": "The latest Instagram posts from MyIdeApp's apps: Rhythm, RunFree, HydroMe, StockWatch, Nova, EnjoyMeal, LunaRest, MantraMe…",
+             "es": "Las últimas publicaciones de Instagram de las apps de MyIdeApp: Rhythm, RunFree, HydroMe, StockWatch, Nova, EnjoyMeal, LunaRest, MantraMe…"},
     "h1": {"fr": ["Sur", "Instagram"], "en": ["On", "Instagram"], "es": ["En", "Instagram"]},
     "intro": {"fr": "Conseils, coulisses et nouveautés : chaque app a son compte. Voici leurs derniers posts.",
               "en": "Tips, behind the scenes and what's new: each app has its own account. Here are their latest posts.",
@@ -99,7 +99,7 @@ def latest_per_account(data, n):
 
 def page(data, lang):
     accounts = {s: a for s, a in data["accounts"].items() if a.get("posts") and s in APPS}
-    latest = latest_per_account(data, 8)
+    latest = latest_per_account(data, len(APPS))
     alternates = {l: BASE + PATHS[l] for l in LANGS}
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": TXT["title"][lang], "url": BASE + PATHS[lang],
            "inLanguage": lang, "isPartOf": {"@id": BASE + "/#organization"},

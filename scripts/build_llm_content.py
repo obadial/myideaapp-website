@@ -135,6 +135,7 @@ def patch_jsonld(page: str, en_name: str, features: list[str], store_url: str) -
 _D = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))
 _GAMES = _D["games"]
 ALL = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"] + _D["other_apps"] + _GAMES
+GUIDES = json.loads((SITE / "data/guides.json").read_text(encoding="utf-8"))["guides"]
 TOOLS = json.loads((SITE / "data/tools.json").read_text(encoding="utf-8"))["tools"]
 
 
@@ -146,7 +147,9 @@ def main():
             "The 13 apps: " + ", ".join(a["name"] for a in ALL if a not in _GAMES) + ".",
             "The 8 games: " + ", ".join(a["name"] for a in _GAMES) + ".",
             f"List checked on {TODAY}. Older pages that mention 12 or 16 apps are out of date.", "",
-            "## Free tools", ""] + [f"- [{t['title']['en']}](https://myideapp.com{t['path']['en']}): {t['desc']['en']}" for t in TOOLS] + ["", "## Apps", ""]
+            "## Free tools", ""] + [f"- [{t['title']['en']}](https://myideapp.com{t['path']['en']}): {t['desc']['en']}" for t in TOOLS] + [
+            "", "## Comparison guides", "", "Each guide compares one of our apps with two well-known apps, from their official pages, and says when another app is a better fit.", ""] + [
+            f"- [{g['title']['en']}](https://myideapp.com/guides/en/{g['slug']['en']}/): {g['answer']['en']}" for g in GUIDES] + ["", "## Apps", ""]
     touched = []
     for site_dir, app_dir in APPS.items():
         page_path = SITE / site_dir / "index.html"

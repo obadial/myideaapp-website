@@ -25,6 +25,8 @@ SITE = Path(__file__).resolve().parent.parent
 BASE = "https://myideapp.com"
 G = json.loads((SITE / "data" / "guides.json").read_text(encoding="utf-8"))
 APPS = {a["slug"]: a for a in json.loads((SITE / "data" / "apps.json").read_text(encoding="utf-8"))["apps"]}
+# Furwell : page écrite à la main, hors apps.json (prix donné dans le guide).
+APPS.update({a["slug"]: a for a in json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))["other_apps"]})
 UI = G["ui"]
 LANGS = ("fr", "en", "es")
 THEMES = set(re.findall(r'\[data-theme="([a-z]+)"\]', (SITE / "css" / "style.css").read_text(encoding="utf-8")))
@@ -66,6 +68,7 @@ def app_path(slug, lang):
 def store_url(slug):
     page = (SITE / slug / "index.html").read_text(encoding="utf-8")
     m = re.search(r'"downloadUrl":\s*"([^"]+)"', page)
+    m = m or re.search(r'href="(https://apps\.apple\.com/[^"]+)"', page)
     return m.group(1) if m else f"{BASE}/{slug}/"
 
 
@@ -116,7 +119,7 @@ def comp_name(guide, name, lang):
 def guide_page(guide, lang):
     app = APPS[guide["app"]]
     name = app["name"]
-    checked = G["_meta"]["checked"]
+    checked = guide.get("checked", G["_meta"]["checked"])
     canonical = url(guide, lang)
     alternates = {l: url(guide, l) for l in LANGS}
     cols = [name] + [comp_name(guide, c, lang) for c in guide["competitors"]]
@@ -250,8 +253,8 @@ def update_sitemap(urls):
     sm = path.read_text(encoding="utf-8")
     sm = re.sub(r"\n  <!-- guides:start -->.*?<!-- guides:end -->", "", sm, flags=re.S)
     entries = "".join(
-        f"\n  <url>\n    <loc>{u}</loc>\n    <lastmod>{G['_meta']['checked']}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>{pr}</priority>\n  </url>"
-        for u, pr in urls)
+        f"\n  <url>\n    <loc>{u}</loc>\n    <lastmod>{day}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>{pr}</priority>\n  </url>"
+        for u, pr, day in urls)
     sm = sm.replace("</urlset>", f"  <!-- guides:start -->{entries}\n  <!-- guides:end -->\n</urlset>")
     path.write_text(sm, encoding="utf-8")
 
@@ -261,13 +264,14 @@ def main():
     for lang in LANGS:
         if (out / lang).exists():
             shutil.rmtree(out / lang)
-    urls = [(BASE + site_shell.GUIDES_PAGE[l], "0.8") for l in LANGS]
+    newest = max(g.get("checked", G["_meta"]["checked"]) for g in G["guides"])
+    urls = [(BASE + site_shell.GUIDES_PAGE[l], "0.8", newest) for l in LANGS]
     for g in G["guides"]:
         for lang in LANGS:
             d = out / lang / g["slug"][lang]
             d.mkdir(parents=True, exist_ok=True)
             (d / "index.html").write_text(guide_page(g, lang), encoding="utf-8")
-            urls.append((url(g, lang), "0.8"))
+            urls.append((url(g, lang), "0.8", g.get("checked", G["_meta"]["checked"])))
     for lang in LANGS:
         p = SITE / site_shell.GUIDES_PAGE[lang].strip("/") / "index.html"
         p.write_text(hub(lang), encoding="utf-8")
