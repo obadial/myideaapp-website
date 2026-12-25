@@ -144,6 +144,7 @@
     {
       "slug": "stockwatch",
       "name": "StockWatch",
+      "instagram": "stockwatch.myideapp",
       "category": "finance",
       "ios_min": "15.0",
       "apple_health": false,
@@ -258,6 +259,7 @@
     {
       "slug": "mantrame",
       "name": "MantraMe",
+      "instagram": "mantrame.app",
       "category": "wellbeing",
       "ios_min": "16.0",
       "apple_health": false,
@@ -287,6 +289,7 @@
     {
       "slug": "lunarest",
       "name": "LunaRest",
+      "instagram": "lunarest.app",
       "category": "wellbeing",
       "ios_min": "15.0",
       "apple_health": true,

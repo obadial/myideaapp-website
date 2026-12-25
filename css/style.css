@@ -2310,3 +2310,8 @@ h1.hero__title > .app-hero__subtitle { font-size: 1.15rem; color: var(--text2); 
 .guide .btn-store { background: var(--text); color: var(--bg); text-decoration: none; }
 .guide .btn-store:hover { opacity: 0.88; }
 .words + h2 { margin-top: 2rem; }
+
+/* Bouton Instagram : global, il manquait sur StockWatch, MantraMe et LunaRest */
+.instagram-badge { display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4); color: #fff; border-radius: 12px; font-size: 0.9375rem; font-weight: 700; text-decoration: none; transition: all 0.22s; }
+.instagram-badge:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(221,42,123,0.35); filter: brightness(1.05); }
+.instagram-badge svg { width: 20px; height: 20px; }
