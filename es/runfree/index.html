@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6772151593">
-  <title>RunFree — Rastreador GPS, privacidad ante todo | MyIdeApp</title>
+  <title>RunFree: App para correr con GPS, sin cuenta | MyIdeApp</title>
   <meta name="description" data-i18n-content="meta_runfree_desc" content="RunFree: seguimiento GPS con avisos de voz, recordatorios y planes de entrenamiento. Sin red social, tus carreras se quedan en tu teléfono.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="RunFree — Rastreador GPS, privacidad ante todo | MyIdeApp">
+  <meta property="og:title" content="RunFree: App para correr con GPS, sin cuenta | MyIdeApp">
   <meta property="og:description" data-i18n-content="meta_runfree_desc" content="RunFree: seguimiento GPS con avisos de voz, recordatorios y planes de entrenamiento. Sin red social, tus carreras se quedan en tu teléfono.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://myideapp.com/es/runfree/">
@@ -26,7 +26,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="/css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="/css/style.css?v=e5b4936b">
+  <link rel="stylesheet" href="/css/style.css?v=8ed2b16e">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <style>
     :root { --rf-orange: #FF6B35; --rf-blue: #0EA5E9; --rf-dark: #0D1117; }
@@ -278,7 +278,7 @@
   <!-- ─── Navbar ─────────────────────────────────────────── -->
   <nav class="navbar">
     <div class="navbar__left">
-      <a href="/" class="navbar__back">
+      <a href="/es/" class="navbar__back">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M19 12H5M12 19l-7-7 7-7"/>
         </svg>
@@ -308,7 +308,7 @@
 
   <!-- Mobile nav -->
   <div class="mobile-nav">
-    <a href="/" data-i18n="back_to_studio">Estudio</a>
+    <a href="/es/" data-i18n="back_to_studio">Estudio</a>
     <a href="#overview" data-i18n="nav_overview">Presentación</a>
     <a href="/runfree/privacy.html" data-i18n="nav_privacy">Privacidad</a>
     <a href="/runfree/terms.html" data-i18n="nav_terms">Términos</a>
@@ -329,8 +329,7 @@
             <img src="/assets/runfree/icon-192.png" alt="RunFree" class="app-hero__icon">
             <span class="app-hero__app-name">RunFree</span>
           </div>
-          <h1 class="app-hero__tagline" data-i18n="runfree_tagline">Solo tú y la carretera.</h1>
-          <p class="app-hero__subtitle" data-i18n="runfree_subtitle">Rastreador GPS, privacidad ante todo</p>
+          <h1 class="app-hero__tagline"><span data-i18n="runfree_tagline">Solo tú y la carretera.</span><span class="app-hero__subtitle" data-i18n="runfree_subtitle">App para correr con GPS, sin cuenta</span></h1>
           <p class="app-hero__description" data-i18n="runfree_description">RunFree registra tus carreras sin enviar nada a la nube. Tus rutas, ritmo y récords permanecen en tu dispositivo — punto final.</p>
 
           <div class="run-chips">
@@ -558,6 +557,7 @@
   <section class="app-crosslinks">
     <div class="container">
       <a class="app-crosslinks__guide" data-lang-block="es" href="/guides/es/app-correr-sin-red-social/">Comparar RunFree con alternativas →</a>
+      <a class="app-crosslinks__guide" data-lang-block="es" href="/es/herramientas/calculadora-ritmo-carrera/">Calculadora de ritmo de carrera →</a>
       <h2 class="app-crosslinks__title" data-lang-block="es">Más apps del estudio</h2>
       <div class="app-crosslinks__list">
         <a href="/es/rhythm/"><img src="/assets/rhythm/icon-192.png" alt="" loading="lazy">Rhythm</a>
@@ -571,6 +571,15 @@
         <a href="/es/lunarest/"><img src="/assets/lunarest/icon-192.png" alt="" loading="lazy">LunaRest</a>
         <a href="/es/inhale/"><img src="/assets/inhale/icon-192.png" alt="" loading="lazy">Inhale</a>
         <a href="/es/budgetbrief/"><img src="/assets/budgetbrief/icon-192.png" alt="" loading="lazy">Budgetino</a>
+        <a href="/es/furwell/"><img src="/assets/furwell/icon-192.png" alt="" loading="lazy">Furwell</a>
+        <a href="/es/zenblox/"><img src="/assets/zenblox/icon-192.png" alt="" loading="lazy">Zenblox</a>
+        <a href="/es/solune/"><img src="/assets/solune/icon-192.png" alt="" loading="lazy">Solune</a>
+        <a href="/es/philtra/"><img src="/assets/philtra/icon-192.png" alt="" loading="lazy">Philtra</a>
+        <a href="/es/verbalia/"><img src="/assets/verbalia/icon-192.png" alt="" loading="lazy">Verbalia</a>
+        <a href="/es/xenora/"><img src="/assets/xenora/icon-192.png" alt="" loading="lazy">Xenora</a>
+        <a href="/es/stackwave/"><img src="/assets/stackwave/icon-192.png" alt="" loading="lazy">Stackwave</a>
+        <a href="/es/pixelviper/"><img src="/assets/pixelviper/icon-192.png" alt="" loading="lazy">Pixel Viper</a>
+        <a href="/es/nebularaid/"><img src="/assets/nebularaid/icon-192.png" alt="" loading="lazy">Nebula Raid</a>
       </div>
     </div>
   </section>
@@ -580,23 +589,32 @@
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <a href="/"><span class="logo-text">myideapp</span></a>
+          <a href="/es/"><span class="logo-text">myideapp</span></a>
           <p data-i18n="footer_tagline">Aplicaciones móviles elegantes que respetan tu privacidad.</p>
         </div>
         <div class="footer__col">
           <h4 data-i18n="footer_apps">Apps</h4>
           <a href="/es/rhythm/">Rhythm</a>
-          <a href="/es/lunarest/">LunaRest</a>
-          <a href="/es/enjoymeal/">EnjoyMeal</a>
-          <a href="/es/inhale/">Inhale</a>
           <a href="/es/runfree/">RunFree</a>
+          <a href="/es/myfoodbook/">MyFoodBook</a>
+          <a href="/es/hydrome/">HydroMe</a>
+          <a href="/es/stockwatch/">StockWatch</a>
+          <a href="/es/enjoymeal/">EnjoyMeal</a>
+          <a href="/es/chapter/">Chapter</a>
           <a href="/es/nova/">Nova</a>
           <a href="/es/mantrame/">MantraMe</a>
+          <a href="/es/lunarest/">LunaRest</a>
+          <a href="/es/inhale/">Inhale</a>
           <a href="/es/budgetbrief/">Budgetino</a>
-          <a href="/es/hydrome/">HydroMe</a>
-          <a href="/es/chapter/">Chapter</a>
-          <a href="/es/stockwatch/">StockWatch</a>
-          <a href="/es/myfoodbook/">MyFoodBook</a>
+          <a href="/es/furwell/">Furwell</a>
+          <a href="/es/zenblox/">Zenblox</a>
+          <a href="/es/solune/">Solune</a>
+          <a href="/es/philtra/">Philtra</a>
+          <a href="/es/verbalia/">Verbalia</a>
+          <a href="/es/xenora/">Xenora</a>
+          <a href="/es/stackwave/">Stackwave</a>
+          <a href="/es/pixelviper/">Pixel Viper</a>
+          <a href="/es/nebularaid/">Nebula Raid</a>
         </div>
         <div class="footer__col">
           <h4 data-i18n="footer_legal">Legal</h4>
@@ -613,13 +631,13 @@
         <div class="footer__bottom-links">
           <a href="/runfree/privacy.html" data-i18n="footer_privacy_short">Privacidad</a>
           <a href="/runfree/terms.html" data-i18n="footer_terms_short">Términos</a>
-          <a href="/" data-i18n="back_to_studio">Estudio</a>
+          <a href="/es/" data-i18n="back_to_studio">Estudio</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="/js/i18n.js?v=fc7ccfeb"></script>
+  <script src="/js/i18n.js?v=8939f717"></script>
   <script src="/js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

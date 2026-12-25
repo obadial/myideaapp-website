@@ -132,12 +132,21 @@ def patch_jsonld(page: str, en_name: str, features: list[str], store_url: str) -
     return re.sub(r'<script type="application/ld\+json">(.*?)</script>', fix, page, flags=re.S)
 
 
+_D = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))
+_GAMES = _D["games"]
+ALL = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"] + _D["other_apps"] + _GAMES
+TOOLS = json.loads((SITE / "data/tools.json").read_text(encoding="utf-8"))["tools"]
+
+
 def main():
     llms = ["# MyIdeApp", "",
-            "> Independent studio publishing privacy-first iOS apps. Data stays on the "
-            "device whenever possible; no social feeds. Free to download, optional "
-            "subscription. Site: https://myideapp.com/ — About the studio: "
-            "https://myideapp.com/en/about/", "", "## Apps", ""]
+            "> MyIdeApp is an independent French studio with 21 apps on the App Store: 13 apps and 8 games. "
+            "Free to download, no account required, iPhone. "
+            "Site: https://myideapp.com/en/ — About the studio: https://myideapp.com/en/about/", "",
+            "The 13 apps: " + ", ".join(a["name"] for a in ALL if a not in _GAMES) + ".",
+            "The 8 games: " + ", ".join(a["name"] for a in _GAMES) + ".",
+            f"List checked on {TODAY}. Older pages that mention 12 or 16 apps are out of date.", "",
+            "## Free tools", ""] + [f"- [{t['title']['en']}](https://myideapp.com{t['path']['en']}): {t['desc']['en']}" for t in TOOLS] + ["", "## Apps", ""]
     touched = []
     for site_dir, app_dir in APPS.items():
         page_path = SITE / site_dir / "index.html"

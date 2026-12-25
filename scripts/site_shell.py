@@ -27,8 +27,29 @@ LANGS = ("fr", "en", "es")
 EMAIL = "contact.myideapp@icloud.com"
 ABOUT = {"fr": "/a-propos/", "en": "/en/about/", "es": "/es/acerca-de/"}
 IG_PAGE = {"fr": "/instagram/", "en": "/en/instagram/", "es": "/es/instagram/"}
+HOME = {"fr": "/", "en": "/en/", "es": "/es/"}
+GUIDES_PAGE = {"fr": "/guides/", "en": "/guides/en/", "es": "/guides/es/"}
+TOOLS_PAGE = {"fr": "/outils/", "en": "/en/tools/", "es": "/es/herramientas/"}
 APPS_PAGE = {"fr": "/apps/", "en": "/en/apps/", "es": "/es/apps/"}
 e = html.escape
+_G = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))
+ALL_APPS = APPS + _G["other_apps"] + _G["games"]  # les 21 apps : 13 apps, puis 8 jeux
+assert len(ALL_APPS) == 21, "nombre d'apps changé : revoir tous les « 21 » du site"
+
+
+def organization(lang="en"):
+    """Fiche du studio (accueil et À propos), la même partout : nombre d'apps et comptes officiels."""
+    base = "https://myideapp.com"
+    return {"@type": "Organization", "@id": base + "/#organization", "name": "MyIdeApp", "url": base + "/",
+            "logo": base + "/assets/logo-512.png", "email": EMAIL,
+            "description": {
+                "fr": "Studio indépendant français qui publie 21 apps sur l'App Store : 13 apps et 8 jeux. Sans compte obligatoire.",
+                "en": "Independent French studio with 21 apps on the App Store: 13 apps and 8 games. No account required.",
+                "es": "Estudio independiente francés con 21 apps en la App Store: 13 apps y 8 juegos. Sin cuenta obligatoria."}[lang],
+            "foundingDate": "2026-05", "foundingLocation": {"@type": "Country", "name": "France"},
+            "founder": {"@type": "Person", "name": "Lucas Obadia", "jobTitle": "Founder"},
+            "sameAs": ["https://apps.apple.com/developer/lucas-obadia/id1447668792"]
+            + [f"https://www.instagram.com/{a['instagram']}/" for a in APPS if a.get("instagram")]}
 
 T = {
     "tagline": {"fr": "Studio indépendant d'apps mobiles. Des apps simples, tes données sur ton téléphone.",
@@ -42,6 +63,7 @@ T = {
     "res": {"fr": "Ressources", "en": "Resources", "es": "Recursos"},
     "all_apps": {"fr": "Nos 21 apps", "en": "Our 21 apps", "es": "Nuestras 21 apps"},
     "guides": {"fr": "Guides comparatifs", "en": "Comparison guides", "es": "Guías comparativas"},
+    "tools": {"fr": "Outils gratuits", "en": "Free tools", "es": "Herramientas gratis"},
     "about": {"fr": "Qui sommes-nous", "en": "Who We Are", "es": "Quiénes somos"},
     "delete": {"fr": "Supprimer mon compte", "en": "Delete my account", "es": "Eliminar mi cuenta"},
     "legal": {"fr": "Mentions légales", "en": "Legal notice", "es": "Aviso legal"},
@@ -71,7 +93,7 @@ def instagram_links():
 def footer_inner(lang):
     return f"""      <div class="site-footer__grid">
         <div class="site-footer__brand">
-          {LOGO}
+          {logo(lang)}
           <p>{e(T['tagline'][lang])}</p>
         </div>
         <div class="site-footer__col">
@@ -88,7 +110,8 @@ def footer_inner(lang):
         <div class="site-footer__col">
           <h4>{e(T['res'][lang])}</h4>
           <a href="{APPS_PAGE[lang]}">{e(T['all_apps'][lang])}</a>
-          <a href="/guides/">{e(T['guides'][lang])}</a>
+          <a href="{GUIDES_PAGE[lang]}">{e(T['guides'][lang])}</a>
+          <a href="{TOOLS_PAGE[lang]}">{e(T['tools'][lang])}</a>
           <a href="{ABOUT[lang]}">{e(T['about'][lang])}</a>
           <a href="/suppression-compte.html">{e(T['delete'][lang])}</a>
           <a href="/mentions-legales.html">{e(T['legal'][lang])}</a>
@@ -129,13 +152,18 @@ LOGO = ('<a href="/" class="studio-logo" aria-label="MyIdeApp"><img src="/assets
         '<span class="studio-logo__word">My<span class="tt-hl">IdeA</span>pp</span></a>')
 
 
-def _nav(links, lang_label, lang_items):
+
+def logo(lang):
+    return LOGO.replace('href="/"', f'href="{HOME[lang]}"')
+
+
+def _nav(links, lang_label, lang_items, lang="fr"):
     """Barre du studio, à la manière de wearebluefoxes.com : logo à gauche, menu et
     langue (globe + liste déroulante) groupés à droite, menu « burger » sur mobile.
     Liste déroulante et burger en <details> : ils marchent sans JavaScript (guides
     et À propos n'en chargent pas)."""
     return f"""  <nav class="navbar studio-nav">
-    {LOGO}
+    {logo(lang)}
     <div class="studio-nav__right">
       <div class="navbar__nav studio-nav__links">
 {links}
@@ -156,21 +184,21 @@ def _nav(links, lang_label, lang_items):
 
 def nav(lang, lang_links, active=None, about_href=None):
     """Pages générées dans une langue fixe : libellés écrits, langues = liens vers l'autre URL."""
-    hrefs = {"apps": APPS_PAGE[lang], "guides": "/guides/", "about": about_href or ABOUT[lang], "instagram": IG_PAGE[lang],
+    hrefs = {"apps": APPS_PAGE[lang], "guides": GUIDES_PAGE[lang], "about": about_href or ABOUT[lang], "instagram": IG_PAGE[lang],
              "contact": "/contact.html"}
     active_cls = ' class="active"'
     links = "\n".join(f'        <a href="{hrefs[k]}"{active_cls if k == active else ""}>{e(NAV_LABELS[k][lang])}</a>'
                       for k in NAV_LABELS)
     items = "".join(f'<a class="lang-btn{" active" if l == lang else ""}" href="{u}" hreflang="{l}" lang="{l}">{LANG_NAMES[l]}</a>'
                     for l, u in lang_links.items())
-    return _nav(links, f"<span>{LANG_NAMES[lang]}</span>", items)
+    return _nav(links, f"<span>{LANG_NAMES[lang]}</span>", items, lang)
 
 
 def nav_multi(active=None):
     """Pages traduites par i18n.js : libellés par clés, langues = boutons."""
     hrefs = {"apps": "/apps/", "guides": "/guides/", "about": "/a-propos/", "instagram": "/instagram/", "contact": "/contact.html"}
     def link(k):
-        extra = {"apps": ' data-i18n-href="nav_apps_href"', "about": ' data-i18n-href="nav_about_href"',
+        extra = {"guides": ' data-i18n-href="nav_guides_href"', "apps": ' data-i18n-href="nav_apps_href"', "about": ' data-i18n-href="nav_about_href"',
                  "instagram": ' data-i18n-href="nav_instagram_href"'}.get(k, "")
         cls = ' class="active"' if k == active else ""
         return f'        <a href="{hrefs[k]}" data-i18n="{NAV_KEYS[k]}"{extra}{cls}>{e(NAV_LABELS[k]["fr"])}</a>'

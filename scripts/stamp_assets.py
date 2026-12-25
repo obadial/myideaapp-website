@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
-ASSETS = ["css/style.css", "css/fonts.css", "js/i18n.js", "js/main.js"]
+ASSETS = ["css/style.css", "css/fonts.css", "js/i18n.js", "js/main.js", "js/tools.js"]
 
 
 def main():

@@ -171,7 +171,7 @@ def page(lang):
     body = f"""
   <main class="guide apps-page">
     <div class="container">
-      <p class="guide__crumbs"><a href="/">MyIdeApp</a> › {e(TXT['crumb'][lang])}</p>
+      <p class="guide__crumbs"><a href="{site_shell.HOME[lang]}">MyIdeApp</a> › {e(TXT['crumb'][lang])}</p>
       <h1 class="guide__title">{two_tone(TXT['h1'][lang])}</h1>
       <p class="guide__intro">{e(TXT['intro'][lang])}</p>
 {groups}
@@ -187,7 +187,7 @@ def page(lang):
         <h2>{two_tone(FAQ_TITLE[lang])}</h2>
 {faq}
       </section>
-      <p class="apps-page__compare"><a href="/guides/">{e(TXT['compare'][lang])} →</a></p>
+      <p class="apps-page__compare"><a href="{site_shell.GUIDES_PAGE[lang]}">{e(TXT['compare'][lang])} →</a></p>
     </div>
   </main>
 """

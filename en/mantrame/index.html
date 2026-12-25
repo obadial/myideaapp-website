@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-itunes-app" content="app-id=6775309231">
-  <title>MantraMe — A positive affirmation every day | MyIdeApp</title>
+  <title>MantraMe: Daily affirmations app, and words to send</title>
   <meta name="description" data-i18n-content="meta_mantrame_desc" content="MantraMe: a little word for you, every day, in its envelope. Gentle, cheeky or cuddly. Keep it or send it to someone. No account.">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="MantraMe — A positive affirmation every day | MyIdeApp">
+  <meta property="og:title" content="MantraMe: Daily affirmations app, and words to send">
   <meta property="og:description" data-i18n-content="meta_mantrame_desc" content="MantraMe: a little word for you, every day, in its envelope. Gentle, cheeky or cuddly. Keep it or send it to someone. No account.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://myideapp.com/en/mantrame/">
@@ -26,7 +26,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- lang:head:end -->
   <link rel="stylesheet" href="/css/fonts.css?v=882d5d82">
-  <link rel="stylesheet" href="/css/style.css?v=e5b4936b">
+  <link rel="stylesheet" href="/css/style.css?v=8ed2b16e">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <style>
     .store-badge {
@@ -187,7 +187,7 @@
 
   <nav class="navbar">
     <div class="navbar__left">
-      <a href="/" class="navbar__back">
+      <a href="/en/" class="navbar__back">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M19 12H5M12 19l-7-7 7-7"/>
         </svg>
@@ -216,7 +216,7 @@
   </nav>
 
   <div class="mobile-nav">
-    <a href="/">← MyIdeApp</a>
+    <a href="/en/">← MyIdeApp</a>
     <a href="/en/mantrame/" data-i18n="nav_overview">Overview</a>
     <a href="/mantrame/privacy.html" data-i18n="nav_privacy">Privacy</a>
     <a href="/mantrame/terms.html" data-i18n="nav_terms">Terms</a>
@@ -236,8 +236,7 @@
             <img src="/assets/mantrame/icon-192.png" alt="MantraMe icon" class="hero__app-icon">
             <span>MantraMe</span>
           </div>
-          <h1 class="hero__title" data-i18n="mantrame_tagline">A little word for you, every day.</h1>
-          <p class="hero__subtitle" data-i18n="mantrame_description">It waits in its envelope: open it, keep it, or send it to someone who needs it. You choose the tone: gentle, cheeky or cuddly. No account.</p>
+          <h1 class="hero__title"><span data-i18n="mantrame_tagline">A little word for you, every day.</span><span class="app-hero__subtitle" data-i18n="mantrame_subtitle">Daily affirmations app, and words to send</span></h1><p class="hero__subtitle" data-i18n="mantrame_description">It waits in its envelope: open it, keep it, or send it to someone who needs it. You choose the tone: gentle, cheeky or cuddly. No account.</p>
 
           <div class="feature-chips">
             <span class="feature-chip">💬 <span data-i18n="mantrame_hchip1">Three tones</span></span>
@@ -446,6 +445,7 @@
   <section class="app-crosslinks">
     <div class="container">
 
+      <a class="app-crosslinks__guide" data-lang-block="en" href="/en/tools/encouraging-messages/">Encouraging messages for friends →</a>
       <h2 class="app-crosslinks__title" data-lang-block="en">More apps from the studio</h2>
       <div class="app-crosslinks__list">
         <a href="/en/lunarest/"><img src="/assets/lunarest/icon-192.png" alt="" loading="lazy">LunaRest</a>
@@ -459,6 +459,15 @@
         <a href="/en/chapter/"><img src="/assets/chapter/icon-192.png" alt="" loading="lazy">Chapter</a>
         <a href="/en/nova/"><img src="/assets/nova/icon-192.png" alt="" loading="lazy">Nova</a>
         <a href="/en/budgetbrief/"><img src="/assets/budgetbrief/icon-192.png" alt="" loading="lazy">Budgetino</a>
+        <a href="/en/furwell/"><img src="/assets/furwell/icon-192.png" alt="" loading="lazy">Furwell</a>
+        <a href="/en/zenblox/"><img src="/assets/zenblox/icon-192.png" alt="" loading="lazy">Zenblox</a>
+        <a href="/en/solune/"><img src="/assets/solune/icon-192.png" alt="" loading="lazy">Solune</a>
+        <a href="/en/philtra/"><img src="/assets/philtra/icon-192.png" alt="" loading="lazy">Philtra</a>
+        <a href="/en/verbalia/"><img src="/assets/verbalia/icon-192.png" alt="" loading="lazy">Verbalia</a>
+        <a href="/en/xenora/"><img src="/assets/xenora/icon-192.png" alt="" loading="lazy">Xenora</a>
+        <a href="/en/stackwave/"><img src="/assets/stackwave/icon-192.png" alt="" loading="lazy">Stackwave</a>
+        <a href="/en/pixelviper/"><img src="/assets/pixelviper/icon-192.png" alt="" loading="lazy">Pixel Viper</a>
+        <a href="/en/nebularaid/"><img src="/assets/nebularaid/icon-192.png" alt="" loading="lazy">Nebula Raid</a>
       </div>
     </div>
   </section>
@@ -468,23 +477,32 @@
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <a href="/"><span class="logo-text">myideapp</span></a>
+          <a href="/en/"><span class="logo-text">myideapp</span></a>
           <p data-i18n="footer_tagline">Elegant mobile apps that respect your privacy.</p>
         </div>
         <div class="footer__col">
           <h4 data-i18n="footer_apps">Apps</h4>
           <a href="/en/rhythm/">Rhythm</a>
-          <a href="/en/lunarest/">LunaRest</a>
-          <a href="/en/enjoymeal/">EnjoyMeal</a>
-          <a href="/en/inhale/">Inhale</a>
           <a href="/en/runfree/">RunFree</a>
+          <a href="/en/myfoodbook/">MyFoodBook</a>
+          <a href="/en/hydrome/">HydroMe</a>
+          <a href="/en/stockwatch/">StockWatch</a>
+          <a href="/en/enjoymeal/">EnjoyMeal</a>
+          <a href="/en/chapter/">Chapter</a>
           <a href="/en/nova/">Nova</a>
           <a href="/en/mantrame/">MantraMe</a>
+          <a href="/en/lunarest/">LunaRest</a>
+          <a href="/en/inhale/">Inhale</a>
           <a href="/en/budgetbrief/">Budgetino</a>
-          <a href="/en/hydrome/">HydroMe</a>
-          <a href="/en/chapter/">Chapter</a>
-          <a href="/en/stockwatch/">StockWatch</a>
-          <a href="/en/myfoodbook/">MyFoodBook</a>
+          <a href="/en/furwell/">Furwell</a>
+          <a href="/en/zenblox/">Zenblox</a>
+          <a href="/en/solune/">Solune</a>
+          <a href="/en/philtra/">Philtra</a>
+          <a href="/en/verbalia/">Verbalia</a>
+          <a href="/en/xenora/">Xenora</a>
+          <a href="/en/stackwave/">Stackwave</a>
+          <a href="/en/pixelviper/">Pixel Viper</a>
+          <a href="/en/nebularaid/">Nebula Raid</a>
         </div>
         <div class="footer__col">
           <h4 data-i18n="footer_legal">Legal</h4>
@@ -501,13 +519,13 @@
         <div class="footer__bottom-links">
           <a href="/mantrame/privacy.html" data-i18n="privacy_link">Privacy Policy</a>
           <a href="/mantrame/terms.html" data-i18n="terms_link">Terms of Service</a>
-          <a href="/">Studio</a>
+          <a href="/en/">Studio</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="/js/i18n.js?v=fc7ccfeb"></script>
+  <script src="/js/i18n.js?v=8939f717"></script>
   <script src="/js/main.js?v=b0ea66a4"></script>
 </body>
 </html>

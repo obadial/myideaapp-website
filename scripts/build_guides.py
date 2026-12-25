@@ -79,7 +79,7 @@ def head(lang, title, desc, canonical, alternates, theme, extra_ld):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{e(title)} | MyIdeApp</title>
+  <title>{e(title if len(title) > 48 else title + " | MyIdeApp")}</title>
   <meta name="description" content="{e(desc)}">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="{e(title)}">
@@ -149,8 +149,8 @@ def guide_page(guide, lang):
             {"@type": "Question", "name": f["q"][lang], "acceptedAnswer": {"@type": "Answer", "text": f["a"][lang]}}
             for f in guide["faq"]]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": UI["home"][lang], "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": UI["guides"][lang], "item": BASE + "/guides/"},
+            {"@type": "ListItem", "position": 1, "name": UI["home"][lang], "item": BASE + site_shell.HOME[lang]},
+            {"@type": "ListItem", "position": 2, "name": UI["guides"][lang], "item": BASE + site_shell.GUIDES_PAGE[lang]},
             {"@type": "ListItem", "position": 3, "name": guide["title"][lang], "item": canonical}]},
     ]
     theme = guide["app"] if guide["app"] in THEMES else "studio"
@@ -159,7 +159,7 @@ def guide_page(guide, lang):
             + "\n" + nav(lang, alternates).replace('data-theme="studio"', f'data-theme="{theme}"') + f"""
   <main class="guide">
     <div class="container guide__container">
-      <nav class="guide__crumbs" aria-label="breadcrumb"><a href="/">{e(UI['home'][lang])}</a> › <a href="/guides/">{e(UI['guides'][lang])}</a></nav>
+      <nav class="guide__crumbs" aria-label="breadcrumb"><a href="{site_shell.HOME[lang]}">{e(UI['home'][lang])}</a> › <a href="{site_shell.GUIDES_PAGE[lang]}">{e(UI['guides'][lang])}</a></nav>
       <h1 class="guide__title">{e(guide['title'][lang])}</h1>
       <p class="guide__by">{e(UI['by'][lang].format(app=name))} {e(UI['other_langs'][lang])} {other}</p>
 
@@ -213,35 +213,35 @@ def guide_page(guide, lang):
 """ + footer(lang))
 
 
-def hub():
-    blocks = []
-    for lang in LANGS:
-        cards = "\n".join(
-            f'        <a class="guide-card" href="{url(g, lang)}"><span class="guide-card__app">{e(APPS[g["app"]]["name"])}</span>'
-            f'<span class="guide-card__title">{e(g["title"][lang])}</span><span class="guide-card__desc">{e(g["description"][lang])}</span></a>'
-            for g in G["guides"])
-        blocks.append(f"""      <div data-lang-block="{lang}" lang="{lang}">
+def hub(lang):
+    """Une adresse par langue depuis le 2026-12-25 : /guides/, /guides/en/, /guides/es/."""
+    pages = {l: BASE + site_shell.GUIDES_PAGE[l] for l in LANGS}
+    tools = json.loads((SITE / "data/tools.json").read_text(encoding="utf-8"))
+    def card(href, app, title, desc):
+        return (f'        <a class="guide-card" href="{href}"><span class="guide-card__app">{e(APPS[app]["name"])}</span>'
+                f'<span class="guide-card__title">{e(title)}</span><span class="guide-card__desc">{e(desc)}</span></a>')
+    cards = "\n".join(card(url(g, lang), g["app"], g["title"][lang], g["description"][lang]) for g in G["guides"])
+    tcards = "\n".join(card(t["path"][lang], t["app"], t["title"][lang], t["desc"][lang]) for t in tools["tools"])
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": G["hub"]["title"][lang], "inLanguage": lang,
+           "url": pages[lang], "hasPart": [{"@type": "Article", "headline": g["title"][lang], "url": url(g, lang)} for g in G["guides"]]}]
+    page = head(lang, G["hub"]["title"][lang], G["hub"]["desc"][lang], pages[lang], pages, "studio", ld)
+    page = page.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
+    return page + f"""
+{nav(lang, pages)}
+  <main class="guide">
+    <div class="container guide__container">
         <h1 class="guide__title">{e(G['hub']['title'][lang])}</h1>
         <p class="guide__by">{e(G['hub']['intro'][lang])}</p>
         <div class="guide-grid">
 {cards}
         </div>
-      </div>""")
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": G["hub"]["title"]["en"],
-           "url": BASE + "/guides/", "hasPart": [{"@type": "Article", "headline": g["title"]["en"], "url": url(g, "en")}
-                                                for g in G["guides"]]}]
-    page = head("fr", G["hub"]["title"]["fr"], "Comparatifs honnêtes de nos apps face à Strava, Flo, Clue, MyFitnessPal… : prix, compte obligatoire, données.", BASE + "/guides/", {}, "studio", ld)
-    page = page.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
-    page = page.replace("<title>", '<title data-i18n="guides_hub_title">', 1)
-    return page + f"""
-<body data-theme="studio">
-{site_shell.nav_multi("guides")}
-  <main class="guide">
-    <div class="container guide__container">
-{chr(10).join(blocks)}
+        <h2 style="margin-top:3rem">{e(tools['hub']['title'][lang])}</h2>
+        <div class="guide-grid">
+{tcards}
+        </div>
     </div>
   </main>
-""" + site_shell.footer_multi() + '\n  <script src="/js/i18n.js"></script>\n  <script>document.addEventListener("DOMContentLoaded", () => I18n.init());</script>\n</body>\n</html>\n'
+""" + footer(lang)
 
 
 def update_sitemap(urls):
@@ -260,14 +260,16 @@ def main():
     for lang in LANGS:
         if (out / lang).exists():
             shutil.rmtree(out / lang)
-    urls = [(BASE + "/guides/", "0.8")]
+    urls = [(BASE + site_shell.GUIDES_PAGE[l], "0.8") for l in LANGS]
     for g in G["guides"]:
         for lang in LANGS:
             d = out / lang / g["slug"][lang]
             d.mkdir(parents=True, exist_ok=True)
             (d / "index.html").write_text(guide_page(g, lang), encoding="utf-8")
             urls.append((url(g, lang), "0.8"))
-    (out / "index.html").write_text(hub(), encoding="utf-8")
+    for lang in LANGS:
+        p = SITE / site_shell.GUIDES_PAGE[lang].strip("/") / "index.html"
+        p.write_text(hub(lang), encoding="utf-8")
     update_sitemap(urls)
     print(f"{len(G['guides'])} guides × {len(LANGS)} langues + hub, sitemap à jour ({len(urls)} URL)")
 

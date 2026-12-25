@@ -72,7 +72,7 @@ def blocks(render):
 
 def hero():
     icons = "\n".join(
-        f'          <a class="hero-apps__item" href="{a["slug"]}/" data-app-link="{a["slug"]}" title="{e(a["name"])}">'
+        f'          <a class="hero-apps__item" href="/{a["slug"]}/" data-app-link="{a["slug"]}" title="{e(a["name"])}">'
         f'<img src="assets/{a["slug"]}/icon-192.png" alt="{e(a["name"])}" width="56" height="56">'
         f'<span>{e(a["name"])}</span></a>' for a in APPS + OTHERS + GAMES)
 
@@ -83,7 +83,7 @@ def hero():
           <p class="hero2__sub">{e(T['sub'][l])}</p>
           <div class="hero2__ctas">
             <a class="hero2__btn hero2__btn--primary" href="{site_shell.APPS_PAGE[l]}">{e(T['cta_apps'][l])}</a>
-            <a class="hero2__btn" href="guides/">{e(T['cta_guides'][l])}</a>
+            <a class="hero2__btn" href="{site_shell.GUIDES_PAGE[l]}">{e(T['cta_guides'][l])}</a>
           </div>
         </div>"""
     return f"""  <section class="studio-hero hero2">
@@ -163,7 +163,7 @@ def doors():
             <span class="door__body"><strong class="door__title">{two_tone(T['door_apps'][l])}</strong>
             <span class="door__text">{e(T['door_apps_text'][l])}</span><span class="door__cta">{e(T['door_apps_cta'][l])} →</span></span>
           </a>
-          <a class="door" href="guides/">
+          <a class="door" href="{site_shell.GUIDES_PAGE[l]}">
             <span class="door__preview door__preview--guides">{guides}</span>
             <span class="door__body"><strong class="door__title">{two_tone(T['door_guides'][l])}</strong>
             <span class="door__text">{e(T['door_guides_text'][l])}</span><span class="door__cta">{e(T['door_guides_cta'][l])} →</span></span>
@@ -193,7 +193,7 @@ def put(page, name, content, fallback_pattern):
 
 
 def main():
-    p = SITE / "index.html"
+    p = SITE / "data/home_source.html"  # gabarit à 3 langues ; pages écrites par build_home_pages.py
     s = p.read_text(encoding="utf-8")
     s = put(s, "hero", hero(), r"  <section class=\"studio-hero\">.*?</section>")
     s = put(s, "stats", stats(), r"(?<=<!-- home:hero:end -->\n)")

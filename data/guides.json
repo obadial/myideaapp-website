@@ -4,6 +4,7 @@
     "rule": "Chaque fait sur un concurrent doit être couvert par une source officielle listée dans `sources`. Pas de prix de concurrent (variables selon le pays) : on décrit le modèle (gratuit, abonnement, achat unique)."
   },
   "hub": {
+    "desc": {"fr": "Des comparatifs honnêtes entre nos apps et les plus connues : prix, compte obligatoire, données. Et quand une autre app te conviendra mieux.", "en": "Honest comparisons between our apps and the best-known ones: price, account, where your data goes. And when another app suits you better.", "es": "Comparativas honestas entre nuestras apps y las más conocidas: precio, cuenta, datos. Y cuándo otra app te conviene más."},
     "title": {"fr": "Guides : bien choisir son app", "en": "Guides: choosing the right app", "es": "Guías: elegir bien tu app"},
     "intro": {
       "fr": "Des comparatifs honnêtes entre nos apps et les plus connues de leur catégorie : prix, compte obligatoire, où vont tes données. Quand une autre app te conviendra mieux, on le dit.",
@@ -246,9 +247,9 @@
     {
       "id": "stocks", "app": "stockwatch",
       "slug": {"fr": "s-entrainer-bourse-sans-argent-reel", "en": "practice-investing-without-real-money", "es": "practicar-bolsa-sin-dinero-real"},
-      "title": {"fr": "S'entraîner à la Bourse sans argent réel : StockWatch, Investopedia ou un compte démo ?", "en": "Practice investing without real money: StockWatch, Investopedia or a broker demo?", "es": "Practicar en bolsa sin dinero real: ¿StockWatch, Investopedia o una cuenta demo?"},
-      "seo_title": {"fr": "StockWatch vs Investopedia : la Bourse sans argent réel", "en": "StockWatch vs Investopedia: practice investing for free", "es": "StockWatch vs Investopedia: bolsa sin dinero real"},
-      "description": {"fr": "Portefeuille virtuel sur iPhone, simulateur web ou compte démo de courtier : lequel choisir pour apprendre à investir ?", "en": "A virtual portfolio on iPhone, a web simulator or a broker demo account: which one to learn investing?", "es": "Cartera virtual en iPhone, simulador web o cuenta demo de bróker: ¿cuál elegir para aprender a invertir?"},
+      "title": {"fr": "Bourse fictive : StockWatch, Investopedia ou un compte démo ?", "en": "Investopedia simulator alternative: StockWatch, Investopedia or a broker demo?", "es": "Practicar en bolsa sin dinero real: ¿StockWatch, Investopedia o una cuenta demo?"},
+      "seo_title": {"fr": "Bourse fictive : s'entraîner sans argent réel", "en": "Investopedia stock simulator app: an alternative", "es": "Alternativa al simulador de Investopedia en iPhone"},
+      "description": {"fr": "Portefeuille virtuel sur iPhone, simulateur web ou compte démo de courtier : lequel choisir pour apprendre à investir ?", "en": "Looking for an Investopedia stock simulator app? Compare it with StockWatch, a virtual portfolio on iPhone with no account, and with a broker demo.", "es": "Cartera virtual en iPhone, simulador web o cuenta demo de bróker: ¿cuál elegir para aprender a invertir?"},
       "answer": {
         "fr": "StockWatch est une app iPhone pédagogique : tu crées un portefeuille fictif avec tes propres achats, tu suis les cours en direct et tu compares ta performance au S&P 500, sans compte et sans jamais te connecter à une banque. Le simulateur d'Investopedia, gratuit sur le web, te donne 100 000 $ fictifs et permet de jouer entre amis. Un compte démo de courtier reproduit son interface réelle, mais suppose de s'inscrire chez lui.",
         "en": "StockWatch is an educational iPhone app: you build a virtual portfolio with your own trades, follow live prices and compare your performance with the S&P 500, with no account and never connected to a bank. Investopedia's free web simulator gives you $100,000 in virtual cash and lets you play with friends. A broker demo account mirrors its real interface but means signing up with that broker.",

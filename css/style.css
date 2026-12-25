@@ -2280,3 +2280,29 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 .app-card--furwell .app-card__subtitle { color: #FFDDB4; }
 .app-card--furwell .app-card__cta { background: rgba(255,222,180,0.14); border: 1px solid rgba(255,222,180,0.4); color: #FFDDB4; }
 .app-card--furwell:hover .app-card__cta { background: #FFDDB4; color: #4A1E0A; border-color: #FFDDB4; }
+
+/* ─── SEO 2026-12-25 : le sous-titre (mots que les gens tapent) fait partie du h1 ─── */
+h1 > .app-hero__subtitle { display: block; font-family: 'Inter', sans-serif; font-weight: 500; letter-spacing: 0; line-height: 1.4; text-transform: none; margin-top: 0.9rem; -webkit-text-fill-color: currentColor; background: none; }
+h1.hero__title > .app-hero__subtitle { font-size: 1.15rem; color: var(--text2); }
+
+/* ─── Outils gratuits ─── */
+.tool { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 1.5rem; margin-bottom: 2.5rem; }
+.tool__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.tool label { display: block; font-weight: 700; font-size: 0.9rem; color: var(--text); }
+.tool input, .tool select { display: block; width: 100%; margin-top: 0.4rem; padding: 0.75rem; font: inherit; font-size: 16px; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 12px; }
+.tool input:focus-visible, .tool select:focus-visible, .tool button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.tool__out { margin-top: 1.25rem; font-size: 1.05rem; color: var(--text) !important; }
+.tool__out strong { display: block; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.15; font-weight: 800; }
+.tool button { padding: 0.8rem 1.5rem; min-height: 44px; font: inherit; font-weight: 700; color: #fff; background: #1F1B2E; border: 0; border-radius: 999px; cursor: pointer; }
+.breath { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; }
+.breath__box { width: 240px; height: 240px; display: grid; place-items: center; }
+.breath__ball { width: 230px; height: 230px; border-radius: 50%; background: color-mix(in srgb, var(--primary) 30%, transparent); display: grid; place-items: center; transform: scale(0.45); }
+.breath__word { position: absolute; font-weight: 800; font-size: 1.3rem; color: var(--text); }
+.breath__box { position: relative; }
+.words { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.75rem; }
+.words li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 1rem 1.1rem; color: var(--text); display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; }
+.words button { align-self: flex-start; min-height: 44px; padding: 0.4rem 0; background: none; border: 0; color: var(--primary); font: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
+.words button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.guide .btn-store { background: var(--text); color: var(--bg); text-decoration: none; }
+.guide .btn-store:hover { opacity: 0.88; }
+.words + h2 { margin-top: 2rem; }

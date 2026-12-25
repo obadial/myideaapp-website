@@ -18,7 +18,7 @@ import site_shell  # noqa: E402
 
 SITE = site_shell.SITE
 PAGES = {
-    "index.html": {"nav": ""},
+    "data/home_source.html": {"nav": ""},
     "contact.html": {"nav": "contact"},
     "suppression-compte.html": {"nav": ""},
     "mentions-legales.html": {"nav": ""},

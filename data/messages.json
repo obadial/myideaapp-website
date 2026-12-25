@@ -1,0 +1,198 @@
+[
+ {
+  "title": {
+   "fr": "Pour un ami ou une amie",
+   "en": "For a friend",
+   "es": "Para un amigo o una amiga"
+  },
+  "items": [
+   {
+    "fr": "Je n'ai pas les mots parfaits. Mais je suis là, et je reste.",
+    "en": "I don't have the perfect words. But I'm here, and I'm staying.",
+    "es": "No tengo las palabras perfectas. Pero estoy aquí, y me quedo."
+   },
+   {
+    "fr": "Si tu lis ça, c'est que je pense à toi. Voilà, c'est tout.",
+    "en": "If you're reading this, it's because I'm thinking of you. That's all.",
+    "es": "Si lees esto, es que estoy pensando en ti. Eso es todo."
+   },
+   {
+    "fr": "Tu comptes pour moi, même les jours où je ne pense pas à te le dire.",
+    "en": "You matter to me, even on days when I forget to say so.",
+    "es": "Me importas, incluso los días en que no me acuerdo de decírtelo."
+   },
+   {
+    "fr": "Je voulais juste savoir comment tu vas. Pour de vrai, pas par politesse.",
+    "en": "I just wanted to know how you are. For real, not to be polite.",
+    "es": "Solo quería saber cómo estás. De verdad, no por cortesía."
+   },
+   {
+    "fr": "Tu n'as rien à m'expliquer. Viens, on mange un bout ensemble.",
+    "en": "You don't have to explain anything. Come on, let's grab something to eat.",
+    "es": "No tienes que explicarme nada. Ven, vamos a comer algo."
+   },
+   {
+    "fr": "Tu ne me déranges pas. Tu ne me dérangeras jamais.",
+    "en": "You're not bothering me. You never will.",
+    "es": "No me molestas. Nunca me vas a molestar."
+   },
+   {
+    "fr": "Si ça ne va pas, appelle-moi. Même tard, même pour ne rien dire.",
+    "en": "If things aren't okay, call me. Even late, even to say nothing.",
+    "es": "Si no estás bien, llámame. Aunque sea tarde, aunque sea para no decir nada."
+   },
+   {
+    "fr": "Avec moi, tu n'as pas besoin de parler. On peut juste être là.",
+    "en": "With me, you don't need to talk. We can just be here.",
+    "es": "Conmigo no hace falta hablar. Podemos simplemente estar."
+   }
+  ]
+ },
+ {
+  "title": {
+   "fr": "Après une rupture",
+   "en": "After a breakup",
+   "es": "Tras una ruptura"
+  },
+  "items": [
+   {
+    "fr": "Quelqu'un peut te manquer sans que tu aies eu tort de partir.",
+    "en": "You can miss someone and still have been right to leave.",
+    "es": "Puedes echar de menos a alguien y haber hecho bien en irte."
+   },
+   {
+    "fr": "C'est fini, et pourtant ce que tu as donné était vrai. Personne ne peut te l'enlever.",
+    "en": "It's over, and what you gave was still real. No one can take that from you.",
+    "es": "Se acabó, y aun así lo que diste fue de verdad. Eso nadie te lo quita."
+   },
+   {
+    "fr": "Ton cœur a mal aujourd'hui. Il n'aura pas mal comme ça toute la vie.",
+    "en": "Your heart hurts today. It won't hurt like this forever.",
+    "es": "Hoy te duele el corazón. No te va a doler así toda la vida."
+   },
+   {
+    "fr": "Un jour, tu entendras cette chanson et elle ne te fera plus mal.",
+    "en": "One day you'll hear that song and it won't hurt anymore.",
+    "es": "Un día oirás esa canción y ya no te dolerá."
+   },
+   {
+    "fr": "Rien ne t'oblige à tout effacer aujourd'hui. Chaque chose en son temps.",
+    "en": "Nothing says you have to erase it all today. One thing at a time.",
+    "es": "Nada te obliga a borrarlo todo hoy. Cada cosa a su tiempo."
+   },
+   {
+    "fr": "Tu n'as pas perdu ces années. Tu sais maintenant ce que tu ne veux plus.",
+    "en": "You didn't waste those years. Now you know what you no longer want.",
+    "es": "No perdiste esos años. Ahora sabes lo que ya no quieres."
+   },
+   {
+    "fr": "Tu aimeras encore. Pour l'instant, prends soin de toi.",
+    "en": "You will love again. For now, take care of yourself.",
+    "es": "Volverás a querer. Por ahora, cuídate."
+   },
+   {
+    "fr": "Tu as su aimer très fort. Tu sauras le faire encore.",
+    "en": "You knew how to love deeply. You'll know how to do it again.",
+    "es": "Supiste querer con todas tus fuerzas. Sabrás hacerlo otra vez."
+   }
+  ]
+ },
+ {
+  "title": {
+   "fr": "Quand le travail pèse",
+   "en": "When work is too much",
+   "es": "Cuando el trabajo pesa"
+  },
+  "items": [
+   {
+    "fr": "Ton travail, c'est ce que tu fais. Ce n'est pas ce que tu vaux.",
+    "en": "Your job is what you do. It isn't what you're worth.",
+    "es": "Tu trabajo es lo que haces. No es lo que vales."
+   },
+   {
+    "fr": "Tu n'as pas à tout finir aujourd'hui. Le reste peut attendre demain.",
+    "en": "You don't have to finish everything today. The rest can wait until tomorrow.",
+    "es": "No tienes que terminarlo todo hoy. Lo demás puede esperar a mañana."
+   },
+   {
+    "fr": "Tu as fait une erreur. Ça arrive à tout le monde, même à ceux que tu admires.",
+    "en": "You made a mistake. It happens to everyone, even the people you admire.",
+    "es": "Has cometido un error. Le pasa a todo el mundo, también a quienes admiras."
+   },
+   {
+    "fr": "On oublie souvent de te dire merci. Alors je le fais : merci.",
+    "en": "People often forget to thank you. So I'm doing it: thank you.",
+    "es": "A menudo se olvidan de darte las gracias. Así que lo hago yo: gracias."
+   },
+   {
+    "fr": "Tu peux dire « pas cette semaine ». Personne ne t'en voudra longtemps.",
+    "en": "You can say \"not this week\". No one will hold it against you for long.",
+    "es": "Puedes decir «esta semana no». Nadie te lo va a guardar mucho tiempo."
+   },
+   {
+    "fr": "Prends ta pause. Une vraie, loin de l'écran.",
+    "en": "Take your break. A real one, away from the screen.",
+    "es": "Tómate tu descanso. Uno de verdad, lejos de la pantalla."
+   },
+   {
+    "fr": "Si tu n'y arrives pas, c'est peut-être qu'on t'en demande trop.",
+    "en": "If you can't manage it, maybe too much is being asked of you.",
+    "es": "Si no llegas a todo, quizá es que te piden demasiado."
+   },
+   {
+    "fr": "Ce message désagréable en dit plus sur sa journée que sur toi.",
+    "en": "That unpleasant message says more about their day than about you.",
+    "es": "Ese mensaje desagradable dice más de su día que de ti."
+   }
+  ]
+ },
+ {
+  "title": {
+   "fr": "Quand le sommeil ne vient pas",
+   "en": "When sleep won't come",
+   "es": "Cuando no llega el sueño"
+  },
+  "items": [
+   {
+    "fr": "La nuit, tout paraît plus grave. Attends demain matin avant de décider.",
+    "en": "At night, everything looks worse. Wait until morning before you decide.",
+    "es": "De noche todo parece más grave. Espera a mañana para decidir."
+   },
+   {
+    "fr": "Si tu ne dors pas, ne te fais pas de reproches. Allonge-toi, c'est déjà du repos.",
+    "en": "If you can't sleep, don't be hard on yourself. Just lie down, that's already rest.",
+    "es": "Si no duermes, no te lo reproches. Túmbate, eso ya es descansar."
+   },
+   {
+    "fr": "Il est tard. Aucun problème ne se règle à trois heures du matin. Repose-toi.",
+    "en": "It's late. No problem gets solved at three in the morning. Get some rest.",
+    "es": "Es tarde. Ningún problema se arregla a las tres de la mañana. Descansa."
+   },
+   {
+    "fr": "Les soucis de demain n'ont pas besoin de toi cette nuit. Laisse-les attendre.",
+    "en": "Tomorrow's worries don't need you tonight. Let them wait.",
+    "es": "Las preocupaciones de mañana no te necesitan esta noche. Déjalas esperar."
+   },
+   {
+    "fr": "Tu as fait ce que tu as pu aujourd'hui. Maintenant, tu as le droit de dormir.",
+    "en": "You did what you could today. Now you're allowed to sleep.",
+    "es": "Hoy hiciste lo que pudiste. Ahora tienes derecho a dormir."
+   },
+   {
+    "fr": "La journée est finie. Tu peux poser ton courage jusqu'à demain.",
+    "en": "The day is over. You can put your courage down until tomorrow.",
+    "es": "El día ha terminado. Puedes dejar tu valentía hasta mañana."
+   },
+   {
+    "fr": "Pense à une bonne chose de ta journée, même toute petite. Endors-toi avec elle.",
+    "en": "Think of one good thing from your day, even a tiny one. Fall asleep with it.",
+    "es": "Piensa en algo bueno de tu día, aunque sea pequeñito. Duérmete con ello."
+   },
+   {
+    "fr": "Tu y penseras mieux après une nuit de sommeil. Éteins la lumière.",
+    "en": "You'll think more clearly after a night's sleep. Turn off the light.",
+    "es": "Lo verás más claro después de dormir. Apaga la luz."
+   }
+  ]
+ }
+]

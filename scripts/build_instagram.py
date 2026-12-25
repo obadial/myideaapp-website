@@ -125,7 +125,7 @@ def page(data, lang):
     body = f"""
   <main class="guide about instagram">
     <div class="container guide__inner">
-      <p class="guide__crumbs"><a href="/">MyIdeApp</a> › {e(TXT['about'][lang])}</p>
+      <p class="guide__crumbs"><a href="{site_shell.HOME[lang]}">MyIdeApp</a> › {e(TXT['about'][lang])}</p>
       <h1 class="guide__title">{site_shell_two_tone(TXT['h1'][lang])}</h1>
       <p class="guide__intro">{e(TXT['intro'][lang])}</p>
 

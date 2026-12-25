@@ -1,0 +1,316 @@
+{
+  "_meta": {
+    "updated": "2026-12-25",
+    "note": "Outils gratuits jouables dans la page (scripts/build_tools.py). Une page par langue. Pas de promesse de santé, rien n'est envoyé : tout se calcule dans le navigateur."
+  },
+  "hub": {
+    "title": {
+      "fr": "Outils gratuits",
+      "en": "Free tools",
+      "es": "Herramientas gratis"
+    },
+    "intro": {
+      "fr": "Des petits outils à utiliser tout de suite, sans inscription. Rien n'est envoyé : tout se passe dans ta page.",
+      "en": "Small tools you can use right away, with no sign-up. Nothing is sent: everything happens in your page.",
+      "es": "Pequeñas herramientas para usar al momento, sin registro. No se envía nada: todo ocurre en tu página."
+    }
+  },
+  "ui": {
+    "how": {
+      "fr": "Comment ça marche",
+      "en": "How it works",
+      "es": "Cómo funciona"
+    },
+    "faq": {
+      "fr": "Questions fréquentes",
+      "en": "Frequently asked questions",
+      "es": "Preguntas frecuentes"
+    },
+    "app": {
+      "fr": "La même chose sur ton iPhone",
+      "en": "The same thing on your iPhone",
+      "es": "Lo mismo en tu iPhone"
+    }
+  },
+  "tools": [
+    {
+      "id": "budget",
+      "app": "budgetbrief",
+      "path": {
+        "fr": "/outils/calcul-budget-par-jour/",
+        "en": "/en/tools/daily-budget-calculator/",
+        "es": "/es/herramientas/presupuesto-diario/"
+      },
+      "title": {
+        "fr": "Calcul de budget : combien dépenser par jour avant la paie",
+        "en": "Daily budget calculator: how much can I spend a day?",
+        "es": "¿Cuánto puedo gastar al día?"
+      },
+      "seo": {
+        "fr": "Calcul de budget : combien dépenser par jour",
+        "en": "Daily budget calculator until payday",
+        "es": "Calculadora de presupuesto diario"
+      },
+      "desc": {
+        "fr": "Entre ce qu'il te reste, tes factures à venir et la date de ta paie : tu vois ce que tu peux dépenser par jour. Gratuit, sans inscription.",
+        "en": "Enter what you have left, the bills to come and your next payday: see how much you can spend each day. Free, no sign-up.",
+        "es": "Escribe lo que te queda, las facturas pendientes y tu próximo día de cobro: verás cuánto puedes gastar al día. Gratis, sin registro."
+      },
+      "how": {
+        "fr": [
+          "On part de l'argent qu'il te reste aujourd'hui.",
+          "On enlève les factures qui doivent encore passer avant ta paie : loyer, téléphone, abonnements.",
+          "On divise le reste par le nombre de jours jusqu'à ta paie. Le jour de la paie n'est pas compté."
+        ],
+        "en": [
+          "Start with the money you have left today.",
+          "Take away the bills still to be paid before payday: rent, phone, subscriptions.",
+          "Divide the rest by the number of days until payday. Payday itself isn't counted."
+        ],
+        "es": [
+          "Se parte del dinero que te queda hoy.",
+          "Se restan las facturas que aún deben pagarse antes de cobrar: alquiler, teléfono, suscripciones.",
+          "Se divide el resto entre los días que faltan para cobrar. El día de cobro no se cuenta."
+        ]
+      },
+      "faq": [
+        {
+          "q": {
+            "fr": "Et si je dépense moins un jour ?",
+            "en": "What if I spend less one day?",
+            "es": "¿Y si un día gasto menos?"
+          },
+          "a": {
+            "fr": "Refais le calcul le lendemain avec ce qu'il te reste : ton budget par jour augmente un peu.",
+            "en": "Run it again the next day with what you have left: your daily amount goes up a little.",
+            "es": "Vuelve a calcularlo al día siguiente con lo que te queda: tu cantidad diaria sube un poco."
+          }
+        },
+        {
+          "q": {
+            "fr": "Mes chiffres sont-ils envoyés quelque part ?",
+            "en": "Are my numbers sent anywhere?",
+            "es": "¿Se envían mis datos a algún sitio?"
+          },
+          "a": {
+            "fr": "Non. Le calcul se fait dans ta page et rien n'est enregistré.",
+            "en": "No. The calculation happens in your page and nothing is saved.",
+            "es": "No. El cálculo se hace en tu página y no se guarda nada."
+          }
+        }
+      ],
+      "pitch": {
+        "fr": "Budgetino refait ce calcul tout seul chaque jour, après chaque dépense que tu notes. Sans connecter ta banque et sans compte.",
+        "en": "Budgetino redoes this math for you every day, after each expense you log. No bank connection, no account.",
+        "es": "Budgetino rehace este cálculo cada día, después de cada gasto que apuntas. Sin conectar el banco y sin cuenta."
+      }
+    },
+    {
+      "id": "breath",
+      "app": "inhale",
+      "path": {
+        "fr": "/outils/coherence-cardiaque/",
+        "en": "/en/tools/breathing-exercise/",
+        "es": "/es/herramientas/coherencia-cardiaca/"
+      },
+      "title": {
+        "fr": "Cohérence cardiaque en ligne : l'exercice guidé",
+        "en": "Online breathing exercise: follow the circle",
+        "es": "Coherencia cardíaca en línea: ejercicio guiado"
+      },
+      "seo": {
+        "fr": "Cohérence cardiaque : exercice en ligne gratuit",
+        "en": "Online breathing exercise with timer, free",
+        "es": "Coherencia cardíaca: ejercicio de 5 minutos"
+      },
+      "desc": {
+        "fr": "Inspire quand le cercle grandit, expire quand il rétrécit. Six respirations par minute, de 1 à 5 minutes. Gratuit, sans inscription.",
+        "en": "Breathe in as the circle grows, breathe out as it shrinks. Six breaths a minute, from 1 to 5 minutes. Free, no sign-up.",
+        "es": "Inspira cuando el círculo crece y espira cuando se encoge. Seis respiraciones por minuto, de 1 a 5 minutos. Gratis, sin registro."
+      },
+      "how": {
+        "fr": [
+          "Assieds-toi confortablement, le dos droit.",
+          "Inspire doucement par le nez pendant que le cercle grandit.",
+          "Expire sans forcer pendant qu'il rétrécit.",
+          "Si ta tête tourne, arrête et respire normalement."
+        ],
+        "en": [
+          "Sit comfortably with your back straight.",
+          "Breathe in gently through your nose as the circle grows.",
+          "Breathe out without forcing as it shrinks.",
+          "If you feel dizzy, stop and breathe normally."
+        ],
+        "es": [
+          "Siéntate con comodidad y la espalda recta.",
+          "Inspira despacio por la nariz mientras el círculo crece.",
+          "Espira sin forzar mientras se encoge.",
+          "Si te mareas, para y respira con normalidad."
+        ]
+      },
+      "faq": [
+        {
+          "q": {
+            "fr": "Pourquoi 5 secondes à l'inspiration et 5 à l'expiration ?",
+            "en": "Why 5 seconds in and 5 seconds out?",
+            "es": "¿Por qué 5 segundos al inspirar y 5 al espirar?"
+          },
+          "a": {
+            "fr": "Cela fait 10 secondes par respiration, donc 6 par minute. C'est le rythme habituel de la cohérence cardiaque. Si c'est trop long pour toi, choisis 4 et 6 secondes ou arrête-toi.",
+            "en": "That makes 10 seconds per breath, so 6 a minute. It's the usual pace for this kind of slow breathing. If it doesn't suit you, try 4 and 6 seconds, or stop.",
+            "es": "Son 10 segundos por respiración, es decir, 6 por minuto. Es el ritmo habitual de la coherencia cardíaca. Si no te va bien, prueba con 4 y 6 segundos o para."
+          }
+        },
+        {
+          "q": {
+            "fr": "Est-ce que ça remplace un suivi médical ?",
+            "en": "Does it replace medical care?",
+            "es": "¿Sustituye a la atención médica?"
+          },
+          "a": {
+            "fr": "Non. C'est un exercice de respiration, pas un traitement. Si quelque chose t'inquiète, parles-en à un médecin.",
+            "en": "No. It's a breathing exercise, not a treatment. If something worries you, talk to a doctor.",
+            "es": "No. Es un ejercicio de respiración, no un tratamiento. Si algo te preocupa, habla con un médico."
+          }
+        }
+      ],
+      "pitch": {
+        "fr": "Inhale te guide avec le son et les vibrations, pour garder les yeux fermés. Sans compte.",
+        "en": "Inhale guides you with sound and vibration, so you can keep your eyes closed. No account.",
+        "es": "Inhale te guía con sonido y vibración, para que puedas cerrar los ojos. Sin cuenta."
+      }
+    },
+    {
+      "id": "pace",
+      "app": "runfree",
+      "path": {
+        "fr": "/outils/calcul-allure-course/",
+        "en": "/en/tools/running-pace-calculator/",
+        "es": "/es/herramientas/calculadora-ritmo-carrera/"
+      },
+      "title": {
+        "fr": "Calcul d'allure et de vitesse en course à pied",
+        "en": "Running pace calculator",
+        "es": "Calculadora de ritmo de carrera"
+      },
+      "seo": {
+        "fr": "Calcul allure course : 5 km, 10 km, semi, marathon",
+        "en": "Running pace calculator: min/mile, min/km, mph",
+        "es": "Calculadora de ritmos de carrera y maratón"
+      },
+      "desc": {
+        "fr": "Entre ta distance et ton temps : tu as ton allure au kilomètre, ta vitesse et ton temps sur 5 km, 10 km, semi et marathon à la même allure.",
+        "en": "Enter your distance and time: get your pace per mile and per kilometer, your speed, and your 5K, 10K, half and marathon times at that pace.",
+        "es": "Escribe tu distancia y tu tiempo: verás tu ritmo por kilómetro, tu velocidad y tu tiempo en 5 km, 10 km, media y maratón a ese ritmo."
+      },
+      "how": {
+        "fr": [
+          "L'allure, c'est le temps qu'il te faut pour courir un kilomètre.",
+          "On divise ton temps par ta distance : 30 minutes pour 5 km donnent 6 minutes au kilomètre.",
+          "Les temps sur les autres distances supposent que tu gardes la même allure. Sur une distance plus longue, on court en général moins vite."
+        ],
+        "en": [
+          "Pace is the time it takes you to run one mile or one kilometer.",
+          "Divide your time by your distance: 30 minutes for 5 km is 6 minutes per kilometer, or about 9:39 per mile.",
+          "Times for other distances assume you hold the same pace. Over a longer distance, most people run slower."
+        ],
+        "es": [
+          "El ritmo es el tiempo que tardas en correr un kilómetro.",
+          "Se divide tu tiempo entre la distancia: 30 minutos en 5 km son 6 minutos por kilómetro.",
+          "Los tiempos en otras distancias suponen que mantienes el mismo ritmo. En distancias más largas se suele correr más despacio."
+        ]
+      },
+      "faq": [
+        {
+          "q": {
+            "fr": "Quelle est la différence entre allure et vitesse ?",
+            "en": "What's the difference between pace and speed?",
+            "es": "¿Qué diferencia hay entre ritmo y velocidad?"
+          },
+          "a": {
+            "fr": "La vitesse se donne en kilomètres par heure, l'allure en minutes par kilomètre. 10 km/h, c'est 6 minutes au kilomètre.",
+            "en": "Speed is distance per hour, pace is time per distance. 6 mph is a 10-minute mile.",
+            "es": "La velocidad se da en kilómetros por hora y el ritmo en minutos por kilómetro. 10 km/h son 6 minutos por kilómetro."
+          }
+        },
+        {
+          "q": {
+            "fr": "Quelle est la distance d'un semi-marathon ?",
+            "en": "How long is a half marathon?",
+            "es": "¿Cuánto mide una media maratón?"
+          },
+          "a": {
+            "fr": "21,0975 km. Le marathon fait 42,195 km.",
+            "en": "13.1 miles, or 21.0975 km. A marathon is 26.2 miles, or 42.195 km.",
+            "es": "21,0975 km. La maratón mide 42,195 km."
+          }
+        }
+      ],
+      "pitch": {
+        "fr": "RunFree mesure ton allure par GPS pendant que tu cours. Sans compte et sans réseau social.",
+        "en": "RunFree tracks your pace by GPS while you run. No account, no social network.",
+        "es": "RunFree mide tu ritmo por GPS mientras corres. Sin cuenta y sin red social."
+      }
+    },
+    {
+      "id": "words",
+      "app": "mantrame",
+      "path": {
+        "fr": "/outils/message-de-soutien/",
+        "en": "/en/tools/encouraging-messages/",
+        "es": "/es/herramientas/mensajes-de-animo/"
+      },
+      "title": {
+        "fr": "Message de soutien moral à une amie ou un ami",
+        "en": "Encouraging messages for friends",
+        "es": "Mensajes de ánimo para una amiga o un amigo"
+      },
+      "seo": {
+        "fr": "Message de soutien moral à une amie : 32 idées",
+        "en": "32 encouraging messages for friends",
+        "es": "32 mensajes de ánimo para una amiga o amigo"
+      },
+      "desc": {
+        "fr": "32 phrases simples à copier et à envoyer : pour un ami, après une rupture, quand le travail pèse ou quand le sommeil ne vient pas.",
+        "en": "32 simple messages to copy and send: for a friend, after a breakup, when work is too much or when sleep won't come.",
+        "es": "32 frases sencillas para copiar y enviar: para un amigo, tras una ruptura, cuando el trabajo pesa o cuando no llega el sueño."
+      },
+      "how": {
+        "fr": [
+          "Choisis la phrase qui ressemble à ce que tu dirais.",
+          "Copie-la et ajoute un mot à toi : un prénom, un souvenir.",
+          "Tu n'as pas besoin d'attendre une réponse."
+        ],
+        "en": [
+          "Pick the one that sounds like you.",
+          "Copy it and add something of your own: a name, a memory.",
+          "You don't need to expect a reply."
+        ],
+        "es": [
+          "Elige la que se parezca a lo que tú dirías.",
+          "Cópiala y añade algo tuyo: un nombre, un recuerdo.",
+          "No hace falta esperar respuesta."
+        ]
+      },
+      "faq": [
+        {
+          "q": {
+            "fr": "Et si la personne va vraiment mal ?",
+            "en": "What if the person is really struggling?",
+            "es": "¿Y si la persona está realmente mal?"
+          },
+          "a": {
+            "fr": "Un message ne suffit pas toujours. Appelle, et propose ton aide pour contacter un médecin. En cas de danger immédiat, appelle les secours.",
+            "en": "A message isn't always enough. Call them, and offer to help them reach a doctor. If there is immediate danger, call emergency services.",
+            "es": "Un mensaje no siempre basta. Llama y ofrécele ayuda para contactar con un médico. Si hay peligro inmediato, llama a emergencias."
+          }
+        }
+      ],
+      "pitch": {
+        "fr": "MantraMe t'écrit un petit mot chaque jour, et tu peux l'envoyer à quelqu'un sous forme de carte. Sans compte.",
+        "en": "MantraMe writes you a few kind words every day, and you can send them to someone as a card. No account.",
+        "es": "MantraMe te escribe unas palabras cada día, y puedes enviarlas a alguien como tarjeta. Sin cuenta."
+      }
+    }
+  ]
+}

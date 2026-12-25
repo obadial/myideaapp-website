@@ -40,6 +40,8 @@ OG_LOCALE = {"fr": "fr_FR", "en": "en_US", "es": "es_ES"}
 SHOT = {"fr": "fr-FR", "en": "en-US", "es": "es-ES"}
 APPS = json.loads((SITE / "data/apps.json").read_text(encoding="utf-8"))["apps"]
 SLUGS = [a["slug"] for a in APPS]
+_G = json.loads((SITE / "data/games.json").read_text(encoding="utf-8"))
+ALL_SLUGS = SLUGS + [g["slug"] for g in _G["other_apps"] + _G["games"]]  # toutes ont une page /en/ et /es/
 GUIDES = json.loads((SITE / "data/guides.json").read_text(encoding="utf-8"))["guides"]
 FAQ = json.loads((SITE / "data/faq.json").read_text(encoding="utf-8"))
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -222,9 +224,11 @@ def relink(src, slug, lang):
             # navigateur lit comme une adresse de domaine vide (lien « ← Studio » bloqué).
             path = "/" + "/".join(out) + ("/" if out and (val.endswith("/") or val in ("./", ".")) else "")
         app = re.fullmatch(r"/([a-z]+)/(?:index\.html)?", path)
-        if app and app.group(1) in SLUGS:
+        if app and app.group(1) in ALL_SLUGS:
             path = url(app.group(1), lang)
         path = guide_url(path, lang)
+        if path == "/":
+            path = f"/{lang}/"
         return f'{attr}="{path}"'
     return re.sub(r'\b(href|src)="([^"]*)"', fix, src)
 
@@ -271,7 +275,8 @@ def jsonld(src, app, lang):
 
 def head(src, app, lang):
     slug = app["slug"]
-    title = f"{app['name']} — {T[lang][slug + '_subtitle']} | MyIdeApp"
+    colon = " : " if lang == "fr" else ": "
+    title = f"{app['name']}{colon}{T[lang][slug + '_subtitle']} | MyIdeApp"
     if len(title) > 60:
         title = title[:-len(" | MyIdeApp")]
     src = re.sub(r"<title>[^<]*</title>", lambda _: f"<title>{html.escape(title, quote=False)}</title>", src, count=1)
@@ -300,7 +305,7 @@ def main():
     for app in APPS:
         slug = app["slug"]
         fr_path = SITE / slug / "index.html"
-        fr = common(fr_path.read_text(encoding="utf-8"), slug, "fr")
+        fr = head(common(fr_path.read_text(encoding="utf-8"), slug, "fr"), app, "fr")
         fr_path.write_text(fr, encoding="utf-8")
         for lang in ("en", "es"):
             page = common(fr, slug, lang)

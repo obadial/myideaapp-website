@@ -122,18 +122,10 @@ def app_path(slug, lang):
     return f"/{slug}/" if lang == "fr" else f"/{lang}/{slug}/"
 
 
-def organization():
-    return {"@type": "Organization", "@id": BASE + "/#organization", "name": "MyIdeApp", "url": BASE + "/",
-            "logo": BASE + "/assets/logo-512.png", "email": "contact.myideapp@icloud.com",
-            "description": TXT["desc"]["en"], "foundingDate": "2026-05", "foundingLocation": {"@type": "Country", "name": "France"},
-            "founder": {"@type": "Person", "name": "Lucas Obadia", "jobTitle": "Independent iOS developer"},
-            "sameAs": [DEV_PAGE]}
-
-
 def page(lang, T):
     alternates = {l: BASE + PATHS[l] for l in LANGS}
     ld = [{"@context": "https://schema.org", "@type": "AboutPage", "url": BASE + PATHS[lang], "name": TXT["title"][lang],
-           "inLanguage": lang, "dateModified": UPDATED, "mainEntity": organization()}]
+           "inLanguage": lang, "dateModified": UPDATED, "mainEntity": site_shell.organization(lang)}]
     out = G.head(lang, TXT["title"][lang], TXT["desc"][lang], BASE + PATHS[lang], alternates, "studio", ld)
     out = out.replace('content="article"', 'content="website"', 1)
     story = "\n".join(f"          <p>{e(x)}</p>" for x in TXT["story"][lang])
@@ -141,7 +133,7 @@ def page(lang, T):
     body = f"""
   <main class="guide about">
     <div class="container guide__inner">
-      <p class="guide__crumbs"><a href="/">MyIdeApp</a> › {e(TXT['about'][lang])}</p>
+      <p class="guide__crumbs"><a href="{site_shell.HOME[lang]}">MyIdeApp</a> › {e(TXT['about'][lang])}</p>
       <h1 class="guide__title">{two_tone(TXT['h1'][lang])}</h1>
       <p class="guide__intro">{e(TXT['intro'][lang])}</p>
 
