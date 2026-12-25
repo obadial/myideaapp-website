@@ -34,12 +34,12 @@ ALL = APPS + OTHERS + GAMES  # 13 apps + 8 jeux (2026-12-24)
 e = html.escape
 
 TXT = {
-    "title": {"fr": "Nos apps : 13 apps et 8 jeux simples, sans compte obligatoire | MyIdeApp",
-              "en": "Our apps: 13 apps and 8 games, no account required | MyIdeApp",
-              "es": "Nuestras apps: 13 apps y 8 juegos sencillos, sin cuenta obligatoria | MyIdeApp"},
-    "desc": {"fr": "Les 21 apps du studio MyIdeApp : cycle, course, hydratation, budget, Bourse, recettes, sommeil, respiration… et 8 jeux. Tes données restent sur ton téléphone.",
-             "en": "MyIdeApp's 21 apps: period tracking, running, hydration, budgeting, stocks, recipes, sleep, breathing… and 8 games. Your data stays on your phone.",
-             "es": "Las 21 apps de MyIdeApp: ciclo, running, hidratación, presupuesto, bolsa, recetas, sueño, respiración… y 8 juegos. Tus datos se quedan en tu teléfono."},
+    "title": {"fr": "Nos apps et nos jeux iPhone, sans compte obligatoire | MyIdeApp",
+              "en": "Our iPhone apps and games, no account required | MyIdeApp",
+              "es": "Nuestras apps y juegos para iPhone, sin cuenta | MyIdeApp"},
+    "desc": {"fr": "Les apps du studio MyIdeApp : cycle, course, hydratation, budget, Bourse, recettes, sommeil, respiration… et des jeux. Tes données restent sur ton téléphone.",
+             "en": "MyIdeApp's apps: period tracking, running, hydration, budgeting, stocks, recipes, sleep, breathing… and games. Your data stays on your phone.",
+             "es": "Las apps de MyIdeApp: ciclo, running, hidratación, presupuesto, bolsa, recetas, sueño, respiración… y juegos. Tus datos se quedan en tu teléfono."},
     "h1": {"fr": ["Nos", "apps"], "en": ["Our", "apps"], "es": ["Nuestras", "apps"]},
     "intro": {"fr": "MyIdeApp conçoit des apps qui font une seule chose, et la font bien : suivre son cycle, courir sans réseau social, boire assez d'eau, tenir son budget, ou se détendre avec un jeu de réflexion… Toutes suivent la même règle : pas de compte obligatoire, et tes données personnelles restent sur ton téléphone. Elles sont gratuites au téléchargement, aujourd'hui sur iPhone.",
               "en": "MyIdeApp builds apps that do one thing and do it well: tracking your cycle, running without a social feed, drinking enough water, sticking to a budget, or unwinding with a puzzle game… They all follow the same rule: no account required, and your personal data stays on your phone. They're free to download, available today on iPhone.",
