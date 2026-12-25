@@ -47,9 +47,9 @@ PALETTE.update({g["slug"]: tuple(g["palette"]) for g in OTHERS + GAMES})
 # Refaite le 2026-12-03 : l'ancienne assets/og-studio.png datait de juin (fond sombre,
 # police système, 10 apps listées) et ne suivait plus la charte claire du site.
 STUDIO = {
-    "fr": ("Des apps simples.", "Tes données restent chez toi.", "13 apps · 8 jeux · gratuites sur l'App Store"),
-    "en": ("Simple apps.", "Your data stays with you.", "13 apps · 8 games · free on the App Store"),
-    "es": ("Apps sencillas.", "Tus datos se quedan contigo.", "13 apps · 8 juegos · gratis en la App Store"),
+    "fr": ("Des apps simples.", "Tes données restent chez toi.", "Gratuites sur l'App Store"),
+    "en": ("Simple apps.", "Your data stays with you.", "Free on the App Store"),
+    "es": ("Apps sencillas.", "Tus datos se quedan contigo.", "Gratis en la App Store"),
 }
 FOOT = {"fr": "Gratuit sur l'App Store · myideapp.com", "en": "Free on the App Store · myideapp.com",
         "es": "Gratis en la App Store · myideapp.com"}
