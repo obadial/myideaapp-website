@@ -14,7 +14,13 @@ import re
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
-ASSETS = ["css/style.css", "css/fonts.css", "js/i18n.js", "js/main.js", "js/tools.js"]
+ASSETS = ["css/style.css", "css/fonts.css", "js/i18n.js", "js/main.js", "js/tools.js", "assets/favicon.svg"]
+
+
+def og(path, _memo={}):
+    if path not in _memo:
+        _memo[path] = hashlib.sha1((SITE / path).read_bytes()).hexdigest()[:8]
+    return _memo[path]
 
 
 def main():
@@ -26,6 +32,8 @@ def main():
             continue
         s = page.read_text(encoding="utf-8")
         t = pattern.sub(lambda m: f'{m.group(1)}?v={stamps[m.group(2)]}"', s)
+        # Aperçus de partage : l'empreinte force WhatsApp, iMessage… à reprendre la nouvelle image.
+        t = re.sub(r'(https://myideapp\.com/(assets/og/[a-z0-9-]+\.jpg))(?:\?v=[0-9a-f]+)?"', lambda m: f'{m.group(1)}?v={og(m.group(2))}"', t)
         if t != s:
             page.write_text(t, encoding="utf-8")
             changed += 1

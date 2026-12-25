@@ -113,7 +113,7 @@ def tool_page(t, l):
     more = "\n".join(f'          <a class="guide-card" href="{o["path"][l]}"><span class="guide-card__title">{e(o["title"][l])}</span></a>' for o in D["tools"] if o is not t)
     cls = "" if t["id"] == "words" else ' class="tool"'
     msg = e(json.dumps(MSG[t["id"]][l], ensure_ascii=False))
-    head = finish(G.head(l, t["seo"][l], t["desc"][l], urls[l], urls, "studio", ld))
+    head = finish(G.head(l, t["seo"][l], t["desc"][l], urls[l], urls, "studio", ld)).replace(f"/assets/og/studio-{l}.jpg", f"/assets/og/tool-{t['id']}-{l}.jpg")
     return head + "\n" + G.nav(l, urls, None) + f"""
   <main class="guide">
     <div class="container guide__container">

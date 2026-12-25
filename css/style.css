@@ -652,26 +652,26 @@ body {
 .logo-text {
   font-size: 1.125rem; font-weight: 800;
   letter-spacing: -0.03em;
-  background: linear-gradient(135deg, var(--accent1, #C96B8A), var(--accent2, #6B8DE3));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--primary, var(--text));
 }
 [data-theme="rhythm"] .logo-text,
 [data-theme="legal-rhythm"] .logo-text {
   background: linear-gradient(135deg, #C96B8A, #9B7FB5);
+  -webkit-text-fill-color: transparent;
   -webkit-background-clip: text;
   background-clip: text;
 }
 [data-theme="lunarest"] .logo-text,
 [data-theme="legal-lunarest"] .logo-text {
   background: linear-gradient(135deg, #FF9D5C, #A8DED0);
+  -webkit-text-fill-color: transparent;
   -webkit-background-clip: text;
   background-clip: text;
 }
 [data-theme="enjoymeal"] .logo-text,
 [data-theme="legal-enjoymeal"] .logo-text {
   background: linear-gradient(135deg, #FF6B35, #FFD166);
+  -webkit-text-fill-color: transparent;
   -webkit-background-clip: text;
   background-clip: text;
 }
@@ -710,7 +710,7 @@ body {
 [data-theme="legal-rhythm"] .lang-btn.active { background: #C96B8A; color: #fff; }
 [data-theme="lunarest"] .lang-btn.active,
 [data-theme="legal-lunarest"] .lang-btn.active { background: #FF9D5C; color: #0C3233; }
-[data-theme="studio"] .lang-btn.active { background: linear-gradient(135deg, #C96B8A, #6B8DE3); color: #fff; }
+[data-theme="studio"] .lang-btn.active { background: #0F4D3F; color: #F6F0E2; }
 [data-theme="enjoymeal"] .lang-btn.active,
 [data-theme="legal-enjoymeal"] .lang-btn.active { background: #FF6B35; color: #fff; }
 
@@ -735,19 +735,19 @@ body {
 }
 .orb--1 {
   width: 500px; height: 500px;
-  background: radial-gradient(circle, #C96B8A, transparent);
+  background: radial-gradient(circle, #FF8A3D, transparent);
   top: -10%; left: -5%;
   animation-delay: 0s;
 }
 .orb--2 {
   width: 600px; height: 600px;
-  background: radial-gradient(circle, #6B8DE3, transparent);
+  background: radial-gradient(circle, #0F4D3F, transparent);
   bottom: -20%; right: -10%;
   animation-delay: -3s;
 }
 .orb--3 {
   width: 300px; height: 300px;
-  background: radial-gradient(circle, #9B7FE8, transparent);
+  background: radial-gradient(circle, #FF8A3D, transparent);
   top: 40%; left: 50%;
   animation-delay: -6s;
 }
@@ -1820,7 +1820,7 @@ a.navbar__logo { text-decoration: none; }
   --bg-raw: 246, 246, 250;
 }
 [data-theme="studio"] .stars { display: none; }
-[data-theme="studio"] .orb { opacity: 0.18; }
+[data-theme="studio"] .orb { opacity: 0.12; }
 [data-theme="studio"] .hamburger span { background: var(--text); }
 
 /* Barre de navigation des guides : lisible sur thème clair comme sombre */
@@ -1959,16 +1959,24 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 }
 
 /* ══ Charte du studio + typographie (2026-10-12) ═════════════════════════════
-   Couleurs : celles du studio — rose #C96B8A, bleu #6B8DE3, violet #9B7FE8,
-   dégradé signature rose → bleu (logo). Le violet foncé sert aux petits liens
-   (contraste suffisant sur fond clair). Typographie et structure inspirées de
+   Couleurs du logo choisi par Lucas le 2026-12-25 (quatre cases, une allumée) :
+   sapin #0F4D3F, crème #F6F0E2, orange #FF8A3D. L'orange vif est réservé aux formes ;
+   en texte, sa version foncée #B4480B (contraste 4,8 sur la crème). Typographie et structure inspirées de
    wearebluefoxes.com : Raleway, titres en capitales bicolores, menu souligné. */
 [data-theme="studio"] {
-  --accent1: #C96B8A;
-  --accent2: #6B8DE3;
-  --accent3: #9B7FE8;
-  --primary: color-mix(in srgb, #9B7FE8 72%, #15172C);
-  --brand-gradient: linear-gradient(120deg, #C96B8A, #9B7FE8 55%, #6B8DE3);
+  --accent1: #B4480B;
+  --accent2: #0F4D3F;
+  --accent3: #FF8A3D;
+  --primary: #0F4D3F;
+  --bg: #F6F0E2;
+  --bg2: #FFFFFF;
+  --surface: #FFFDF8;
+  --surface2: #EDE5D2;
+  --border: rgba(15, 77, 63, 0.16);
+  --text: #12261F;
+  --text2: #40564D;
+  --text3: #5F7268;
+  --bg-raw: 246, 240, 226;
 }
 [data-theme="studio"],
 [data-theme="studio"] input,
@@ -1982,11 +1990,8 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 [data-theme="studio"] .contact-head h1,
 .about .guide__title,
 .about section h2 { text-transform: uppercase; letter-spacing: -0.02em; font-weight: 800; }
-.tt-hl {
-  background: var(--brand-gradient);
-  -webkit-background-clip: text; background-clip: text;
-  -webkit-text-fill-color: transparent; color: var(--accent3);
-}
+.tt-hl { color: #B4480B; }
+.studio-logo .tt-hl { color: inherit; }
 [data-theme="studio"] .hero2__title { font-weight: 800; letter-spacing: -0.03em; }
 [data-theme="studio"] .hero2__kicker,
 [data-theme="studio"] .guide-card__app { color: var(--accent1); }
@@ -2002,7 +2007,7 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 [data-theme="studio"] .navbar__nav a.active::after { transform: scaleX(1); }
 
 /* Bouton principal et bouton de langue actif : dégradé du studio */
-[data-theme="studio"] .hero2__btn--primary { background: var(--brand-gradient); border-color: transparent; color: #fff; }
+[data-theme="studio"] .hero2__btn--primary { background: #0F4D3F; border-color: transparent; color: #F6F0E2; }
 
 /* Instagram reconnaissable : glyphe dans le titre, badge sur chaque icône, @compte */
 .ig-glyph { width: 1em; height: 1em; flex: none; }
@@ -2079,8 +2084,7 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 .split__text p { line-height: 1.7; color: var(--text2); margin-bottom: 1rem; font-size: 1.02rem; }
 .values { display: flex; flex-direction: column; gap: 1.1rem; }
 .value h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 0.25rem;
-  background: var(--brand-gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: var(--accent3);
-  display: inline-block; }
+  color: var(--primary); display: inline-block; }
 .value p { color: var(--text2); line-height: 1.6; margin: 0; }
 .why .why__contact { text-align: left; margin-top: 1.6rem; }
 @media (max-width: 820px) {
@@ -2154,7 +2158,7 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
 /* Dégradé du studio disponible sur tous les thèmes : les guides prennent les couleurs
    de leur app (RunFree, StockWatch… sur fond sombre) et le logo « IdeA » y devenait
    transparent faute de variable. */
-:root { --brand-gradient: linear-gradient(120deg, #C96B8A, #9B7FE8 55%, #6B8DE3); }
+:root { --brand-gradient: linear-gradient(#FF8A3D, #FF8A3D); }
 /* La barre du studio est fixe : les pages guides / Qui sommes-nous / Instagram
    commençaient sous elle (fil d'Ariane masqué). On réserve sa hauteur. */
 .studio-nav ~ main.guide { padding-top: calc(64px + 2.5rem); }
@@ -2178,7 +2182,7 @@ body[data-theme^="legal-"] .legal-page__meta { display: none; }
   border: 1px solid var(--border); border-radius: 22px; overflow: hidden; transition: transform var(--transition), box-shadow var(--transition); }
 .door:hover { transform: translateY(-4px); box-shadow: 0 18px 44px rgba(20, 22, 50, 0.12); }
 .door__preview { height: 190px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;
-  background: linear-gradient(135deg, rgba(201,107,138,0.10), rgba(155,127,232,0.12) 55%, rgba(107,141,227,0.12)); }
+  background: var(--surface2); }
 .door__preview--apps { display: grid; grid-template-columns: repeat(4, 44px); gap: 14px; place-content: center; }
 .door__preview--apps img { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 6px 14px rgba(20, 22, 50, 0.14); }
 .door__preview--guides { flex-direction: column; gap: 10px; padding: 1.2rem; align-items: stretch; }
@@ -2293,7 +2297,7 @@ h1.hero__title > .app-hero__subtitle { font-size: 1.15rem; color: var(--text2); 
 .tool input:focus-visible, .tool select:focus-visible, .tool button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
 .tool__out { margin-top: 1.25rem; font-size: 1.05rem; color: var(--text) !important; }
 .tool__out strong { display: block; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.15; font-weight: 800; }
-.tool button { padding: 0.8rem 1.5rem; min-height: 44px; font: inherit; font-weight: 700; color: #fff; background: #1F1B2E; border: 0; border-radius: 999px; cursor: pointer; }
+.tool button { padding: 0.8rem 1.5rem; min-height: 44px; font: inherit; font-weight: 700; color: #F6F0E2; background: var(--primary); border: 0; border-radius: 999px; cursor: pointer; }
 .breath { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; }
 .breath__box { width: 240px; height: 240px; display: grid; place-items: center; }
 .breath__ball { width: 230px; height: 230px; border-radius: 50%; background: color-mix(in srgb, var(--primary) 30%, transparent); display: grid; place-items: center; transform: scale(0.45); }

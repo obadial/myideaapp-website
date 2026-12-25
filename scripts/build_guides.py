@@ -156,6 +156,7 @@ def guide_page(guide, lang):
     theme = guide["app"] if guide["app"] in THEMES else "studio"
     # <title> court (≤ 60 car.) pour Google ; le titre long reste le h1 de la page.
     return (head(lang, guide["seo_title"][lang], guide["description"][lang], canonical, alternates, theme, ld)
+            .replace(f"/assets/og/studio-{lang}.jpg", f"/assets/og/guide-{guide['app']}-{lang}.jpg")
             + "\n" + nav(lang, alternates).replace('data-theme="studio"', f'data-theme="{theme}"') + f"""
   <main class="guide">
     <div class="container guide__container">
