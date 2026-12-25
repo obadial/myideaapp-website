@@ -74,7 +74,9 @@ def hero():
     icons = "\n".join(
         f'          <a class="hero-apps__item" href="/{a["slug"]}/" data-app-link="{a["slug"]}" title="{e(a["name"])}">'
         f'<img src="assets/{a["slug"]}/icon-192.png" alt="{e(a["name"])}" width="56" height="56">'
-        f'<span>{e(a["name"])}</span></a>' for a in APPS + OTHERS + GAMES)
+        f'<span>{e(a["name"])}</span></a>'
+        # Ordre alphabétique, apps puis jeux (choix de Lucas, 2026-12-25)
+        for a in sorted(APPS + OTHERS, key=lambda a: a["name"].lower()) + sorted(GAMES, key=lambda a: a["name"].lower()))
 
     def r(l):
         return f"""        <div class="hero2__text" data-lang-block="{l}" lang="{l}">

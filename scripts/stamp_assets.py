@@ -32,6 +32,10 @@ def main():
             continue
         s = page.read_text(encoding="utf-8")
         t = pattern.sub(lambda m: f'{m.group(1)}?v={stamps[m.group(2)]}"', s)
+        # Google n'accepte pas toujours le SVG : PNG 96 px et icône d'écran d'accueil en plus.
+        if "favicon-96.png" not in t:
+            t = re.sub(r'([ \t]*)(<link rel="icon" type="image/svg\+xml"[^>]*>)',
+                       r'\1\2\n\1<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">\n\1<link rel="apple-touch-icon" href="/apple-touch-icon.png">', t, count=1)
         # Aperçus de partage : l'empreinte force WhatsApp, iMessage… à reprendre la nouvelle image.
         t = re.sub(r'(https://myideapp\.com/(assets/og/[a-z0-9-]+\.jpg))(?:\?v=[0-9a-f]+)?"', lambda m: f'{m.group(1)}?v={og(m.group(2))}"', t)
         if t != s:
